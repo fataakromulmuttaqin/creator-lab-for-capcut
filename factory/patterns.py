@@ -433,7 +433,7 @@ _register(ND_RECAP, _build_nd_recap)
 D_JJ_LOOP = PatternInfo(
     key="d_jj_loop", market="domestic", name="Jedag-Jedug Foto (JJ Loop)",
     draft_name="D-A JJ Loop (demo)", title="JJ LOOP",
-    caption="Creator Lab for CapCutte jedag-jedug 2 foto, beat punch + mirror + filter gonta-ganti.",
+    caption="Template jedag-jedug 2 foto, beat punch + mirror + filter gonta-ganti.",
     hashtags=["#jedagjedug", "#jj", "#capcuttemplate", "#jjloop", "#fyp"],
     duration=12.0, slots=2, cover_title="JJ LOOP", cover_subtitle="jedag jedug", cover_style="sans",
     notes=["12 detik, 2 foto. Siklus beat 0,45 detik; drop 0,225 detik (16 potongan).",
@@ -508,7 +508,7 @@ _register(D_JJ_LOOP, _build_d_jj_loop)
 D_QUOTES = PatternInfo(
     key="d_quotes", market="domestic", name="Quotes / POV Galau",
     draft_name="D-B Quotes Galau (demo)", title="KATA-KATA HARI INI",
-    caption="Creator Lab for CapCutte quotes dan POV galau 3 latar, tinggal ganti kata-katanya.",
+    caption="Template quotes dan POV galau 3 latar, tinggal ganti kata-katanya.",
     hashtags=["#katakata", "#quotes", "#galau", "#pov", "#fyp"],
     duration=15.0, slots=3, cover_title="KATA-KATA HARI INI", cover_subtitle="galau? baca ini", cover_style="serif",
     notes=["15 detik, 3 latar (latar pertama dipakai lagi di penutup).",
@@ -563,7 +563,7 @@ _register(D_QUOTES, _build_d_quotes)
 D_BIRTHDAY_CUTE = PatternInfo(
     key="d_birthday_cute", market="domestic", name="Birthday Aesthetic Domestik",
     draft_name="D-C Birthday Cute (demo)", title="SELAMAT ULANG TAHUN",
-    caption="Creator Lab for CapCutte ulang tahun aesthetic versi Indonesia, tinggal ganti foto dan nama.",
+    caption="Template ulang tahun aesthetic versi Indonesia, tinggal ganti foto dan nama.",
     hashtags=["#ulangtahun", "#birthday", "#aesthetic", "#capcuttemplate", "#fyp"],
     duration=16.0, slots=5, cover_title="HAPPY BIRTHDAY", cover_subtitle="selamat ulang tahun", cover_style="script",
     notes=["16 detik, 5 foto pastel. Teks campuran Indonesia-Inggris.",
@@ -623,7 +623,7 @@ _register(D_BIRTHDAY_CUTE, _build_d_birthday_cute)
 D_JJ_MOTOR = PatternInfo(
     key="d_jj_motor", market="domestic", name="JJ Motor Cinematic",
     draft_name="D-D JJ Motor Cinematic (demo)", title="CINEMATIC MOTOR",
-    caption="Creator Lab for CapCutte motor cinematic dengan drop jedag-jedug di bagian tengah.",
+    caption="Template motor cinematic dengan drop jedag-jedug di bagian tengah.",
     hashtags=["#cinematicmotor", "#jj", "#motor", "#bikers", "#fyp"],
     duration=15.0, slots=6, cover_title="CINEMATIC MOTOR", cover_subtitle="jj x cinematic", cover_style="sans",
     notes=["15 detik, 6 klip: opening detail motor -> jalan -> drop JJ 8 beat -> penutup sunset.",

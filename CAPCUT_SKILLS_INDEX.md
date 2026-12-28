@@ -94,7 +94,7 @@ saat butuh langkah detailnya; index ini untuk memilih skill yang tepat dengan ce
 
 - **Ctrl+B** split di playhead · **M** marker · **I / O** mark in/out · **←/→** step frame · **Alt+drag** duplikat klip ke atas · **Ctrl+Z** undo.
 - Klik kanan klip: **Create compound clip**, **Freeze**, **Extract audio**, **Replace clip**, **Copy/Paste attributes**, **Split scenes**, **Show keyframe graphs**.
-- Panel kiri: **Media / Audio / Text / Stickers / Effects / Transitions / Captions / Filters / Adjustment / Creator Lab for CapCuttes / AI avatar** (tergantung layout 1920x1032).
+- Panel kiri: **Media / Audio / Text / Stickers / Effects / Transitions / Captions / Filters / Adjustment / Templates / AI avatar** (tergantung layout 1920x1032).
 - Panel kanan: **Details / Video > Basic (Transform, Blend, Canvas, Stabilize, Remove BG, Mask, Retouch) / Adjust (Basic, HSL, Curves, Color wheels, LUT) / Audio > Basic (Volume, Fade, Channels) / Speed / Animation / Tracking / Text > Basic**.
 - Menu utama (kiri atas editor): File, Edit, Layout, More, Help, Account, Settings, Back to home page, Quit.
 - Export: tombol **Export** kanan atas → dialog `Export-<nama draft>` → **Export** → selesai → **Close**; hasil di `C:\Users\asus_\AppData\Local\CapCut\Videos\<nama draft>.mp4` (lihat `CAPCUT_UI_AUTOMATION.md`).

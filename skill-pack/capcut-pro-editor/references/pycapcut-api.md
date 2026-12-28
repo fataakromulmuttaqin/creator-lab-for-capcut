@@ -99,7 +99,7 @@ script.add_track(cc.TrackType.effect, "fx");   script.add_effect(cc.VideoSceneEf
 script.add_track(cc.TrackType.filter, "grade"); script.add_filter(cc.FilterType.冷蓝, trange(0, script.duration), track_name="grade", intensity=70)
 ```
 
-## Creator Lab for CapCutte mode
+## Template mode
 
 ```python
 src = folder.load_template("draft")                    # draft plaintext draft_content.json

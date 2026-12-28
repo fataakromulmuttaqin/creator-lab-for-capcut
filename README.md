@@ -1,4 +1,4 @@
-# CapCut Creator — Creator Lab for CapCutte Factory
+# CapCut Creator — Template Factory
 
 Workspace produksi template CapCut (pasar **non-domestik** & **domestik**), dibangun di atas
 [pyCapCut 0.0.4 yang sudah dipatch untuk CapCut 10.1](../pyCapCut/COMPATIBILITY_CAPCUT_10.md).
@@ -182,7 +182,7 @@ Dokumen `bedah-calon-editor.md` (531 KB) sudah dipelajari; ringkasan siap pakai 
   (CINEMATIC + WEEKEND/HOLIDAY/STORY/RECAP/TRAVEL/NATURE) + script pendamping; placeholder "A Video by Your Name".
   Transisi hard cut default + 1–3 aksen (flash kuning-oranye, paper tear, light streak, burn). Grading teal-oranye
   saturasi tinggi; audio satu trek instrumental RMS −16 s/d −14 dB.
-- **Resep Pro Creator Lab for CapCutte (video panjang)**: bisukan audio klip → Irama otomatis Ringan → potong semua ke beat →
+- **Resep Pro Template (video panjang)**: bisukan audio klip → Irama otomatis Ringan → potong semua ke beat →
   **opening freeze 0,1 dtk frame awal tiap klip + SFX timer 3–4×** / mask Tutupi + keyframe zoom (skala 121,
   rotasi 5) → judul 2–4 lapis (Pudar Masuk 0,7 / Mesin Ketik 1,4–1,7 / Berulang Perubahan Font) → transisi
   selang-seling tiap 2–3 klip + SFX pasangan (kertas-sobek, flash-shutter, film-proyektor, klik-teks) →
@@ -316,7 +316,7 @@ Durasi sudah tampil di kartu Home karena `tm_duration` diisi; cover CapCut dibua
 ### T1–T2 — auto-pick L1 + builder draft (paket `creator_lab/`)
 
 - Kode: `creator_lab/core/ingest.py` (scan + ffprobe/PIL + frame sampel, cache per hash di
-  `%LOCALAPPDATA%/Creator Lab for CapCut/cache`), `creator_lab/core/l1.py` (sharpness/exposure/colorfulness/warmth/motion/faces +
+  `%LOCALAPPDATA%/CreatorLab/cache`), `creator_lab/core/l1.py` (sharpness/exposure/colorfulness/warmth/motion/faces +
   hard filter), `creator_lab/core/scoring.py` (diversity cosine histogram hue-sat, role_fit, skor akhir L1),
   `creator_lab/core/assign.py` (slot per role, greedy + diversity, ordering chronology/energy_arc/warm_to_cool/given,
   `best_window` video), `creator_lab/core/plan.py` (orkestrasi), `creator_lab/cli.py`.
@@ -367,6 +367,13 @@ Durasi sudah tampil di kartu Home karena `tm_duration` diisi; cover CapCut dibua
 - Diuji via API: `/api/state` 8 tema · `/api/plan` → 4 slot (slot_05, slot_07, slot_01, slot_06) ·
   `/api/build` → draft **CREATOR LAB DEMO Minimal Aesthetic** QA OK (tracks 7, seg 12, audios 4, anims 4), CapCut
   ditutup otomatis oleh backend. Override teks `line1/line2` ikut ke teks video & cover.
+- Screenshot UI (1440×900, dari aplikasi berjalan):
+
+  ![UI langkah 1 — Pilih tema](docs/screenshots/ui-1-tema.png)
+
+| Langkah 2 — Footage | Langkah 3 — Teks & Musik | Langkah 4 — Buat Project |
+|---|---|---|
+| ![](docs/screenshots/ui-2-footage.png) | ![](docs/screenshots/ui-3-teks-musik.png) | ![](docs/screenshots/ui-4-buat-project.png) |
 
 ## Database aset CapCut (7.059 aset)
 
@@ -429,7 +436,7 @@ pusat baris y = 252,340,427,512. Kartu "None" (kol0,baris0) = hapus animasi → 
   Transitions: left=133+105·(c−1), top=148+117·(r−1), center +44/+40, tombol + +74/+67.
   Filters/Effects: left=142+103·(c−1), top=151+116·(r−1), center +40/+40, tombol + +72/+69.
   Tab panel (y≈52): Media 37 · Audio 82 · Text 132 · Stickers 183 · Effects 232 · Transitions 283 ·
-  Captions 338 · Filters 389 · Adjustment 444 · Creator Lab for CapCuttes 505 · AI avatar 558.
+  Captions 338 · Filters 389 · Adjustment 444 · Templates 505 · AI avatar 558.
 - Catatan: dialog "Create duplicate frames for transition" muncul tiap apply transisi di lab → klik OK
   (rel 0.834/0.858). Filter menumpuk jadi track filter baru tiap apply; efek video masuk
   `materials.video_effects`; transisi mengganti transisi di junction playhead (id transisi sama).
@@ -587,7 +594,7 @@ library commercial CapCut.
   Catatan: CapCut Desktop 10.1 punya fitur **Post as template** (terlihat di string aplikasinya; termasuk
   dukungan template berbayar & business template), tapi bukan API — tetap lewat UI/app. Beberapa konten
   (lip sync, AI effects/removal/expansion/remix, Magic cutout, adapted lyrics) hanya bisa dipost dari
-  mobile. Entry point "Post as template" belum terlihat di menu utama desktop (Home, Creator Lab for CapCuttes, Menu,
+  mobile. Entry point "Post as template" belum terlihat di menu utama desktop (Home, Templates, Menu,
   Share, klik kanan project) saat dicek 27 Des 2026 — kemungkinan lewat alur/akun kreator tertentu.
   Alternatif termudah: posting lewat aplikasi CapCut mobile / alur Creator Center.
 - Catat performa ekspor per template (misi Buddy/Partner).

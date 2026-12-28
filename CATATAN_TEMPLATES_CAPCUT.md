@@ -1,6 +1,6 @@
-# Catatan Jelajah Tab Creator Lab for CapCuttes CapCut Desktop (28 Des 2026, sesi pertama)
+# Catatan Jelajah Tab Templates CapCut Desktop (28 Des 2026, sesi pertama)
 
-Sumber: CapCut Desktop 10.1.0.4336, akun Pro `fataakr…uttaqin`, menu **Creator Lab for CapCuttes** (Home → Creator Lab for CapCuttes).
+Sumber: CapCut Desktop 10.1.0.4336, akun Pro `fataakr…uttaqin`, menu **Templates** (Home → Templates).
 Halaman: **For you** (default). Bukti layar: `evidence/31_capcut_templates_for_you.png`.
 
 ## Yang terlihat di halaman For you
@@ -63,9 +63,9 @@ Kartu tambahan yang terlihat (uses / klip):
 - **2026 IN 80 photos** (Featured), **recap moments** 11/14 (Featured), **Just moment Simple** 18/8, **This and no stress** 5/3, **MY WINTER RECAP** (Featured), **LET'S GO!**, **aesthetic** (2 klip)
 
 Pola tambahan:
-- **Creator Lab for CapCutte 1–5 klip dengan uses raksasa**: Love Me Not 518K/5, i miss u 310K/5, AESTHETIC CINEMA 312K/4,
+- **Template 1–5 klip dengan uses raksasa**: Love Me Not 518K/5, i miss u 310K/5, AESTHETIC CINEMA 312K/4,
   Merry Christmas 118K/1 — menguatkan temuan: **sedikit klip + tema universal + judul emosional/simpel** = uses
-  tertinggi. Creator Lab for CapCutte 130+ klip (Aesthetic photos 132, 2026 IN 80 photos, GOODBYE 2026 67) lebih niche/tematik.
+  tertinggi. Template 130+ klip (Aesthetic photos 132, 2026 IN 80 photos, GOODBYE 2026 67) lebih niche/tematik.
 - Judul 2026 akhir tahun makin banyak bentuk: "2026 IN 80 photos", "2026 Moments", "The end 2026",
   "GOODBYE 2026 — WELCOME 2027 A NEW BEGINNING", "MY WINTER RECAP".
 - Thumbnail pemenang: foto orang/aesthetic gelap + judul putih script/serif; atau kolase; badge Featured

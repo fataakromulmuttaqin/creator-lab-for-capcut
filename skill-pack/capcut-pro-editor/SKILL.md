@@ -5,12 +5,12 @@ description: Edit template CapCut layaknya pro editor memakai pyCapCut — pola 
 
 # CapCut Pro Editor
 
-Agent mengedit seperti pro editor template CapCut: bukan asal susun klip, tapi pola terbukti kreator laris, timeline detik per detik, beat sync, dan QA sebelum serah. Detail resep: `references/pola-template.md`. Bedah video recap kredit film & travel dump grid: `references/bedah-video-recap-dump.md`. Bedah channel Calon.Editor (opening Pro Creator Lab for CapCutte, tempo grid, SFX): `references/bedah-calon-editor.md`. API terverifikasi: `references/pycapcut-api.md`. Generator: `scripts/buat_draft.py`. Log performa: `templates/log-hasil.md`.
+Agent mengedit seperti pro editor template CapCut: bukan asal susun klip, tapi pola terbukti kreator laris, timeline detik per detik, beat sync, dan QA sebelum serah. Detail resep: `references/pola-template.md`. Bedah video recap kredit film & travel dump grid: `references/bedah-video-recap-dump.md`. Bedah channel Calon.Editor (opening Pro Template, tempo grid, SFX): `references/bedah-calon-editor.md`. API terverifikasi: `references/pycapcut-api.md`. Generator: `scripts/buat_draft.py`. Log performa: `templates/log-hasil.md`.
 
 ## Prinsip pro editor
 
 1. **Hook 1,5 detik pertama**: visual bergerak + teks judul besar masuk sebelum detik 0,5. Penonton memutuskan lanjut atau scroll di sini.
-2. **Struktur tiga babak**: opening judul, isi slot pengguna, penutup emosional/CTA. Tanpa babak, template terasa asal edit dan sulit lolos kurasi Pro Creator Lab for CapCutte.
+2. **Struktur tiga babak**: opening judul, isi slot pengguna, penutup emosional/CTA. Tanpa babak, template terasa asal edit dan sulit lolos kurasi Pro Template.
 3. **Beat sync**: potong klip menempel titik beat. Non-domestik halus tiap 2-4 beat; JJ tiap beat/setengah beat di dentuman bass. Jangan potong di antara beat.
 4. **Ritme**: durasi slot konsisten (2-2,5 detik non-domestik), satu speed ramp atau zoom punch per babak sebagai aksen, bukan tiap klip.
 5. **Tidak ada klip diam**: tiap foto/klip punya keyframe zoom/pan pelan (Ken Burns 100-112%) atau punch JJ (103-130%).
@@ -23,13 +23,13 @@ Agent mengedit seperti pro editor template CapCut: bukan asal susun klip, tapi p
 12. **Durasi non-domestik minimal 15 detik**, slot pemula 4-10. Slot sedikit = pengguna lebih mudah mengisi = uses lebih tinggi.
 13. **Recap/dump beda ritme**: pola *recap kredit film* & *travel dump grid* memotong foto **0,45–1,0 dtk** (17–40 foto), hook berupa angka bergerak (penghitung hari, flip tahun) atau grid kolase yang terisi bertahap, kredit film bergulir kolom kanan (judul kuning, isi putih, placeholder "@Your Name", gradien gelap) atau babak foto full-screen tanpa teks. Jangan pakai slot 2–2,5 dtk pola daily vlog untuk pola ini. Lihat `references/bedah-video-recap-dump.md`. Ekspor 720x1280 sudah cukup untuk template laris — komposisi & ritme lebih menentukan dari resolusi.
 14. **Tanpa watermark CapCut (wajib)**: setiap video final wajib bersih dari watermark/logo CapCut (pojok kiri bawah maupun end-card di akhir video). Di CapCut Export pastikan *Remove watermark* ON (akun Pro), lalu cek hasil ekspor dengan `tools/qa_mp4.py`; kalau masih ada, ekspor ulang atau crop 4–6% tepi. Jangan pernah upload template dengan watermark.
-15. **Opening = pembeda Pro Creator Lab for CapCutte** (bedah Calon.Editor): mulai dari **opening** — mis. montase beku 0,1 dtk dari frame awal tiap klip + SFX timer 3× (atau mask/keyframe zoom), baru montase. Kunci **satu tempo grid** per video: recap 0,47 dtk/klip · standar 1,9–2,6 dtk/klip · lambat 3,5–3,8 dtk/klip; hold penutup 3–5 dtk. Judul **2 lapis** (sans/display tebal kuning/putih + script pendamping) + placeholder `A Video by Your Name`. Transisi hemat (hard cut default, 1–3 aksen per video), SFX berpasangan tiap transisi/teks, grading **filter ganda ±50**, audio target RMS mean −16 s/d −14 dB. Detail: `references/bedah-calon-editor.md`.
+15. **Opening = pembeda Pro Template** (bedah Calon.Editor): mulai dari **opening** — mis. montase beku 0,1 dtk dari frame awal tiap klip + SFX timer 3× (atau mask/keyframe zoom), baru montase. Kunci **satu tempo grid** per video: recap 0,47 dtk/klip · standar 1,9–2,6 dtk/klip · lambat 3,5–3,8 dtk/klip; hold penutup 3–5 dtk. Judul **2 lapis** (sans/display tebal kuning/putih + script pendamping) + placeholder `A Video by Your Name`. Transisi hemat (hard cut default, 1–3 aksen per video), SFX berpasangan tiap transisi/teks, grading **filter ganda ±50**, audio target RMS mean −16 s/d −14 dB. Detail: `references/bedah-calon-editor.md`.
 16. **THUMBNAIL/COVER WAJIB (instruksi pemilik 28 Des 2026)**: setiap video/project wajib punya thumbnail. Set **Cover** di CapCut (tombol Cover di kiri-bawah track utama → pilih frame terbaik atau upload gambar cover custom 1080x1920) — jangan biarkan cover default (sering frame hitam/pudar). Kriteria: frame terbaik + judul besar kontras, terbaca di kartu kecil (cek 360×640), subjek/tema jelas, hindari frame transisi/blur. Simpan juga file cover `output/<nama>_cover.jpg` + preview di evidence; ikut unggah ke Drive bila diminta. Belum ada di project = belum selesai (checklist QA: cover terpasang + tidak hitam).
 
 ## Pasar: domestik vs non-domestik
 
-- **Non-domestik** (target utama pemilik): Inggris penuh judul/teks/caption/hashtag, tema universal daily vlog/cinematic/travel/recap/birthday, mentahan Pexels vertikal HD kota luar, beat halus, peluang Pro Creator Lab for CapCutte dan reward lebih besar, viral lambat, butuh konsistensi 1-3/hari.
-- **Domestik**: Indonesia/slang, JJ foto, quotes/POV galau, birthday cute, JJ motor; sound viral lokal, potong tiap beat, cepat viral tapi reward kecil, umur tren pendek, musik sering copyright sehingga sulit Pro Creator Lab for CapCutte.
+- **Non-domestik** (target utama pemilik): Inggris penuh judul/teks/caption/hashtag, tema universal daily vlog/cinematic/travel/recap/birthday, mentahan Pexels vertikal HD kota luar, beat halus, peluang Pro Template dan reward lebih besar, viral lambat, butuh konsistensi 1-3/hari.
+- **Domestik**: Indonesia/slang, JJ foto, quotes/POV galau, birthday cute, JJ motor; sound viral lokal, potong tiap beat, cepat viral tapi reward kecil, umur tren pendek, musik sering copyright sehingga sulit Pro Template.
 - Jangan campur bahasa dalam satu template. Tentukan pasar sebelum edit.
 
 ## Pola siap pakai (ringkas)
@@ -93,7 +93,7 @@ terverifikasi, window/dialog, alur ekspor, roadmap): `CAPCUT_UI_AUTOMATION.md` d
   (Volume/Fade in/Fade out) diedit via double-click → Ctrl+A → ketik → Enter.
 - **Aset CapCut sebagai bahan editing**: kategori transisi, efek video, font, filter, animasi, efek suara, karakter, mask sudah terkatalog di `aset.db` (6.725 baris) — tulis `resource_id`/`effect_id` atau nama enum pyCapCut ke draft JSON, CapCut mengunduh & meng-cache sendiri (`User Data/Cache/effect/...`). Cek kolom `status_uji` sebelum pakai (filter VectCutAPI gagal). Stiker, template teks, template, musik belum terkatalog — panen bertahap lewat UI: tambahkan item di draft uji → baca material/ID di `draft_content.json` → catat di `aset.db`.
 - **Tidak auto-export, tidak auto-upload template.** Musik library commercial, cek font tersedia, grading visual, cover, monetisasi, copyright check, upload: manual di CapCut.
-- CapCut Desktop 10.1 sebenarnya punya fitur **Post as template** (terlihat di string aplikasi: "Post as template", "How to post a template?", dukungan harga template berbayar, business template) — tapi tetap lewat UI/aplikasi (bukan API/pyCapCut). Sebagian konten dibatasi hanya bisa dipost dari mobile (lip sync, AI effects/removal/expansion/remix, Magic cutout, adapted lyrics). Entry point-nya belum terlihat di menu utama CapCut Desktop saat dicek (Home, Creator Lab for CapCuttes, Menu, Share, klik kanan project) — kemungkinan muncul lewat alur/akun kreator tertentu.
+- CapCut Desktop 10.1 sebenarnya punya fitur **Post as template** (terlihat di string aplikasi: "Post as template", "How to post a template?", dukungan harga template berbayar, business template) — tapi tetap lewat UI/aplikasi (bukan API/pyCapCut). Sebagian konten dibatasi hanya bisa dipost dari mobile (lip sync, AI effects/removal/expansion/remix, Magic cutout, adapted lyrics). Entry point-nya belum terlihat di menu utama CapCut Desktop saat dicek (Home, Templates, Menu, Share, klik kanan project) — kemungkinan muncul lewat alur/akun kreator tertentu.
 - Yang diotomatiskan: susunan slot, durasi, teks, keyframe, transisi/efek enum, audio lokal, variasi massal satu pola beda tema/teks/urutan.
 - Semua keputusan edit ditulis eksplisit di script; agent yang menentukan dari resep pola, bukan AI di dalam pyCapCut.
 
@@ -126,5 +126,5 @@ terverifikasi, window/dialog, alur ekspor, roadmap): `CAPCUT_UI_AUTOMATION.md` d
 - Jangan menyalin template/karya kreator lain apa adanya; tiru pola struktur, buat versi sendiri.
 - Jangan pakai musik copyright, logo brand terbaca, figur publik, watermark untuk template monetisasi.
 - Jangan pernah menyerahkan/mengunggah video final yang masih ada watermark CapCut (selalu buang: pojok kiri bawah & end-card di akhir video).
-- Jangan janji penghasilan, uses, atau lolos Pro Creator Lab for CapCutte.
+- Jangan janji penghasilan, uses, atau lolos Pro Template.
 - Jangan login/daftar/upload atas nama pemilik tanpa perintah eksplisit.

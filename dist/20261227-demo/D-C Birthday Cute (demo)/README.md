@@ -4,7 +4,7 @@
 - **Pasar:** Domestik (Indonesia)
 - **Durasi / slot:** 16 detik · 5 slot
 - **Judul template (kata kunci):** SELAMAT ULANG TAHUN
-- **Caption:** Creator Lab for CapCutte ulang tahun aesthetic versi Indonesia, tinggal ganti foto dan nama.
+- **Caption:** Template ulang tahun aesthetic versi Indonesia, tinggal ganti foto dan nama.
 - **Hashtag:** #ulangtahun #birthday #aesthetic #capcuttemplate #fyp
 
 ## Isi bundle

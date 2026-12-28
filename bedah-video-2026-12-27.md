@@ -1,4 +1,4 @@
-# Bedah Video Creator Lab for CapCutte CapCut — 27 Desember 2026
+# Bedah Video Template CapCut — 27 Desember 2026
 
 Dataset bedah per frame dari 3 video yang diunggah pemilik. Metode: ffprobe, ekstraksi frame tiap 0,5 detik (58 + 35 + 73 frame), deteksi scene cut ffmpeg ambang 0,3, pembacaan visual frame, transkripsi faster-whisper small, analisis loudness RMS per detik dan estimasi tempo autokorelasi onset. Yang bertanda **[teramati]** terlihat langsung di frame/data; **[perkiraan]** rekonstruksi produksi yang tidak bisa dipastikan dari hasil akhir.
 
@@ -15,7 +15,7 @@ Dataset bedah per frame dari 3 video yang diunggah pemilik. Metode: ffprobe, eks
 | Slot visual | 1 klip hero kereta + ±31 foto montage | ±9 foto grid + 17 foto full-screen | 1 klip hero jembatan + ±40 foto montage |
 | Watermark | Logo CapCut kiri bawah sepanjang video | Logo CapCut | Logo CapCut + "CapCut ID:chocholvte" kiri bawah |
 
-Pelajaran format: ketiganya ekspor 720x1280, bukan 1080x1920. Creator Lab for CapCutte laris tidak wajib resolusi penuh; komposisi dan ritme lebih menentukan. **[teramati]**
+Pelajaran format: ketiganya ekspor 720x1280, bukan 1080x1920. Template laris tidak wajib resolusi penuh; komposisi dan ritme lebih menentukan. **[teramati]**
 
 ## 2. Timeline per video
 
@@ -145,5 +145,5 @@ Perkiraan produksi:
 - Nama font persis, nama efek/transisi CapCut, dan judul lagu tidak terlihat dari hasil akhir; yang dicatat padanannya.
 - Nilai keyframe persis dan kurva easing tidak terbaca; gerakan dinilai dari frame 0,5 dtk.
 - Apakah foto montage adalah slot pengguna atau stok kreator tidak bisa dipastikan; placeholder kredit menunjukkan template memang untuk diisi pengguna.
-- Angka uses/ekspor dan status Pro Creator Lab for CapCutte ketiga video tidak diketahui dari file.
+- Angka uses/ekspor dan status Pro Template ketiga video tidak diketahui dari file.
 - Estimasi BPM dari autokorelasi onset bisa meleset kelipatan dua; dipakai hanya untuk membaca pola potong terhadap beat.

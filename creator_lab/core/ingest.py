@@ -44,7 +44,7 @@ class MediaFile:
 
 def cache_dir() -> Path:
     base = os.environ.get("CREATORLAB_CACHE") or os.path.join(
-        os.environ.get("LOCALAPPDATA", os.path.expanduser("~")), "Creator Lab for CapCut", "cache")
+        os.environ.get("LOCALAPPDATA", os.path.expanduser("~")), "CreatorLab", "cache")
     p = Path(base)
     p.mkdir(parents=True, exist_ok=True)
     return p

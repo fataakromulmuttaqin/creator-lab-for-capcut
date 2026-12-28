@@ -4,7 +4,7 @@
 - **Pasar:** Domestik (Indonesia)
 - **Durasi / slot:** 12 detik · 2 slot
 - **Judul template (kata kunci):** JJ LOOP
-- **Caption:** Creator Lab for CapCutte jedag-jedug 2 foto, beat punch + mirror + filter gonta-ganti.
+- **Caption:** Template jedag-jedug 2 foto, beat punch + mirror + filter gonta-ganti.
 - **Hashtag:** #jedagjedug #jj #capcuttemplate #jjloop #fyp
 
 ## Isi bundle

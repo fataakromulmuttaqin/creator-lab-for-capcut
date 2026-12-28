@@ -4,7 +4,7 @@
 - **Pasar:** Domestik (Indonesia)
 - **Durasi / slot:** 15 detik · 3 slot
 - **Judul template (kata kunci):** KATA-KATA HARI INI
-- **Caption:** Creator Lab for CapCutte quotes dan POV galau 3 latar, tinggal ganti kata-katanya.
+- **Caption:** Template quotes dan POV galau 3 latar, tinggal ganti kata-katanya.
 - **Hashtag:** #katakata #quotes #galau #pov #fyp
 
 ## Isi bundle

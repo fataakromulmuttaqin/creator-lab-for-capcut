@@ -40,7 +40,7 @@ Helper: `tools/capcut_ui.py` (fungsi lama: `activate/bring_front`, `click`, `key
   Optical flow off; kiri bawah "Duration: 21s | Size: about 21 MB". Setelah klik Export (~4 dtk untuk
   21 dtk video): layar sukses "Video is saved to your desktop or laptop..." + TikTok/YouTube share;
   tombol `Open folder`, `Share`, `Close (671,622)`.
-- **Home** (1440x960): sidebar Home (78,178), Creator Lab for CapCuttes (74,221) — Creator Lab for CapCuttes hanya halaman jelajah
+- **Home** (1440x960): sidebar Home (78,178), Templates (74,221) — Templates hanya halaman jelajah
   (For you/Favorites/Purchased + pencarian). Projects grid: kartu #1 (±306,745 thumbnail; label ±778),
   double-click buka draft → loading "Interface is being loaded. Wait a minute." ±25–35 dtk.
   Klik kanan kartu project: Upload / Rename / Duplicate / Delete. Tombol `+ Create project` di atas.
@@ -186,7 +186,7 @@ di sini → hapus draft uji. Prioritas sesuai kebutuhan template:
   center `(left+40, top+40)`; tombol + `(left+72, top+69)`. Baris 1–3 penuh; baris 4 terpotong (tombol +
   tidak terjangkau) → scroll panel dulu untuk baris berikutnya.
 - Tab panel (y≈52, editor maximized 1920×1032): Media 37 · Audio 82 · Text 132 · Stickers 183 ·
-  Effects 232 · Transitions 283 · Captions 338 · Filters 389 · Adjustment 444 · Creator Lab for CapCuttes 505 · AI avatar 558.
+  Effects 232 · Transitions 283 · Captions 338 · Filters 389 · Adjustment 444 · Templates 505 · AI avatar 558.
 - Jenis material di `draft_content.json`: transisi → `materials.transitions` (duration 2.000.000 µs,
   `is_overlap: true`, `category_name`); filter → `materials.effects` `type:"filter"` (value 1.0; tiap apply
   menambah track `filter` baru — menumpuk); efek video → `materials.video_effects` `type:"video_effect"`

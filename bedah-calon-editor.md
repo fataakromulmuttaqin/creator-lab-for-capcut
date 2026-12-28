@@ -4,7 +4,7 @@ Dataset bedah untuk agent editing CapCut. Metode: inventaris yt-dlp konten publi
 - Nama: Calon.Editor, handle @calon.editor, channel ID UCZWU_iie9szia-OASNPs4kw. Jumlah subscriber tidak terlihat dari metadata publik yt-dlp.
 - Deskripsi: channel edukasi editing CapCut, tutorial dasar sampai pro, transisi/efek/color grading.
 - Video publik ditemukan: 108 video panjang + 124 Shorts = 232. Tidak ada overlap ID.
-- Video panjang mayoritas tutorial Pro Creator Lab for CapCutte/non-domestik berbahasa Indonesia (judul campuran Indonesia-Inggris), durasi median ±10,4 menit, terpanjang 62,4 menit.
+- Video panjang mayoritas tutorial Pro Template/non-domestik berbahasa Indonesia (judul campuran Indonesia-Inggris), durasi median ±10,4 menit, terpanjang 62,4 menit.
 - Shorts mayoritas demo template sharing cinematic travel/nature berbahasa Inggris, judul berupa hashtag.
 ### Tabel video panjang (108)
 | # | Judul | Durasi (mnt) | Views | URL |
@@ -16,92 +16,92 @@ Dataset bedah untuk agent editing CapCut. Metode: inventaris yt-dlp konten publi
 | 5 | How to Create a Simple Match Cut Text Effect via Website!! | 6.8 | 162 | https://youtube.com/watch?v=n1pv-tF1yeg |
 | 6 | How to Create a Smooth Reverse Effect in CapCut!! | 12.5 | 349 | https://youtube.com/watch?v=qos-DNYpibY |
 | 7 | How to Create Perspective Text in CapCut!! | 7.8 | 508 | https://youtube.com/watch?v=qAtJoVlYxcc |
-| 8 | Tutorial on How to Create a Flash Effect Opening/Pro Creator Lab for CapCutte Part 20!! | 11.7 | 175 | https://youtube.com/watch?v=znt8Q-XMcnI |
+| 8 | Tutorial on How to Create a Flash Effect Opening/Pro Template Part 20!! | 11.7 | 175 | https://youtube.com/watch?v=znt8Q-XMcnI |
 | 9 | Tutorial: How to Create a Flash Effect in CapCut!! | 14.8 | 101 | https://youtube.com/watch?v=4HlhbiExy-E |
 | 10 | How to Create Simple Cinematic Videos Part 3 in CapCut!! | 14.0 | 243 | https://youtube.com/watch?v=0SresRPyoQo |
 | 11 | Simple Cinematic Tutorial Part 2 in CapCut!! | 18.7 | 204 | https://youtube.com/watch?v=VL36G7M_n_k |
-| 12 | Tutorial on How to Create Professional Opening Creator Lab for CapCuttes Part 19!! | 28.5 | 262 | https://youtube.com/watch?v=hnHoEMnaeSc |
+| 12 | Tutorial on How to Create Professional Opening Templates Part 19!! | 28.5 | 262 | https://youtube.com/watch?v=hnHoEMnaeSc |
 | 13 | How to Create Simple Cinematic Videos in CapCut: Part 1 | 26.1 | 196 | https://youtube.com/watch?v=yXDqL2TQZDw |
 | 14 | How to Create Epic Transitions in CapCut Tutorial!! | 10.4 | 265 | https://youtube.com/watch?v=7RqUcn00rAo |
 | 15 | How to Use the AI Edit Pilot Feature in CapCut!! | 6.9 | 1600 | https://youtube.com/watch?v=T6FtHLpWxIw |
-| 16 | How to Create Pro Movie Trailer Creator Lab for CapCuttes in CapCut!! | 62.4 | 252 | https://youtube.com/watch?v=yxqGLiOrNpQ |
-| 17 | Tutorial Cara Bikin Creator Lab for CapCutte Pro/Non Domestik Tema Nature Symphony | 21.4 | 452 | https://youtube.com/watch?v=W7Kik1PBVf0 |
-| 18 | Tutorial on How to Create a Pro/Non-Domestic AI Theme Creator Lab for CapCutte | 12.0 | 816 | https://youtube.com/watch?v=ChM8Vwu2bOs |
-| 19 | Tutorial Cara Membuat Opening Pro Creator Lab for CapCutte Part 18 di Capcut!! | 49.8 | 754 | https://youtube.com/watch?v=8dERHgm8SIU |
+| 16 | How to Create Pro Movie Trailer Templates in CapCut!! | 62.4 | 252 | https://youtube.com/watch?v=yxqGLiOrNpQ |
+| 17 | Tutorial Cara Bikin Template Pro/Non Domestik Tema Nature Symphony | 21.4 | 452 | https://youtube.com/watch?v=W7Kik1PBVf0 |
+| 18 | Tutorial on How to Create a Pro/Non-Domestic AI Theme Template | 12.0 | 816 | https://youtube.com/watch?v=ChM8Vwu2bOs |
+| 19 | Tutorial Cara Membuat Opening Pro Template Part 18 di Capcut!! | 49.8 | 754 | https://youtube.com/watch?v=8dERHgm8SIU |
 | 20 | Tutorial on how to make Ai videos in CapCut! | 17.3 | 2600 | https://youtube.com/watch?v=es_fR4lJKUM |
-| 21 | Tutorial on How to Get Auto Publish (Pro Creator Lab for CapCutte) | 11.4 | 4100 | https://youtube.com/watch?v=Q_n9hnkjmg4 |
-| 22 | Tutorial Cara Membuat Pro Creator Lab for CapCutte Tema Imlek  | 30.9 | 301 | https://youtube.com/watch?v=4qI2McpxxaQ |
-| 23 | Tutorial Cara Membuat Opening Pro Creator Lab for CapCutte Tema Valentine  | 37.5 | 377 | https://youtube.com/watch?v=uWcU2hNCeKo |
-| 24 | Tutorial Cara Posting Rekaman Editan Creator Lab for CapCutte Capcut ke Tiktok! | 6.7 | 1200 | https://youtube.com/watch?v=Kw802bhrWag |
+| 21 | Tutorial on How to Get Auto Publish (Pro Template) | 11.4 | 4100 | https://youtube.com/watch?v=Q_n9hnkjmg4 |
+| 22 | Tutorial Cara Membuat Pro Template Tema Imlek  | 30.9 | 301 | https://youtube.com/watch?v=4qI2McpxxaQ |
+| 23 | Tutorial Cara Membuat Opening Pro Template Tema Valentine  | 37.5 | 377 | https://youtube.com/watch?v=uWcU2hNCeKo |
+| 24 | Tutorial Cara Posting Rekaman Editan Template Capcut ke Tiktok! | 6.7 | 1200 | https://youtube.com/watch?v=Kw802bhrWag |
 | 25 | Tutorial Cara Membuat Efek Teks Match Cut di Capcut!! | 9.9 | 511 | https://youtube.com/watch?v=N05J2yLGHbM |
 | 26 | Pendaftaran Creator Capcut 2026 Gratiss!! | 10.9 | 919 | https://youtube.com/watch?v=R_ZBjzhZ7Dw |
-| 27 | Tutorial Cara Bikin Creator Lab for CapCutte Pro/Non Domestik Pakai Efek Terowongan Tema Recap | 15.7 | 1500 | https://youtube.com/watch?v=tv9GfIZZiu0 |
-| 28 | Tutorial Cara Membuat Opening Pro Creator Lab for CapCutte/Non Domestik Part 17 di Capcut! | 17.1 | 1200 | https://youtube.com/watch?v=EwIX9PAJYNE |
-| 29 | Tutorial Cara Membuat Opening Pro Creator Lab for CapCutte/Non Domestik Part 16 | 24.1 | 845 | https://youtube.com/watch?v=oCLZDg0FjrA |
-| 30 | Tutorial Cara Membuat Opening Pro Creator Lab for CapCutte/Non Domestik Part 15 | 25.9 | 846 | https://youtube.com/watch?v=K7EkE1Frap4 |
+| 27 | Tutorial Cara Bikin Template Pro/Non Domestik Pakai Efek Terowongan Tema Recap | 15.7 | 1500 | https://youtube.com/watch?v=tv9GfIZZiu0 |
+| 28 | Tutorial Cara Membuat Opening Pro Template/Non Domestik Part 17 di Capcut! | 17.1 | 1200 | https://youtube.com/watch?v=EwIX9PAJYNE |
+| 29 | Tutorial Cara Membuat Opening Pro Template/Non Domestik Part 16 | 24.1 | 845 | https://youtube.com/watch?v=oCLZDg0FjrA |
+| 30 | Tutorial Cara Membuat Opening Pro Template/Non Domestik Part 15 | 25.9 | 846 | https://youtube.com/watch?v=K7EkE1Frap4 |
 | 31 | Tutorial on How to Make Live Photos in Capcut!! | 7.0 | 4100 | https://youtube.com/watch?v=36Zfu8wcxZY |
 | 32 | Tutorial Penjelasan Sistem Capcut 2025 | 11.9 | 221 | https://youtube.com/watch?v=DoUD0azgGDQ |
 | 33 | Tutorial Cara Membuat Lirik Teks di Belakang Foto Pakai Aplikasi Capcut!! | 4.1 | 338 | https://youtube.com/watch?v=PwoUIEjLNdo |
 | 34 | Tutorial Cara Menghapus Background Hijau/Hitam di Capcut!! | 4.2 | 171 | https://youtube.com/watch?v=thAb5ubU6Rw |
 | 35 | Tutorial Cara Membuat Teks/Lirik Otomatis di Capcut  | 5.4 | 259 | https://youtube.com/watch?v=s2fzAi44Dow |
-| 36 | Tutorial Cara Membuat Opening Pro Creator Lab for CapCutte/Non Domestik Part 14 | 11.8 | 1500 | https://youtube.com/watch?v=Cux14PyAJNo |
-| 37 | Tutorial Cara Membuat Opening Pro Creator Lab for CapCutte/Non Domestik Part 13 | 5.5 | 580 | https://youtube.com/watch?v=KLios1DHaUM |
-| 38 | Tutorial Cara Membuat Opening Pro Creator Lab for CapCutte/Non Domestik Part 12 di Capcut!! | 6.8 | 635 | https://youtube.com/watch?v=r8Ws5whWOfc |
+| 36 | Tutorial Cara Membuat Opening Pro Template/Non Domestik Part 14 | 11.8 | 1500 | https://youtube.com/watch?v=Cux14PyAJNo |
+| 37 | Tutorial Cara Membuat Opening Pro Template/Non Domestik Part 13 | 5.5 | 580 | https://youtube.com/watch?v=KLios1DHaUM |
+| 38 | Tutorial Cara Membuat Opening Pro Template/Non Domestik Part 12 di Capcut!! | 6.8 | 635 | https://youtube.com/watch?v=r8Ws5whWOfc |
 | 39 | Tutorial Cara Melihat Efek/Fitur yang di pakai oleh Creator Capcut!! | 7.2 | 736 | https://youtube.com/watch?v=K5QiXbVaR-s |
-| 40 | Tutorial Cara Membuat Creator Lab for CapCutte Ai di Capcut!! | 8.3 | 21000 | https://youtube.com/watch?v=Bi50IwQhYI4 |
-| 41 | Tutorial Cara Membuat Opening Pro Creator Lab for CapCutte/Non Domestik Part 11 di Capcut!! | 9.8 | 1500 | https://youtube.com/watch?v=Tbvdm11IbvE |
-| 42 | Tutorial Cara Membuat Opening Pro Creator Lab for CapCutte/Non Domestik Part 10 di Capcut!! | 12.2 | 1000 | https://youtube.com/watch?v=zh_0Pvnhy8k |
+| 40 | Tutorial Cara Membuat Template Ai di Capcut!! | 8.3 | 21000 | https://youtube.com/watch?v=Bi50IwQhYI4 |
+| 41 | Tutorial Cara Membuat Opening Pro Template/Non Domestik Part 11 di Capcut!! | 9.8 | 1500 | https://youtube.com/watch?v=Tbvdm11IbvE |
+| 42 | Tutorial Cara Membuat Opening Pro Template/Non Domestik Part 10 di Capcut!! | 12.2 | 1000 | https://youtube.com/watch?v=zh_0Pvnhy8k |
 | 43 | Apa Sih Yang Harus di Lakukan Oleh Creator Pemula? | 8.2 | 958 | https://youtube.com/watch?v=KypPqvGMUrc |
 | 44 | Tutorial Cara Membuat Opening Teks Coming Soon di Capcut!! | 10.4 | 5200 | https://youtube.com/watch?v=vKCldzd3D8E |
-| 45 | Tutorial Cara Membuat Opening Pro Creator Lab for CapCutte/Non Domestik Part 9 !! | 6.6 | 606 | https://youtube.com/watch?v=_h-n04NoBT8 |
-| 46 | Tutorial Cara Membuat Opening Pro Creator Lab for CapCutte/Non Domestik Part 8 | 5.5 | 549 | https://youtube.com/watch?v=CcfOEIXyk8Y |
-| 47 | Tutorial Cara Membuat Opening Pro Creator Lab for CapCutte/Non Domestik Part 7 | 20.6 | 599 | https://youtube.com/watch?v=WWHxDKNZL28 |
-| 48 | Tutorial Cara Membuat Opening Pro Creator Lab for CapCutte/Non Domestik Part 6 | 3.5 | 397 | https://youtube.com/watch?v=AtTqwBfx3cY |
+| 45 | Tutorial Cara Membuat Opening Pro Template/Non Domestik Part 9 !! | 6.6 | 606 | https://youtube.com/watch?v=_h-n04NoBT8 |
+| 46 | Tutorial Cara Membuat Opening Pro Template/Non Domestik Part 8 | 5.5 | 549 | https://youtube.com/watch?v=CcfOEIXyk8Y |
+| 47 | Tutorial Cara Membuat Opening Pro Template/Non Domestik Part 7 | 20.6 | 599 | https://youtube.com/watch?v=WWHxDKNZL28 |
+| 48 | Tutorial Cara Membuat Opening Pro Template/Non Domestik Part 6 | 3.5 | 397 | https://youtube.com/watch?v=AtTqwBfx3cY |
 | 49 | Tutorial Cara Penataan Judul, Font dan Warna Pada Teks di Capcut  | 20.1 | 442 | https://youtube.com/watch?v=WkB557yO4sE |
-| 50 | Tutorial Cara Membuat Opening Pro Creator Lab for CapCutte/Non Domestik Part 5 | 9.7 | 649 | https://youtube.com/watch?v=VHbCuzQdy2U |
+| 50 | Tutorial Cara Membuat Opening Pro Template/Non Domestik Part 5 | 9.7 | 649 | https://youtube.com/watch?v=VHbCuzQdy2U |
 | 51 | Tutorial Cara Membuat Video Zoom in & Zoom out di Capcut!! | 5.2 | 375 | https://youtube.com/watch?v=O8Wcz81r7o0 |
 | 52 | Tutorial Cara Membuat Teks Transparan di Capcut!! | 3.0 | 830 | https://youtube.com/watch?v=2rV8YC7g3pg |
 | 53 | Tutorial Cara Membuat Rasio 5120x1080 di Capcut!! | 3.1 | 289 | https://youtube.com/watch?v=UdGHT1beLo4 |
-| 54 | Tutorial Opening Pro Creator Lab for CapCutte/Non Domestik Part 4 | 27.4 | 1000 | https://youtube.com/watch?v=is5spPdUZKI |
-| 55 | Tutorial Cara Bikin Opening Pro Creator Lab for CapCutte/Non Domestik Part 3 | 22.0 | 635 | https://youtube.com/watch?v=AQMvArweczA |
-| 56 | Tutorial Cara bikin opening Pro Creator Lab for CapCutte/Non Domestik Part 2 | 12.3 | 1400 | https://youtube.com/watch?v=dafgkQeoJD0 |
-| 57 | Tutorial cara bikin Pro Creator Lab for CapCutte/Non Domestik Tema Slowmo di Capcut!! | 9.2 | 896 | https://youtube.com/watch?v=nzrGs1I2Tjo |
-| 58 | Tutorial on How to Create a Pro Creator Lab for CapCutte/Non-Domestic Opening Part 1 | 17.9 | 1700 | https://youtube.com/watch?v=p5ep1CXjVw8 |
-| 59 | Tutorial cara bikin opening Pro Creator Lab for CapCutte/Non Domestik pakai efek video TV Retro | 11.0 | 451 | https://youtube.com/watch?v=8qQBDq_lo-I |
-| 60 | Tutorial cara membuat opening Pro Creator Lab for CapCutte/Non Domestik pakai animasi Piecing Together  | 13.5 | 719 | https://youtube.com/watch?v=HKN5de4AEGI |
-| 61 | Tutorial Cara Membuat Opening Pro Creator Lab for CapCutte/Non Domestik Belah Empat di Capcut!! | 21.7 | 996 | https://youtube.com/watch?v=NeeyL_2jPdE |
-| 62 | Cara Melihat Data Ekspor Per-Creator Lab for CapCutte Serta Perbedaan Ekspor Dengan Tanda Gunting/Pengguna  | 5.9 | 626 | https://youtube.com/watch?v=15We0l34GeA |
-| 63 | Tutorial Cara Membuat Creator Lab for CapCutte Pro/Non Domestik Tema Self Introduction | 13.1 | 384 | https://youtube.com/watch?v=yX6mNFYSto4 |
-| 64 | Tutorial Cara Membuat Pro Creator Lab for CapCutte/Non Domestik Tema Summer Story  | 15.6 | 1400 | https://youtube.com/watch?v=ocZQ-BGq5fY |
-| 65 | Tutorial Cara Bikin Opening Pro Creator Lab for CapCutte/Non Domestik Tema Cinematic di Capcut!! | 17.9 | 2000 | https://youtube.com/watch?v=x8gGPfeBZig |
-| 66 | Penjelasan Tentang Pro Creator Lab for CapCutte, Creator Lab for CapCutte Premium & Capcut Pro  | 10.4 | 515 | https://youtube.com/watch?v=8PUKdnEF2kU |
-| 67 | Tutorial Cara Membuat Opening Pro Creator Lab for CapCutte/Non Domestik di Capcut!! | 22.9 | 2100 | https://youtube.com/watch?v=fWF_qeeVs7o |
-| 68 | Rekomendasi Filter yang sering di gunakan oleh kebanyakan Creator Non Domestik/Pro Creator Lab for CapCutte Part 2!! | 4.2 | 336 | https://youtube.com/watch?v=9KkBmlDIq2Q |
+| 54 | Tutorial Opening Pro Template/Non Domestik Part 4 | 27.4 | 1000 | https://youtube.com/watch?v=is5spPdUZKI |
+| 55 | Tutorial Cara Bikin Opening Pro Template/Non Domestik Part 3 | 22.0 | 635 | https://youtube.com/watch?v=AQMvArweczA |
+| 56 | Tutorial Cara bikin opening Pro Template/Non Domestik Part 2 | 12.3 | 1400 | https://youtube.com/watch?v=dafgkQeoJD0 |
+| 57 | Tutorial cara bikin Pro Template/Non Domestik Tema Slowmo di Capcut!! | 9.2 | 896 | https://youtube.com/watch?v=nzrGs1I2Tjo |
+| 58 | Tutorial on How to Create a Pro Template/Non-Domestic Opening Part 1 | 17.9 | 1700 | https://youtube.com/watch?v=p5ep1CXjVw8 |
+| 59 | Tutorial cara bikin opening Pro Template/Non Domestik pakai efek video TV Retro | 11.0 | 451 | https://youtube.com/watch?v=8qQBDq_lo-I |
+| 60 | Tutorial cara membuat opening Pro Template/Non Domestik pakai animasi Piecing Together  | 13.5 | 719 | https://youtube.com/watch?v=HKN5de4AEGI |
+| 61 | Tutorial Cara Membuat Opening Pro Template/Non Domestik Belah Empat di Capcut!! | 21.7 | 996 | https://youtube.com/watch?v=NeeyL_2jPdE |
+| 62 | Cara Melihat Data Ekspor Per-Template Serta Perbedaan Ekspor Dengan Tanda Gunting/Pengguna  | 5.9 | 626 | https://youtube.com/watch?v=15We0l34GeA |
+| 63 | Tutorial Cara Membuat Template Pro/Non Domestik Tema Self Introduction | 13.1 | 384 | https://youtube.com/watch?v=yX6mNFYSto4 |
+| 64 | Tutorial Cara Membuat Pro Template/Non Domestik Tema Summer Story  | 15.6 | 1400 | https://youtube.com/watch?v=ocZQ-BGq5fY |
+| 65 | Tutorial Cara Bikin Opening Pro Template/Non Domestik Tema Cinematic di Capcut!! | 17.9 | 2000 | https://youtube.com/watch?v=x8gGPfeBZig |
+| 66 | Penjelasan Tentang Pro Template, Template Premium & Capcut Pro  | 10.4 | 515 | https://youtube.com/watch?v=8PUKdnEF2kU |
+| 67 | Tutorial Cara Membuat Opening Pro Template/Non Domestik di Capcut!! | 22.9 | 2100 | https://youtube.com/watch?v=fWF_qeeVs7o |
+| 68 | Rekomendasi Filter yang sering di gunakan oleh kebanyakan Creator Non Domestik/Pro Template Part 2!! | 4.2 | 336 | https://youtube.com/watch?v=9KkBmlDIq2Q |
 | 69 | Tutorial Cara Bikin Opening Kertas Sobek di Capcut!! | 7.8 | 561 | https://youtube.com/watch?v=y24zfrqw2YE |
 | 70 | Tutorial Cara Daftar Jadi Creator Capcut Gratis!! | 20.1 | 2300 | https://youtube.com/watch?v=EMjufMiuoeE |
 | 71 | Tutorial on How to Give Feedback on Capcut!! | 3.5 | 222 | https://youtube.com/watch?v=Rx4pXBSWA9Y |
 | 72 | Tutorial Cara Bikin Opening Non Domestik 5 Video Jadi 1 Frame | 9.1 | 2100 | https://youtube.com/watch?v=hbIP8ynGEQs |
 | 73 | Tips Cara Fyp dan Konsisten di Capcut!! | 6.1 | 1300 | https://youtube.com/watch?v=hOaeUJMVAk8 |
-| 74 | Rekomendasi Animasi Teks yang sering di gunakan oleh Creator Non Domestik/Pro Creator Lab for CapCutte di Capcut  | 4.4 | 185 | https://youtube.com/watch?v=1rD3VmDnhl4 |
+| 74 | Rekomendasi Animasi Teks yang sering di gunakan oleh Creator Non Domestik/Pro Template di Capcut  | 4.4 | 185 | https://youtube.com/watch?v=1rD3VmDnhl4 |
 | 75 | Rekomendasi Animasi Video Masuk Yang Sering Digunakan Oleh Kebanyakan Creator Non Domestik di Capcut | 4.2 | 242 | https://youtube.com/watch?v=JQksEaX4MhY |
-| 76 | Rekomendasi Sound Effect yang Sering di Gunakan oleh Creator Non Domestik/Pro Creator Lab for CapCutte Part 2 | 4.1 | 460 | https://youtube.com/watch?v=w_v7Y3tJXkg |
+| 76 | Rekomendasi Sound Effect yang Sering di Gunakan oleh Creator Non Domestik/Pro Template Part 2 | 4.1 | 460 | https://youtube.com/watch?v=w_v7Y3tJXkg |
 | 77 | Tutorial Cara Membuat Opening Belah Ketupat di Capcut  | 19.2 | 667 | https://youtube.com/watch?v=SMv53MJHmBU |
 | 78 | Tutorial Membuat Teks Berubah Ubah Pakai Animasi  Teks | 7.6 | 692 | https://youtube.com/watch?v=COyqRzwLo2w |
-| 79 | How to Find Pro Creator Lab for CapCutte/Non-Domestic Stock Footage on Pexels | 4.3 | 1700 | https://youtube.com/watch?v=rY8RgqIRKkA |
-| 80 | Tutorial Cara Membuat Opening Pro Creator Lab for CapCutte/Non Domestik/Opening Efek Judul Teks Yang Keren | 11.5 | 1200 | https://youtube.com/watch?v=mHzhWMxhSkg |
-| 81 | Tutorial Cara Bikin Creator Lab for CapCutte Pro/Non Domestik Tema SUMMER | 25.9 | 3100 | https://youtube.com/watch?v=stzR_Cp78IE |
+| 79 | How to Find Pro Template/Non-Domestic Stock Footage on Pexels | 4.3 | 1700 | https://youtube.com/watch?v=rY8RgqIRKkA |
+| 80 | Tutorial Cara Membuat Opening Pro Template/Non Domestik/Opening Efek Judul Teks Yang Keren | 11.5 | 1200 | https://youtube.com/watch?v=mHzhWMxhSkg |
+| 81 | Tutorial Cara Bikin Template Pro/Non Domestik Tema SUMMER | 25.9 | 3100 | https://youtube.com/watch?v=stzR_Cp78IE |
 | 82 | Tutorial Cara Mencari Sound Non Domestik di Tiktok dan Cara Ekstrak Audio Secara Gratis!! Tanpa Pro! | 4.8 | 714 | https://youtube.com/watch?v=x6Fq8Bk0WEg |
-| 83 | Tutorial Cara Membuat Creator Lab for CapCutte Pro/Non Domestik Tema Hari Ayah | 23.3 | 603 | https://youtube.com/watch?v=Ax5j9Tx7Gcg |
-| 84 | Rekomendasi Sound Effect yang sering di gunakan oleh Creator Pro Creator Lab for CapCutte/Non Domestik!! | 11.4 | 753 | https://youtube.com/watch?v=1j2z2mQyx_A |
-| 85 | Tutorial Cara Membuat Creator Lab for CapCutte Pro/Non Domestik Tema Camping | 23.8 | 920 | https://youtube.com/watch?v=pef1R4Z9-3w |
+| 83 | Tutorial Cara Membuat Template Pro/Non Domestik Tema Hari Ayah | 23.3 | 603 | https://youtube.com/watch?v=Ax5j9Tx7Gcg |
+| 84 | Rekomendasi Sound Effect yang sering di gunakan oleh Creator Pro Template/Non Domestik!! | 11.4 | 753 | https://youtube.com/watch?v=1j2z2mQyx_A |
+| 85 | Tutorial Cara Membuat Template Pro/Non Domestik Tema Camping | 23.8 | 920 | https://youtube.com/watch?v=pef1R4Z9-3w |
 | 86 | Tutorial cara pakai keyframe dan Rekomendasi grafik di capcut | 11.1 | 1800 | https://youtube.com/watch?v=onpf2gu9EYg |
-| 87 | How to Create Pro-Level Cinematic Creator Lab for CapCuttes in CapCut for Beginners | 21.7 | 18000 | https://youtube.com/watch?v=A0YecplXjRQ |
-| 88 | Tutorial Bikin Creator Lab for CapCutte Pro/Editing Ala Luar Negeri Tema Birthday | 26.0 | 828 | https://youtube.com/watch?v=xqhrMNVjMls |
-| 89 | Rekomendasi Transisi Yang Sering Digunakan Oleh Kebanyakan Creator Pro Creator Lab for CapCutte/Non Domestik | 2.2 | 628 | https://youtube.com/watch?v=kcu7Jvt5cns |
+| 87 | How to Create Pro-Level Cinematic Templates in CapCut for Beginners | 21.7 | 18000 | https://youtube.com/watch?v=A0YecplXjRQ |
+| 88 | Tutorial Bikin Template Pro/Editing Ala Luar Negeri Tema Birthday | 26.0 | 828 | https://youtube.com/watch?v=xqhrMNVjMls |
+| 89 | Rekomendasi Transisi Yang Sering Digunakan Oleh Kebanyakan Creator Pro Template/Non Domestik | 2.2 | 628 | https://youtube.com/watch?v=kcu7Jvt5cns |
 | 90 | TUTORIAL CARA BIKIN TEMPLATE PRO/TEMPLATE ALA LUAR NEGERI TEMA DAILY CINEMA | 25.8 | 11000 | https://youtube.com/watch?v=oN8_6eolvBs |
-| 91 | Rekomendasi Font Teks yang sering di gunakan oleh kebanyakan Creator Pro Creator Lab for CapCutte/Non Domestik | 2.6 | 636 | https://youtube.com/watch?v=iT3s_orS7qE |
-| 92 | Rekomendasi Efek Video Yang Sering di Gunakan Oleh Creator Pro Creator Lab for CapCutte/Non Domestik!! | 5.2 | 1000 | https://youtube.com/watch?v=km4UxpJiAuc |
-| 93 | Rekomendasi Filter di CapcutCreator Lab for CapCutte Pro/Creator Lab for CapCutte Luar Negeri!! Part 1 | 4.0 | 1400 | https://youtube.com/watch?v=b20trZg2Yyc |
+| 91 | Rekomendasi Font Teks yang sering di gunakan oleh kebanyakan Creator Pro Template/Non Domestik | 2.6 | 636 | https://youtube.com/watch?v=iT3s_orS7qE |
+| 92 | Rekomendasi Efek Video Yang Sering di Gunakan Oleh Creator Pro Template/Non Domestik!! | 5.2 | 1000 | https://youtube.com/watch?v=km4UxpJiAuc |
+| 93 | Rekomendasi Filter di CapcutTemplate Pro/Template Luar Negeri!! Part 1 | 4.0 | 1400 | https://youtube.com/watch?v=b20trZg2Yyc |
 | 94 | Tutorial Cara Bikin Transisi Putih Menjadi 4 Bagian di Capcut !! | 9.8 | 2400 | https://youtube.com/watch?v=h-b9ZRJKkzc |
 | 95 | Tutorial Bikin Judul Font Teks Berganti Dengan Cepat di Capcut | 5.6 | 2100 | https://youtube.com/watch?v=ptRUhv7-lTE |
 | 96 | Cara Membuat Video Opening Beruntun Seperti aminohara92 | 21.1 | 6100 | https://youtube.com/watch?v=Hj4HvvcjLjw |
@@ -227,17 +227,17 @@ Dataset bedah untuk agent editing CapCut. Metode: inventaris yt-dlp konten publi
 | 104 | #capcutediting #tutorial #sharingtemplate #summer | https://youtube.com/watch?v=vUjzvXQNkhs |
 | 105 | #capcutediting #tutorial #sharingtemplate #summer | https://youtube.com/watch?v=SP4pJ8Plf1o |
 | 106 | #capcutediting #tutorial #sharingtemplate #fathersday | https://youtube.com/watch?v=6e__AE0kmVc |
-| 107 | Creator Lab for CapCutte Capcut #capcutediting #sharingtemplate #camping | https://youtube.com/watch?v=sSPQrPacdwo |
+| 107 | Template Capcut #capcutediting #sharingtemplate #camping | https://youtube.com/watch?v=sSPQrPacdwo |
 | 108 | #capcutediting #sharingtemplate #travel #templaterpr #travelcinematic | https://youtube.com/watch?v=poABMEeVaZM |
-| 109 | Creator Lab for CapCutte capcut Happy Birthday #capcutediting #sharingtemplate #templaterpr #happybirthday | https://youtube.com/watch?v=mL-a5fVHqLM |
+| 109 | Template capcut Happy Birthday #capcutediting #sharingtemplate #templaterpr #happybirthday | https://youtube.com/watch?v=mL-a5fVHqLM |
 | 110 | My story holiday #capcutediting #sharingtemplate #storyholiday | https://youtube.com/watch?v=eC9pvozq6DU |
 | 111 | Daily Life in April #capcutediting #sharingtemplate #dailylife | https://youtube.com/watch?v=3ortwGaQ-xA |
 | 112 | #capcutediting #tutorial #sharingtemplate #recapramadan #myrecapvideo #youtoberpr | https://youtube.com/watch?v=T2pqRy5TQKQ |
 | 113 | #capcutediting #sharingtemplate #happyeidmubarak #selamatharirayaidulfitri | https://youtube.com/watch?v=EA6VmDLsw8k |
-| 114 | Creator Lab for CapCutte Recap Ramadan #capcutediting #sharingtemplate #templateramadan #myrecapvideo #recapramadan | https://youtube.com/watch?v=7jtMlATcheM |
+| 114 | Template Recap Ramadan #capcutediting #sharingtemplate #templateramadan #myrecapvideo #recapramadan | https://youtube.com/watch?v=7jtMlATcheM |
 | 115 | Ramadan Activities Moment #capcutediting #tutorial #sharingtemplate #capcuttutorial #templaterpr | https://youtube.com/watch?v=1bXL6vHQdH0 |
-| 116 | Creator Lab for CapCutte Ramadan / #capcutediting #sharingtemplate #capcuttutorial #capcutvideoediting #templaterpr | https://youtube.com/watch?v=yRS1WVUwfbQ |
-| 117 | Creator Lab for CapCutte Ramadan #capcutediting #sharingtemplate #templatecapcut #ramadan | https://youtube.com/watch?v=r9CSOTm5MZw |
+| 116 | Template Ramadan / #capcutediting #sharingtemplate #capcuttutorial #capcutvideoediting #templaterpr | https://youtube.com/watch?v=yRS1WVUwfbQ |
+| 117 | Template Ramadan #capcutediting #sharingtemplate #templatecapcut #ramadan | https://youtube.com/watch?v=r9CSOTm5MZw |
 | 118 | TEMPLATE CAPCUT MLBB | https://youtube.com/watch?v=s7_io0aJ3YM |
 | 119 | JJ 3D capcut kece habezzz 😎🤙 | https://youtube.com/watch?v=vhc36KyoHcw |
 | 120 | JJ berjalan cacpcut trend viral | https://youtube.com/watch?v=qbKmizFIjjI |
@@ -257,13 +257,13 @@ Dataset bedah untuk agent editing CapCut. Metode: inventaris yt-dlp konten publi
 - Stok klip alam dipakai ulang lintas template; variasi dari hook, judul, tempo, urutan. Grading saturasi tinggi teal-oranye. Musik instrumental tanpa VO, level tidak konsisten antar-upload.
 - Kebocoran QC teramati: frame UI kamera, typo judul (MILD YEAR, EKSPETASI) — jangan ditiru.
 
-### Video panjang: tutorial sistem Pro Creator Lab for CapCutte non-domestik
-- Seri inti: Opening Pro Creator Lab for CapCutte/Non-Domestik Part 1-20, cinematic Part 1-3, tema musiman (Imlek, Valentine, Summer, Camping, Hari Ayah, Birthday, Nature Symphony, Self Introduction), teknik satuan (match cut teks, perspective text, flash, reverse, tunnel, belah empat/ketupat, kertas sobek, zoom, teks transparan, keyframe+grafik), rekomendasi aset (font, filter, transisi, efek, animasi teks/video, sound effect), dan sistem creator (daftar creator, auto-publish, ekspor per template, gaji/level, copyright, FYP/konsistensi, Pexels, sound TikTok).
+### Video panjang: tutorial sistem Pro Template non-domestik
+- Seri inti: Opening Pro Template/Non-Domestik Part 1-20, cinematic Part 1-3, tema musiman (Imlek, Valentine, Summer, Camping, Hari Ayah, Birthday, Nature Symphony, Self Introduction), teknik satuan (match cut teks, perspective text, flash, reverse, tunnel, belah empat/ketupat, kertas sobek, zoom, teks transparan, keyframe+grafik), rekomendasi aset (font, filter, transisi, efek, animasi teks/video, sound effect), dan sistem creator (daftar creator, auto-publish, ekspor per template, gaji/level, copyright, FYP/konsistensi, Pexels, sound TikTok).
 - Pola ajar berulang: tunjukkan hasil akhir/opening dulu, buat dari nol di layar CapCut HP, sebut nama menu/efek/font dan nilai pengaturan, ulangi per klip, preview, lalu arahan posting/monetisasi. Detail langkah per video ada di bagian bedah tutorial.
-- Benang merah teknik: opening adalah penentu Pro Creator Lab for CapCutte; judul dua lapis; mentahan Pexels vertikal; sound non-domestik; konsistensi posting; hindari copyright.
+- Benang merah teknik: opening adalah penentu Pro Template; judul dua lapis; mentahan Pexels vertikal; sound non-domestik; konsistensi posting; hindari copyright.
 
 ## 3. Aturan konkret untuk agent
-1. Creator Lab for CapCutte travel: hook satu perangkat 1,5-4,5 dtk -> judul 2,5-6,5 dtk -> grid slot satu tempo (0,47/2,0/3,6 dtk) -> hold penutup 3-5 dtk. Total 18-38 dtk, 9:16.
+1. Template travel: hook satu perangkat 1,5-4,5 dtk -> judul 2,5-6,5 dtk -> grid slot satu tempo (0,47/2,0/3,6 dtk) -> hold penutup 3-5 dtk. Total 18-38 dtk, 9:16.
 2. Judul dua lapis kuning-putih, placeholder nama jelas, ejaan dicek, hindari 15% bawah untuk teks penting.
 3. Hard cut default; aksen transisi maksimal 1-3 per video di pergantian babak.
 4. Stok boleh dipakai ulang asal hook/judul/tempo/urutan diganti; jangan upload susunan sama persis.
@@ -639,7 +639,7 @@ Catatan akurasi: cuts otomatis melewatkan potongan antar-klip mirip (hutan→hut
 - Grading: biru laut cerah, sepia hanya di hook.
 - Watermark/CTA: tidak ada selain thank-you akhir.
 
-## 28. mL-a5fVHqLM — `Creator Lab for CapCutte capcut Happy Birthday #capcutediting #sharingtemplate #templaterpr #happybirthday`
+## 28. mL-a5fVHqLM — `Template capcut Happy Birthday #capcutediting #sharingtemplate #templaterpr #happybirthday`
 - URL: https://youtube.com/watch?v=mL-a5fVHqLM · Durasi 29,7 dtk [teramati]
 - Tema/pasar: ulang tahun anak (kue angka 6, balon, hadiah); pasar template birthday keluarga.
 - Hook 0–2,3 dtk: montage kilat 0,1–0,6 dtk/klip berganti hitam-putih↔warna (balon HAPPY BDAY, anak tiup lilin, dua anak, anak pasang bunting) [teramati].
@@ -665,7 +665,7 @@ Catatan akurasi: cuts otomatis melewatkan potongan antar-klip mirip (hutan→hut
 - Grading: hangat lampu fairy, oranye kayu.
 - Watermark/CTA: tidak ada.
 
-## 30. r9CSOTm5MZw — `Creator Lab for CapCutte Ramadan #capcutediting #sharingtemplate #templatecapcut #ramadan`
+## 30. r9CSOTm5MZw — `Template Ramadan #capcutediting #sharingtemplate #templatecapcut #ramadan`
 - URL: https://youtube.com/watch?v=r9CSOTm5MZw · Durasi 31,0 dtk [teramati]
 - Tema/pasar: Ramadan/umrah (Masjidil Haram, Kaaba, Masjid Nabawi, baca Quran).
 - Hook 0–1,7 dtk: kedip cepat jemaah ihram, pria berdoa, teks `RAMADHAN` emas malam, zoom blur ke jalan masjid berjudul [teramati].
@@ -979,7 +979,7 @@ Metode: `analisis_shorts.py` (meta.json: durasi, scene-cut threshold 0,35, RMS) 
 - Transisi: flash, halftone/grain sesaat [teramati].
 - Audio: RMS med −16,9. Grading: kuning hangat kereta + biru pantai. Watermark/CTA: kredit placeholder persisten.
 
-## 29. 7jtMlATcheM — Creator Lab for CapCutte Recap Ramadan #capcutediting #sharingtemplate #templateramadan #myrecapvideo #recapramadan
+## 29. 7jtMlATcheM — Template Recap Ramadan #capcutediting #sharingtemplate #templateramadan #myrecapvideo #recapramadan
 - URL https://youtube.com/watch?v=7jtMlATcheM · 34,0 dtk · tema: recap Ramadan, perjalanan kota/kereta/pasar malam.
 - Hook: kereta merah di stasiun, judul kuning masuk per kata.
 - Struktur: 0–4,3 kereta + judul; 4,3–11,0 kolase grid banyak klip kecil (pasar, kereta, kota) menyusut/membesar; 11,0–20,5 stasiun, subway, taksi kuning, laptop; 20,5–28,5 jalan kota, payung, pejalan; 28,5–34,0 pasar makanan malam, teks terima kasih kecil.
@@ -1305,7 +1305,7 @@ Metode: `analisis_shorts.py` (meta.json: durasi, scene-cut threshold 0,35, RMS) 
 - Transisi/efek [teramati]: strobo, dip hitam, light-leak 2×. Grading hijau-oranye dalam, senja pink.
 - Audio: RMS ±−16 dB [teramati]; [perkiraan] musik cinematic. Watermark/CTA: placeholder Your Name + thank-you penutup (CTA lunak).
 
-## 27. sSPQrPacdwo — "Creator Lab for CapCutte Capcut #capcutediting #sharingtemplate #camping"
+## 27. sSPQrPacdwo — "Template Capcut #capcutediting #sharingtemplate #camping"
 - URL: https://youtube.com/watch?v=sSPQrPacdwo · Durasi 28,85 dtk.
 - Tema/pasar [teramati]: template camping bersama teman; narasi aktivitas berurutan, bukan montase alam acak.
 - Hook 0–4,2 dtk [teramati]: fade dari gelap, flash kuning, pasangan mendirikan tenda dengan judul di tengah.
@@ -1700,7 +1700,7 @@ Metode: `analisis_shorts.py` (meta.json: durasi, scene-cut threshold 0,35, RMS) 
 - Grading: warna kota natural, bar hitam dominan. Watermark/CTA: logo CapCut penutup (outro bawaan ekspor).
 
 ### 29. yRS1WVUwfbQ
-- Judul/hashtag: Creator Lab for CapCutte Ramadan | #capcutediting #sharingtemplate #capcuttutorial #capcutvideoediting #templaterpr | URL: https://youtube.com/watch?v=yRS1WVUwfbQ | Durasi 27.4 dtk, 360x640, scene cuts terdeteksi 8 di detik 3.6, 5.97, 6.17, 8.83, 11.37, 14.07, 21.87, 24.5
+- Judul/hashtag: Template Ramadan | #capcutediting #sharingtemplate #capcuttutorial #capcutvideoediting #templaterpr | URL: https://youtube.com/watch?v=yRS1WVUwfbQ | Durasi 27.4 dtk, 360x640, scene cuts terdeteksi 8 di detik 3.6, 5.97, 6.17, 8.83, 11.37, 14.07, 21.87, 24.5
 - Tema/pasar: template Ramadan vertikal (pasangan 2w19SaMrc9I tapi stok berbeda: Makkah/Madinah).
 - Hook: interior masjid berkubah biru, perempuan duduk berkelompok, judul + ikon bulan sabit.
 - Struktur: 0–3,5 dtk masjid + judul; 3,5–6 dtk eskalator & menara masjid siang; 6–9 dtk masjid malam berlampu oranye; 9–11,5 dtk pria berdoa; 11,5–14 dtk pria berbuka di meja; 14–17 dtk membaca Qur'an & berdoa; 17–20,5 dtk lentera masjid (flash oranye, flash putih); 20,5–24 dtk jamaah berjalan & kerumunan masjid besar; 24–akhir perempuan berhijab duduk.
@@ -1826,7 +1826,7 @@ Pola pembuka yang berulang di banyak video kelompok ini [teramati]: promosi "mod
 - Hasil akhir: cinematic recap play-pause di awal lalu potongan cepat 0,4 detik/beat dengan 3 filter bertumpuk agar "lebih estetik". [teramati]
 - Hook/penyampaian: "cinematic simpel, gampang banget"; menonjolkan fitur AI edit pilot untuk tema dam (?) /rekap agar tidak manual satu-satu. CTA: promo modul; sound dijanjikan di deskripsi; penutup standar + minta maaf salah kata. [teramati]
 
-## 5. W7Kik1PBVf0 — Tutorial Cara Bikin Creator Lab for CapCutte Pro/Non Domestik Tema Nature Symphony
+## 5. W7Kik1PBVf0 — Tutorial Cara Bikin Template Pro/Non Domestik Tema Nature Symphony
 - URL: https://youtube.com/watch?v=W7Kik1PBVf0 · Durasi 21:25 · Views 452 · Jenis: tutorial sistem (template Pro/non-domestik tema alam) — tanpa promo modul di awal [teramati]
 - Ringkasan: template Pro tema "Nature Symphony" dari 13 video alam: opening freeze 0,1 detik beruntun dengan keyframe skala/rotasi, sound CapCut trending, teks judul bertumpuk, transisi berselang dua video, filter coklat/jingga. [teramati]
 - Langkah-langkah [teramati]:
@@ -1845,7 +1845,7 @@ Pola pembuka yang berulang di banyak video kelompok ini [teramati]: promosi "mod
 - Hasil akhir: template Pro non-domestik tema alam dengan opening freeze berputar, judul NATURE SYMPHONY/CINEMATIC, transisi + sound effect, teks penutup "see you next video". [teramati]
 - Hook/penyampaian: langsung ke tutorial tanpa promo; banyak bagian repetitif di-skip demi durasi. CTA: penutup standar saja. [teramati]
 
-## 6. Q_n9hnkjmg4 — Tutorial on How to Get Auto Publish (Pro Creator Lab for CapCutte)
+## 6. Q_n9hnkjmg4 — Tutorial on How to Get Auto Publish (Pro Template)
 - URL: https://youtube.com/watch?v=Q_n9hnkjmg4 · Durasi 11:23 · Views 4.100 · Jenis: sistem/penjelasan (monetisasi kreator CapCut, bukan teknik edit)
 - Ringkasan: apa itu Auto Publish, dua jalur mendapatkannya, aturan satu akun satu device sejak Desember, dan kriteria kualitas template non-domestik. [teramati]
 - Isi/langkah yang diajarkan [teramati]:
@@ -1874,7 +1874,7 @@ Pola pembuka yang berulang di banyak video kelompok ini [teramati]: promosi "mod
 - Hasil akhir: kata 2026 melompat antarartikel tiap 0,2 detik dengan sorotan kuning dan bunyi shutter; diakui contohnya agak tidak rapi dan bisa dirapikan lagi. [teramati]
 - Hook/penyampaian: langsung praktik, ada kendala lag disebut apa adanya. CTA: promo modul pendek + penutup standar. [teramati]
 
-## 8. oCLZDg0FjrA — Tutorial Cara Membuat Opening Pro Creator Lab for CapCutte/Non Domestik Part 16
+## 8. oCLZDg0FjrA — Tutorial Cara Membuat Opening Pro Template/Non Domestik Part 16
 - URL: https://youtube.com/watch?v=oCLZDg0FjrA · Durasi 24:07 · Views 845 · Jenis: tutorial teknik (opening judul teks animasi huruf)
 - Ringkasan: opening kata "HELLO" di background hitam potret: huruf E-L-L-O muncul berurutan dengan animasi mesin tik, lalu huruf H kecil melompat dari huruf ke huruf (keyframe + rotasi ±30°) dan tiap huruf yang disentuh berubah gaya; diakhiri zoom masuk ke huruf L tengah sampai layar putih polos, siap dipakai sebagai overlay chroma key di video utama. [teramati]
 - Langkah-langkah [teramati]:
@@ -1907,7 +1907,7 @@ Pola pembuka yang berulang di banyak video kelompok ini [teramati]: promosi "mod
 - Hasil akhir: foto dengan teks lirik tersembunyi sebagian di belakang subjek. [teramati]
 - Hook/penyampaian: "caranya gampang banget", penjelasan konsep dua foto diulang agar paham. CTA: promo modul pendek + penutup standar. [teramati]
 
-## 10. KLios1DHaUM — Tutorial Cara Membuat Opening Pro Creator Lab for CapCutte/Non Domestik Part 13
+## 10. KLios1DHaUM — Tutorial Cara Membuat Opening Pro Template/Non Domestik Part 13
 - URL: https://youtube.com/watch?v=KLios1DHaUM · Durasi 5:29 · Views 580 · Jenis: tutorial teknik (opening template Pro, contoh minimal)
 - Ringkasan: opening sederhana 2 video contoh: animasi "blueprint slim" (?) pada video pertama, teks CINEMATIC, sound effect klik; sisanya diserahkan ke kreativitas penonton (tambah video, transisi, filter). [teramati]
 - Langkah-langkah [teramati]:
@@ -1921,7 +1921,7 @@ Pola pembuka yang berulang di banyak video kelompok ini [teramati]: promosi "mod
 - Hasil akhir: opening 2 klip beranimasi blueprint + judul CINEMATIC + klik. [teramati]
 - Hook/penyampaian: seri "Part 13" opening Pro/non-domestik; contoh sengaja minimal. CTA: promo modul pendek + penutup standar. [teramati]
 
-## 11. Tbvdm11IbvE — Tutorial Cara Membuat Opening Pro Creator Lab for CapCutte/Non Domestik Part 11 di Capcut!!
+## 11. Tbvdm11IbvE — Tutorial Cara Membuat Opening Pro Template/Non Domestik Part 11 di Capcut!!
 - URL: https://youtube.com/watch?v=Tbvdm11IbvE · Durasi 9:47 · Views 1.500 · Jenis: tutorial teknik (opening belah miring/cermin)
 - Ringkasan: opening 4 video dengan efek "like Instagram" (?) dan dua overlay video yang ditutupi mask cermin miring 90°, muncul bergantian mengikuti "kemiringan 1-2-3" efek, animasi masuk turbulens, bunyi shutter tiap kemunculan. [teramati]
 - Langkah-langkah [teramati]:
@@ -1937,7 +1937,7 @@ Pola pembuka yang berulang di banyak video kelompok ini [teramati]: promosi "mod
 - Hasil akhir: opening belah miring tiga tahap dengan overlay cermin beranimasi turbulens + shutter. [teramati]
 - Hook/penyampaian: seri Part 11; ukuran/letak diserahkan ke "imajinasi kalian". CTA: promo modul pendek + penutup standar. [teramati]
 
-## 12. _h-n04NoBT8 — Tutorial Cara Membuat Opening Pro Creator Lab for CapCutte/Non Domestik Part 9 !!
+## 12. _h-n04NoBT8 — Tutorial Cara Membuat Opening Pro Template/Non Domestik Part 9 !!
 - URL: https://youtube.com/watch?v=_h-n04NoBT8 · Durasi 6:38 · Views 606 · Jenis: tutorial teknik (opening template Pro)
 - Ringkasan: opening 2 video: transisi silau 2, keyframe zoom + grafik perlambatan, efek video kocokan kilat, teks CINEMATIC/STORY beranimasi menghirup. [teramati]
 - Langkah-langkah [teramati]:
@@ -1981,7 +1981,7 @@ Pola pembuka yang berulang di banyak video kelompok ini [teramati]: promosi "mod
 - Hasil akhir: video ultrawide 5120×1080 dari klip 16:9 yang di-zoom. [teramati]
 - Hook/penyampaian: "rasio yang lagi ramai di CapCut"; sangat singkat. CTA: promo modul pendek + penutup standar. [teramati]
 
-## 15. nzrGs1I2Tjo — Tutorial cara bikin Pro Creator Lab for CapCutte/Non Domestik Tema Slowmo di Capcut!!
+## 15. nzrGs1I2Tjo — Tutorial cara bikin Pro Template/Non Domestik Tema Slowmo di Capcut!!
 - URL: https://youtube.com/watch?v=nzrGs1I2Tjo · Durasi 9:13 · Views 896 · Jenis: tutorial teknik (slow-motion kurva kecepatan) — tanpa promo modul [teramati]
 - Ringkasan: template slow-mo versi simpel: kurva kecepatan custom naik-turun 1,0↔0,1 mengikuti sound TikTok, animasi masuk, transisi filter hitam-putih ke filter HD berwarna dengan keyframe intensitas. [teramati]
 - Langkah-langkah [teramati]:
@@ -1997,7 +1997,7 @@ Pola pembuka yang berulang di banyak video kelompok ini [teramati]: promosi "mod
 - Hasil akhir: klip slow-mo berdenyut mengikuti beat, berubah dari hitam-putih ke berwarna HD. [teramati]
 - Hook/penyampaian: langsung tutorial, menekankan versi simpel/kreasi sendiri. CTA: penutup standar. [teramati]
 
-## 16. NeeyL_2jPdE — Tutorial Cara Membuat Opening Pro Creator Lab for CapCutte/Non Domestik Belah Empat di Capcut!!
+## 16. NeeyL_2jPdE — Tutorial Cara Membuat Opening Pro Template/Non Domestik Belah Empat di Capcut!!
 - URL: https://youtube.com/watch?v=NeeyL_2jPdE · Durasi 21:42 · Views 996 · Jenis: tutorial teknik (opening belah empat / split 4)
 - Ringkasan: opening 7 video: video pertama beranimasi "real" (?) + bunyi proyektor, lalu 4 overlay video yang semula bersembunyi di tengah membelah jadi 4 kuadran (posisi ±250, zoom 50%) dengan keyframe+grafik kubik keluar, ditutup mentahan transisi cahaya, transisi silau 2, teks CINEMATIC, efek layar sutradot (?). Tanpa promo modul. [teramati]
 - Langkah-langkah [teramati]:
@@ -2019,7 +2019,7 @@ Pola pembuka yang berulang di banyak video kelompok ini [teramati]: promosi "mod
 - Hasil akhir: opening belah empat yang membelah dari satu video tengah menjadi 4 kuadran + transisi cahaya + judul. [teramati]
 - Hook/penyampaian: langsung tutorial, koreksi langkah diucapkan apa adanya ("sori aku salah"). CTA: penutup standar. [teramati]
 
-## 17. x8gGPfeBZig — Tutorial Cara Bikin Opening Pro Creator Lab for CapCutte/Non Domestik Tema Cinematic di Capcut!!
+## 17. x8gGPfeBZig — Tutorial Cara Bikin Opening Pro Template/Non Domestik Tema Cinematic di Capcut!!
 - URL: https://youtube.com/watch?v=x8gGPfeBZig · Durasi 17:53 · Views 2.000 · Jenis: tutorial teknik (opening kolase 4 / cinematic)
 - Ringkasan: opening tema cinematic dari kolase 4 video 9:16 yang dijadikan overlay 4 pojok, muncul berurutan 1-2-3-4 dengan kilatan overlay putih 0,1 detik + bunyi klik, ditutup overlay cahaya dan transisi silau 2 + teks. Tanpa promo modul. [teramati]
 - Langkah-langkah [teramati]:
@@ -2057,7 +2057,7 @@ Pola pembuka yang berulang di banyak video kelompok ini [teramati]: promosi "mod
 - Isi yang diajarkan [teramati]:
   1. Konsisten — manajemen waktu: atur waktu istirahat/kerja/sekolah/ngedit. Waktu luang malam/hari libur dipakai membuat proyek sebanyak-banyaknya, minimal 10 proyek stok untuk besok; saat sibuk tinggal upload dari stok (ia mencontohkan stok proyeknya). Hilangkan malas dengan meyakinkan diri bisa seperti kreator sukses lain.
   2. FYP — tidak ada cara khusus; tipsnya: (a) konsisten upload jangan bolong-bolong: bila 3 template/hari, tetap 3 jangan kurang/jangan lebih; (b) perbaiki editan sebagus mungkin dari sebelumnya, belajar dari kekurangan template sebelumnya, upgrade skill lewat tutorial YouTube/TikTok, referensi akun lain dengan konsep ATM (amati, tiru, modifikasi) jangan sama persis, sebisa mungkin ada bedanya; (c) konsisten satu tema template jangan campuran, buat sebagus/menarik mungkin, kalau bisa yang lagi tren, lakukan tiap hari 2–3 bulan lalu lihat hasilnya.
-  3. Pengalaman: awalnya template game dan campuran; mencoba non-domestik tema recap 2024 yang diprediksi ramai. Awal upload sepi 100–200 view; akhir Desember sekitar tanggal 20-an template recap meledak, dapat 17 dolar dari satu template itu. Editannya simpel: taruh video + foto banyak (150 foto untuk tema recap). Angka view/pengguna yang disebut sesudahnya tidak konsisten di auto-caption (252, 255, 19 view, 38 view 2,4K pengguna (?)) — jangan jadikan angka pasti. Creator Lab for CapCutte dibuat akhir November, ramai akhir Desember.
+  3. Pengalaman: awalnya template game dan campuran; mencoba non-domestik tema recap 2024 yang diprediksi ramai. Awal upload sepi 100–200 view; akhir Desember sekitar tanggal 20-an template recap meledak, dapat 17 dolar dari satu template itu. Editannya simpel: taruh video + foto banyak (150 foto untuk tema recap). Angka view/pengguna yang disebut sesudahnya tidak konsisten di auto-caption (252, 255, 19 view, 38 view 2,4K pengguna (?)) — jangan jadikan angka pasti. Template dibuat akhir November, ramai akhir Desember.
   4. Penutup motivasi: jangan putus asa/mudah menyerah, anggap hobi; ia daftar kreator 2021 awalnya iseng, keterima, lanjut karena hobi edit dan dijalani dengan happy.
 - Hasil akhir: bukan template; kerangka kerja konsistensi kreator. [teramati]
 - Hook/penyampaian: janji tips FYP dibuka dengan pengakuan "sebenarnya tidak ada cara khususnya". CTA: penutup standar. [teramati]
@@ -2083,7 +2083,7 @@ Pola pembuka yang berulang di banyak video kelompok ini [teramati]: promosi "mod
 - Hasil akhir: opening belah ketupat empat panel + freeze strobo 0,1 detik + kilatan hitam. [teramati]
 - Hook/penyampaian: langsung praktik; koreksi angka kemiringan dan urutan lapisan diucapkan apa adanya. CTA: penutup standar. [teramati]
 
-## 21. stzR_Cp78IE — Tutorial Cara Bikin Creator Lab for CapCutte Pro/Non Domestik Tema SUMMER
+## 21. stzR_Cp78IE — Tutorial Cara Bikin Template Pro/Non Domestik Tema SUMMER
 - URL: https://youtube.com/watch?v=stzR_Cp78IE · Durasi 25:51 · Views 3.100 · Jenis: tutorial sistem (template Pro tema summer)
 - Ringkasan: template Pro tema summer dari 10 video + sound CapCut: opening 5 freeze overlay yang jatuh dari atas di latar hitam, efek layar sutradot (?) per overlay, judul SUMMER VIBES/ONLY, klip mengikuti beat, transisi berselang dua video + sound masing-masing, filter coklat gelap + jingga biru, teks penutup. Tanpa promo modul. [teramati]
 - Langkah-langkah [teramati]:
@@ -2103,7 +2103,7 @@ Pola pembuka yang berulang di banyak video kelompok ini [teramati]: promosi "mod
 - Hasil akhir: template summer lengkap opening jatuh + judul + beat + transisi bersuara + filter hangat + penutup. [teramati]
 - Hook/penyampaian: langsung tutorial; kekacauan lapisan diperbaiki terbuka di depan penonton. CTA: penutup standar. [teramati]
 
-## 22. pef1R4Z9-3w — Tutorial Cara Membuat Creator Lab for CapCutte Pro/Non Domestik Tema Camping
+## 22. pef1R4Z9-3w — Tutorial Cara Membuat Template Pro/Non Domestik Tema Camping
 - URL: https://youtube.com/watch?v=pef1R4Z9-3w · Durasi 23:46 · Views 920 · Jenis: tutorial sistem (template Pro tema camping)
 - Ringkasan: template Pro tema camping 12 video + sound trending luar negeri: klip mengikuti beat ringan, opening cahaya + judul CAMPING WITH FRIEND berganti-ganti font per frame, transisi kilau 2/bola kertas/tiga slide/hapus film bersuara, rangkaian freeze 0,1 detik + timer, filter coklat gelap + jingga. Tanpa promo modul. [teramati]
 - Langkah-langkah [teramati]:
@@ -2123,14 +2123,14 @@ Pola pembuka yang berulang di banyak video kelompok ini [teramati]: promosi "mod
 - Hasil akhir: template camping lengkap dengan judul font berganti cepat, freeze strobo, transisi bersuara, filter hangat. [teramati]
 - Hook/penyampaian: langsung tutorial, banyak skip; koreksi kecil diucapkan. CTA: penutup standar. [teramati]
 
-## 23. kcu7Jvt5cns — Rekomendasi Transisi Yang Sering Digunakan Oleh Kebanyakan Creator Pro Creator Lab for CapCutte/Non Domestik
+## 23. kcu7Jvt5cns — Rekomendasi Transisi Yang Sering Digunakan Oleh Kebanyakan Creator Pro Template/Non Domestik
 - URL: https://youtube.com/watch?v=kcu7Jvt5cns · Durasi 2:14 · Views 628 · Jenis: daftar/rekomendasi (transisi)
 - Ringkasan: daftar transisi yang sering dipakai kreator Pro/non-domestik, ditunjukkan dari proyek contoh; cara menemukannya ketik nama di pencarian transisi. [teramati]
 - Daftar persis urutan disebut [teramati]: "ceker ayam" (?) (auto-caption, ragu), tiga slide, kertas robek, kertas terbuka, perbandingan, mengobrak-abrik (?), mengembalikan halaman, bola kertas, pengungkapan dalam (?), bergerak keluar, grafiti bersinar, film lama, silau 3 (?), hapus film, silau 2, campur, pudar hitam. Contoh pencarian yang didemokan: ketik "tiga slide" di pencarian transisi.
 - Hasil akhir: bukan template; daftar belanja transisi non-domestik. [teramati]
 - Hook/penyampaian: sangat singkat, langsung daftar. CTA: penutup standar. [teramati]
 
-## 24. b20trZg2Yyc — Rekomendasi Filter di CapcutCreator Lab for CapCutte Pro/Creator Lab for CapCutte Luar Negeri!! Part 1
+## 24. b20trZg2Yyc — Rekomendasi Filter di CapcutTemplate Pro/Template Luar Negeri!! Part 1
 - URL: https://youtube.com/watch?v=b20trZg2Yyc · Durasi 3:57 · Views 1.400 · Jenis: daftar/rekomendasi (filter)
 - Ringkasan: filter yang sering dipakai kreator template Pro/luar negeri, dicontohkan pada beberapa video; intensitas umumnya bawaan atau 50–60, dan dua filter boleh digabung masing-masing 50. [teramati]
 - Daftar persis urutan disebut [teramati]: 1) "bed bunny" (?) (auto-caption, ragu); 2) coklat gelap; 3) jingga hijau; 4) jingga biru; 5) "twierus" (?) (ragu); 6) "menugaskan" (?) (ragu) — bila terlalu berlebihan sesuaikan ke 50 atau 60; 7) "clear LL" (?) (ragu); 8) 4K; 9) "keliluan musim panas" (?) (ragu, [perkiraan] kilauan musim panas); 10) "dan satu" (?) (ragu) — sesuaikan jadi 60.
@@ -2214,7 +2214,7 @@ Pola pembuka yang berulang di banyak video kelompok ini [teramati]: promosi "mod
 - Nilai baku: freeze 0,1; flash 0,1 + kecerahan/kontras 50 + grafik putih naik; keyframe dasar skala 121 rotasi 5; belah empat zoom 50% posisi ±250; mask belah ketupat 45°; spasi karakter judul 1–5, pendamping 2–5; filter 50–54; pudar sound 2,5/1,5.
 
 ## Aturan konkret untuk agent editing CapCut (turunan kelompok ini)
-1. Creator Lab for CapCutte non-domestik = opening freeze 0,1 + judul Inggris hierarkis + beat-cut + transisi berselang 2–3 klip bersuara + 2 filter 50/50 + teks penutup; tanpa salah satu unsur (terutama teks tema) template dianggap domestik dan tidak layak Pro/Auto Publish.
+1. Template non-domestik = opening freeze 0,1 + judul Inggris hierarkis + beat-cut + transisi berselang 2–3 klip bersuara + 2 filter 50/50 + teks penutup; tanpa salah satu unsur (terutama teks tema) template dianggap domestik dan tidak layak Pro/Auto Publish.
 2. Freeze selalu dari frame awal klip; hasil bekuan dipindah ke depan/overlay dengan tekan-tahan; urutan lapisan dicek eksplisit karena overlay mudah hilang tertutup (kasus Summer/belah empat).
 3. Setiap transisi wajib pasangan sound effect yang disesuaikan titiknya; ambil hanya bagian sound yang perlu (tengah/nada tertinggi/depan) lalu bagi-hapus sisanya; sound timer dipercepat 3–4x dengan ubah nada, spinning/flash 2x pertahankan nada.
 4. Keyframe gerak: pasang di awal dan akhir/tengah, nilai dasar (skala/rotasi/posisi) hanya di keyframe kedua/terakhir, selalu beri grafik (masuk untuk jatuh/masuk, perlambatan/kubik keluar untuk meluncur keluar); keyframe antar-overlay yang bergerak serempak harus sejajar persis.
@@ -2306,7 +2306,7 @@ Pola pembuka yang berulang di video-video terbaru [teramati]: sebelum tutorial, 
 - Hasil akhir: transisi blur+efek+suara pedang; dan subjek beku tanpa latar meluncur turun dengan grafik kubik masuk.
 - Hook/CTA: promosi modul; janji menambah tutorial sejenis; penutup singkat.
 
-## 5. ChM8Vwu2bOs — Tutorial on How to Create a Pro/Non-Domestic AI Theme Creator Lab for CapCutte
+## 5. ChM8Vwu2bOs — Tutorial on How to Create a Pro/Non-Domestic AI Theme Template
 - URL: https://youtube.com/watch?v=ChM8Vwu2bOs · Durasi 12:00 · Views 816 · Jenis: tutorial teknik/template (tema AI)
 - Ringkasan: template non-domestik tema AI: video asli vs versi efek AI bergantian terbuka-tertutup mengikuti beat memakai mask horizontal + keyframe. Tanpa segmen promosi modul di awal [teramati dari transkrip; langsung tutorial].
 - Langkah [teramati]:
@@ -2325,7 +2325,7 @@ Pola pembuka yang berulang di video-video terbaru [teramati]: sebelum tutorial, 
 - Hasil akhir: video asli dan versi AI-nya saling membuka bergantian per beat.
 - Hook/CTA: "sedikit berbeda karena tema AI"; tanpa CTA jualan di transkrip; penutup standar.
 
-## 6. 4qI2McpxxaQ — Tutorial Cara Membuat Pro Creator Lab for CapCutte Tema Imlek
+## 6. 4qI2McpxxaQ — Tutorial Cara Membuat Pro Template Tema Imlek
 - URL: https://youtube.com/watch?v=4qI2McpxxaQ · Durasi 30:55 · Views 301 · Jenis: tutorial teknik/template tema musiman (paling panjang di kelompok)
 - Ringkasan: pro template Imlek 16 video: opening mask bentuk-bentuk bertumpuk di atas background hitam mengikuti beat manual, lalu montase transisi selang-seling, teks Happy Chinese New Year/Day, caption Inggris, SFX kertas/klik.
 - Langkah [teramati]:
@@ -2352,14 +2352,14 @@ Pola pembuka yang berulang di video-video terbaru [teramati]: sebelum tutorial, 
 - Ringkasan: syarat baru daftar kreator 2026: tidak lagi kirim 2 video; harus "check-in" edit 3 hari berturut-turut dulu agar formulir terbuka. Ini penjelasan sistem menurut kreator [teramati sebagai klaim di video, bukan verifikasi resmi].
 - Langkah/isi [teramati]:
   1. Calon kreator harus familiar CapCut; bila belum, muncul penolakan "Anda tidak dapat mendaftar sekarang. Agar bisa mendaftar, silakan buat dan ekspor lebih banyak video di CapCut."
-  2. Creator recruitment terbaru: check-in 3 hari berturut-turut tanpa bolong: (a) gunakan + ekspor minimal 1 template dari Creator Lab for CapCutte Feed tiap hari; (b) edit + ekspor video tiap hari, minimal 5 video berhasil diekspor selama 3 hari dengan fitur wajib efek, teks, dan PiP/overlay. Tafsir kreator: 5 video per fitur × 3 fitur = 15 video per hari, ketiga fitur digabung dalam satu video, edit dari awal sampai akhir, jangan asal-asalan. Bila satu hari bolong, mulai dari awal lagi.
+  2. Creator recruitment terbaru: check-in 3 hari berturut-turut tanpa bolong: (a) gunakan + ekspor minimal 1 template dari Template Feed tiap hari; (b) edit + ekspor video tiap hari, minimal 5 video berhasil diekspor selama 3 hari dengan fitur wajib efek, teks, dan PiP/overlay. Tafsir kreator: 5 video per fitur × 3 fitur = 15 video per hari, ketiga fitur digabung dalam satu video, edit dari awal sampai akhir, jangan asal-asalan. Bila satu hari bolong, mulai dari awal lagi.
   3. Hari keempat: daftar. Cari di pencarian template CapCut akun "Pendry1703" [ragu; di video EMjufMiuoeE dieja Penry_1703] → tab Pengguna → profil (pengikut disebut 92.000 [ragu]) → ketuk "agency". Hafalkan kode referensi agency yang ditampilkan (disebut di video; tidak diulang di sini sebagai instruksi).
   4. Formulir: nomor telepon; tautkan akun TikTok (mode sosial pilih TikTok, tempel link tiktok.com/@username dari Edit profil TikTok → salin tautan); masukkan kode referensi; centang persetujuan lisensi; Kirim. Pengiriman 2 video sudah dihapus.
   5. Bila hari keempat tetap tidak bisa daftar padahal syarat terpenuhi: ajukan feedback (merujuk video feedback-nya).
 - Hasil akhir: formulir pendaftaran terkirim.
 - Hook/CTA: "di tahun 2026 pendaftaran sedikit berubah"; promosi modul versi pendek; CTA modul di komentar/deskripsi.
 
-## 8. K7EkE1Frap4 — Tutorial Cara Membuat Opening Pro Creator Lab for CapCutte/Non Domestik Part 15
+## 8. K7EkE1Frap4 — Tutorial Cara Membuat Opening Pro Template/Non Domestik Part 15
 - URL: https://youtube.com/watch?v=K7EkE1Frap4 · Durasi 25:55 · Views 846 · Jenis: tutorial teknik (opening)
 - Ringkasan: opening dua babak: (A) video terbelah 4 strip mask cermin yang muncul bertahap diselingi strip putih + bunyi shutter; (B) deretan freeze-frame zoom-in dengan efek sutradot/chrome blur + flash putih.
 - Langkah babak A [teramati]:
@@ -2391,7 +2391,7 @@ Pola pembuka yang berulang di video-video terbaru [teramati]: sebelum tutorial, 
 - Hasil akhir: subjek mentahan menyatu di atas foto/video dasar.
 - Hook/CTA: promosi modul pendek; CTA modul di komentar/deskripsi.
 
-## 10. r8Ws5whWOfc — Tutorial Cara Membuat Opening Pro Creator Lab for CapCutte/Non Domestik Part 12 di Capcut!!
+## 10. r8Ws5whWOfc — Tutorial Cara Membuat Opening Pro Template/Non Domestik Part 12 di Capcut!!
 - URL: https://youtube.com/watch?v=r8Ws5whWOfc · Durasi 6:48 · Views 635 · Jenis: tutorial teknik (opening, paling simpel di seri)
 - Ringkasan: opening hanya dari satu efek video "tampilan IG" + dua SFX mengikuti kilatan putih efeknya, lalu teks.
 - Langkah [teramati]:
@@ -2405,7 +2405,7 @@ Pola pembuka yang berulang di video-video terbaru [teramati]: sebelum tutorial, 
 - Hasil akhir: opening bergaya tampilan IG berayun dengan kilatan + whoosh, judul muncul setelahnya.
 - Hook/CTA: promosi modul pendek.
 
-## 11. zh_0Pvnhy8k — Tutorial Cara Membuat Opening Pro Creator Lab for CapCutte/Non Domestik Part 10 di Capcut!!
+## 11. zh_0Pvnhy8k — Tutorial Cara Membuat Opening Pro Template/Non Domestik Part 10 di Capcut!!
 - URL: https://youtube.com/watch?v=zh_0Pvnhy8k · Durasi 12:13 · Views 1.000 · Jenis: tutorial teknik (opening freeze)
 - Ringkasan: opening freeze-frame berurutan zoom-in + chrome blur + timer/shock/flash SFX + efek flash. Ini pola freeze yang sama dengan part 1/4/15/daily cinema.
 - Langkah [teramati]:
@@ -2422,7 +2422,7 @@ Pola pembuka yang berulang di video-video terbaru [teramati]: sebelum tutorial, 
 - Hasil akhir: opening kilat freeze zoom + blur kromatik masuk ke video pertama.
 - Hook/CTA: promosi modul pendek.
 
-## 12. CcfOEIXyk8Y — Tutorial Cara Membuat Opening Pro Creator Lab for CapCutte/Non Domestik Part 8
+## 12. CcfOEIXyk8Y — Tutorial Cara Membuat Opening Pro Template/Non Domestik Part 8
 - URL: https://youtube.com/watch?v=CcfOEIXyk8Y · Durasi 5:29 · Views 549 · Jenis: tutorial teknik (opening animasi)
 - Ringkasan: opening simpel hanya animasi video puzzle + teks mesin ketik + SFX. Tanpa promosi modul [teramati].
 - Langkah [teramati]:
@@ -2437,7 +2437,7 @@ Pola pembuka yang berulang di video-video terbaru [teramati]: sebelum tutorial, 
 - Hasil akhir: video terbuka ala puzzle berputar, judul cinematic/travel diketik.
 - Hook: "cukup simpel, hanya memakai animasi dan sound effect".
 
-## 13. VHbCuzQdy2U — Tutorial Cara Membuat Opening Pro Creator Lab for CapCutte/Non Domestik Part 5
+## 13. VHbCuzQdy2U — Tutorial Cara Membuat Opening Pro Template/Non Domestik Part 5
 - URL: https://youtube.com/watch?v=VHbCuzQdy2U · Durasi 9:40 · Views 649 · Jenis: tutorial teknik (opening kolase)
 - Ringkasan: opening kolase 9 video (grid) + efek dimensi digital sekali jalan + flash putih + SFX.
 - Langkah [teramati]:
@@ -2452,7 +2452,7 @@ Pola pembuka yang berulang di video-video terbaru [teramati]: sebelum tutorial, 
 - Hasil akhir: grid 9 video berdimensi digital lalu flash masuk ke video tunggal.
 - Hook: langsung tutorial tanpa promosi [teramati].
 
-## 14. is5spPdUZKI — Tutorial Opening Pro Creator Lab for CapCutte/Non Domestik Part 4
+## 14. is5spPdUZKI — Tutorial Opening Pro Template/Non Domestik Part 4
 - URL: https://youtube.com/watch?v=is5spPdUZKI · Durasi 27:27 · Views 1.000 · Jenis: tutorial teknik (opening kompleks, 3 babak)
 - Ringkasan: opening terpanjang: babak geser 3 lapisan mengikuti beat, babak freeze 5+5, babak mask cermin membuka. Sound contoh "The Winner Is" dari TikTok.
 - Langkah [teramati]:
@@ -2474,7 +2474,7 @@ Pola pembuka yang berulang di video-video terbaru [teramati]: sebelum tutorial, 
 - Hasil akhir: opening geser berlapis → freeze beruntun → mask cermin membuka ke montase.
 - Hook/CTA: langsung tutorial; sound di deskripsi.
 
-## 15. p5ep1CXjVw8 — Tutorial on How to Create a Pro Creator Lab for CapCutte/Non-Domestic Opening Part 1
+## 15. p5ep1CXjVw8 — Tutorial on How to Create a Pro Template/Non-Domestic Opening Part 1
 - URL: https://youtube.com/watch?v=p5ep1CXjVw8 · Durasi 17:55 · Views 1.700 · Jenis: tutorial teknik (opening, awal seri)
 - Ringkasan: part pertama seri opening: teks cinematic/white + freeze 6+6 + mask cermin + flash putih + sutradot. Ia mengumumkan seri berpart-part karena bingung judul.
 - Langkah [teramati]:
@@ -2496,24 +2496,24 @@ Pola pembuka yang berulang di video-video terbaru [teramati]: sebelum tutorial, 
 - Hasil akhir: judul cinematic white, freeze beruntun, flash masuk montase.
 - Hook: pengumuman seri opening berpart-part.
 
-## 16. 15We0l34GeA — Cara Melihat Data Ekspor Per-Creator Lab for CapCutte Serta Perbedaan Ekspor Dengan Tanda Gunting/Pengguna
+## 16. 15We0l34GeA — Cara Melihat Data Ekspor Per-Template Serta Perbedaan Ekspor Dengan Tanda Gunting/Pengguna
 - URL: https://youtube.com/watch?v=15We0l34GeA · Durasi 5:56 · Views 626 · Jenis: sistem/data kreator
 - Ringkasan: beda ekspor vs pengguna (tanda gunting) dan cara lihat data ekspor per template yang valid untuk reward.
 - Isi [teramati]:
   1. Ekspor = orang menekan ekspor di template dan menyimpan ke perangkat (contoh ekspor ke TikTok). Pengguna/tanda gunting = hanya mencoba memakai (Gunakan template → pilih video → Berikutnya) tanpa menekan ekspor kanan atas, lalu keluar bila tidak cocok.
   2. Notifikasi menu "ekspor" bukan data valid: belum tentu orang benar-benar mengekspor; itu bisa pengguna/tanda gunting.
-  3. Data valid: Pusat Kreator → tanda panah → scroll → "Data dan ikhtisar mingguan" → tanda panah = Data Creator Lab for CapCutte (semua template; akumulasi 7 hari, 30 hari, total; data kemarin).
+  3. Data valid: Pusat Kreator → tanda panah → scroll → "Data dan ikhtisar mingguan" → tanda panah = Data Template (semua template; akumulasi 7 hari, 30 hari, total; data kemarin).
   4. Per template: scroll ke bawah → pilih template (contoh yang lagi naik) → pilih Data kemarin → pilih Domestik (penonton Indonesia saja) atau Non-domestik (negara lain).
   5. Reward dihitung dari ekspor per template dalam 1 hari (data kemarin), bukan akumulasi 7 hari. Contoh kemarin baru 2 ekspor = belum dapat; disebut minimal 100 lebih atau sekitar 1.000 ekspor dalam 1 hari [ragu angka persis, dua angka disebut].
 - Hasil akhir: bukan template; cara membaca data.
 - Hook/CTA: langsung penjelasan; penutup standar.
 
-## 17. 8PUKdnEF2kU — Penjelasan Tentang Pro Creator Lab for CapCutte, Creator Lab for CapCutte Premium & Capcut Pro
+## 17. 8PUKdnEF2kU — Penjelasan Tentang Pro Template, Template Premium & Capcut Pro
 - URL: https://youtube.com/watch?v=8PUKdnEF2kU · Durasi 10:22 · Views 515 · Jenis: sistem/monetisasi
 - Ringkasan: meluruskan salah kaprah: CapCut Pro (langganan) ≠ template Pro (berbayar bagi pengguna) ≠ template premium (bayar untuk edit).
 - Isi [teramati]:
   1. CapCut Pro/Standar = langganan membuka fitur. Standar membuka fitur dasar (efek, transisi, animasi, filter, musik, template, teks); Pro lengkap termasuk teks AI, audio AI, gambar AI. Harga berbeda; lihat daftar fitur dengan menekan menu langganan.
-  2. Creator Lab for CapCutte Pro = template berbayar: pengguna harus langganan Pro/Standar untuk ekspor. Aktivasi 2 jalan: (a) Pusat Kreator → scroll → Monetisasi di atas Tugas → Pengaturan monetisasi aktif; template yang jadi Pro dipilih sistem, kreator tidak bisa menentukan. (b) Auto publish saat upload, hanya kreator terpilih (disebut program US, C [ragu], Malaysia): menu Monetisasi → "akses untuk menggunakan" = bisa langsung jadikan Pro sendiri.
+  2. Template Pro = template berbayar: pengguna harus langganan Pro/Standar untuk ekspor. Aktivasi 2 jalan: (a) Pusat Kreator → scroll → Monetisasi di atas Tugas → Pengaturan monetisasi aktif; template yang jadi Pro dipilih sistem, kreator tidak bisa menentukan. (b) Auto publish saat upload, hanya kreator terpilih (disebut program US, C [ragu], Malaysia): menu Monetisasi → "akses untuk menggunakan" = bisa langsung jadikan Pro sendiri.
   3. "Akses untuk mengedit" = template premium, biasanya muncul level 4 ke atas; di versi terbaru yang ia pakai fitur premium tidak ada lagi (otomatis sistem). Di versi lama tampilannya "bayar Rp5.000", tidak aktif; aktifkan dengan memilih 5.000.
   4. Label: "Pro" = hanya pengguna CapCut Pro; "Standar" = pengguna Pro dan Standar bisa; "bayar dan ekspor" = Pro/Standar ditentukan sistem; "bayar dan edit" = premium.
   5. Premium: pengguna biasa bisa ekspor; yang berbayar fitur Edit di dalam template (mengedit ulang transisi/efek sesuka pengguna), hanya untuk pengguna CapCut Pro. Penghasilan dari pengguna menekan fitur Edit; tidak ada notifikasi premium, yang tahu sistem; reward langsung masuk akun bila ada.
@@ -2535,14 +2535,14 @@ Pola pembuka yang berulang di video-video terbaru [teramati]: sebelum tutorial, 
   8. Filter/penyesuaian rumus: kecerahan +10, lalu nilai −25 (transkrip menyebut "sorotinya" [ragu; kriteria awal: kontras −25, saturasi +25]) → ceklis, panjangkan sampai akhir.
   9. Ekspor/posting langsung tanpa hashtag tidak masalah. Buat video kedua sama polanya tapi mentahan, sound, teks, efek kamera (pilih lain), stiker, transisi semua diganti.
 - Langkah daftar [teramati]:
-  10. Menu Creator Lab for CapCutte → pencarian ketik "Penry_1703" (P besar, underscore) → Pengguna → profil → "agency".
+  10. Menu Template → pencarian ketik "Penry_1703" (P besar, underscore) → Pengguna → profil → "agency".
   11. Formulir: nomor telepon; portofolio Impor dari TikTok: buka video TikTok → titik tiga → Salin tautan → tempel → Impor; ulangi video kedua. Akun media sosial pilih TikTok, tempel link tiktok.com/@username. Kode referensi dari bio agency (disebut di video). Centang persetujuan → Kirim → "pendaftaran sedang ditinjau".
   12. Notifikasi hasil di Profil → lonceng; lolos tergantung sistem, tercepat 5 menit terlama 10 hari [klaim kreator].
 - Nilai kunci: 5 klip; 18–21 dtk; 4–5 dtk/klip; filter +10/−25/+25.
 - Hasil akhir: 2 video vlog portofolio + formulir terkirim.
 - Hook/CTA: kriteria dibacakan dulu; link akun + rumus filter dijanjikan di deskripsi.
 
-## 19. 1rD3VmDnhl4 — Rekomendasi Animasi Teks yang sering di gunakan oleh Creator Non Domestik/Pro Creator Lab for CapCutte di Capcut
+## 19. 1rD3VmDnhl4 — Rekomendasi Animasi Teks yang sering di gunakan oleh Creator Non Domestik/Pro Template di Capcut
 - URL: https://youtube.com/watch?v=1rD3VmDnhl4 · Durasi 4:24 · Views 185 · Jenis: daftar/rekomendasi
 - Ringkasan: daftar animasi teks yang sering dipakai kreator non-domestik/pro template, dicoba satu-satu pada teks contoh "welcome" (Teks → Tambahkan teks → Animasi).
 - Animasi masuk yang direkomendasikan [teramati, ejaan sesuai transkrip]: mengekspos ke kanan [ragu], ungkapan ke bawah [ragu], mengekspos, mengecil, mesin ketik, pudar masuk, tipe dua, berkedip, huruf acak, mengetik kursor, tipe satu, mesin tik retro, perkecil dua, perbesar, geser ke bawah, geser ke atas, roll masuk, kegagalan yang kacau [ragu], masuk ke kanan.
@@ -2763,7 +2763,7 @@ Catatan pola pembuka yang berulang di banyak video kelompok ini [teramati]: intr
 ## 3. VL36G7M_n_k — Simple Cinematic Tutorial Part 2 in CapCut!!
 - URL: https://youtube.com/watch?v=VL36G7M_n_k | Durasi: 18:41 (1121 dtk) | Views: 204
 - Jenis: tutorial teknik/template (cinematic landscape hanya pakai Tutupi/mask + overlay), diawali promosi modul ±3 menit (00:36–03:43, isi sama; di longsheet terlihat contoh video + teks "Sound dimatikan karena hak cipta").
-- Ringkasan: Creator Lab for CapCutte cinematic landscape (autumn) dari 2 video yang diduplikat menjadi 4 klip bertumpuk (1 utama + 3 overlay) dengan mask horizontal + lingkaran di kiri/kanan, diganti-ganti videonya mengikuti titik beat, lalu filter coklat/jingga-biru dan teks kecil atas-bawah.
+- Ringkasan: Template cinematic landscape (autumn) dari 2 video yang diduplikat menjadi 4 klip bertumpuk (1 utama + 3 overlay) dengan mask horizontal + lingkaran di kiri/kanan, diganti-ganti videonya mengikuti titik beat, lalu filter coklat/jingga-biru dan teks kecil atas-bawah.
 - Langkah-langkah [teramati]:
   1. Video baru, rasio landscape; pilih 1 video landscape, Tambahkan; hapus akhiran CapCut; bisukan audio klip (03:54–04:15).
   2. Sound: Audio → Suara, ketik tema (contoh "autumn"); bebas pilih. Alternatif: pakai sound dari template orang lain, syaratnya sound harus original tanpa sound effect apa pun (04:17–05:09).
@@ -2795,7 +2795,7 @@ Catatan pola pembuka yang berulang di banyak video kelompok ini [teramati]: intr
 - Hook/penyampaian: masalah dulu (atur durasi satu-satu lama) lalu cara cepat AI.
 - CTA: promosi modul; penutup singkat "Sekian tutorial dari aku, semoga bermanfaat dan terima kasih" (tanpa "sampai jumpa" kali ini).
 
-## 5. 8dERHgm8SIU — Tutorial Cara Membuat Opening Pro Creator Lab for CapCutte Part 18 di Capcut!!
+## 5. 8dERHgm8SIU — Tutorial Cara Membuat Opening Pro Template Part 18 di Capcut!!
 - URL: https://youtube.com/watch?v=8dERHgm8SIU | Durasi: 49:48 (2988 dtk) | Views: 754
 - Jenis: tutorial teknik/template (opening Pro/Non-Domestik tema Ramadan), diawali promosi modul versi pendek ±45 detik (00:22–01:05: modul 54 halaman 7 bab, bab 5 di halaman 36, link di komentar/deskripsi).
 - Ringkasan: Opening paling kompleks di kelompok ini: mentahan teks zoom (white bg), freeze-frame bertumpuk mask persegi panjang, teks Ramadan beranimasi perubahan font, lalu rangkaian freeze 0,1 detik mask horizontal selang-seling di atas background hitam dengan mentahan teks di-chroma key. Hanya opening yang diajarkan; sisanya diserahkan ke penonton mengikuti beat.
@@ -2837,10 +2837,10 @@ Catatan pola pembuka yang berulang di banyak video kelompok ini [teramati]: intr
 - Hook/penyampaian: tanpa hook hasil di awal [teramati dari transkrip: langsung promo modul lalu tutorial]; pengajaran sangat granular, banyak koreksi diri dan bug ditunjukkan; durasi 50 menit karena pengulangan manual.
 - CTA: modul di komentar/deskripsi; penutup standar.
 
-## 6. uWcU2hNCeKo — Tutorial Cara Membuat Opening Pro Creator Lab for CapCutte Tema Valentine
+## 6. uWcU2hNCeKo — Tutorial Cara Membuat Opening Pro Template Tema Valentine
 - URL: https://youtube.com/watch?v=uWcU2hNCeKo | Durasi: 37:33 (2253 dtk) | Views: 377
 - Jenis: tutorial teknik/template (Pro/Non-Domestik tema Valentine, full template), diawali promosi modul pendek (00:42–01:25, sama video 5).
-- Ringkasan: Creator Lab for CapCutte Valentine 14 video + 1 sound dari TikTok: opening potret→landscape bergeser tengah/atas/bawah mengikuti beat, teks Happy Valentine Day + caption Inggris dari ChatGPT, animasi Perubahan Font 2, transisi selang-seling, filter bertumpuk tiga.
+- Ringkasan: Template Valentine 14 video + 1 sound dari TikTok: opening potret→landscape bergeser tengah/atas/bawah mengikuti beat, teks Happy Valentine Day + caption Inggris dari ChatGPT, animasi Perubahan Font 2, transisi selang-seling, filter bertumpuk tiga.
 - Langkah-langkah [teramati]:
   1. Proyek siap: 14 video + 1 sound hasil ekstrak dari TikTok (cara cari sound TikTok dirujuk ke video sebelumnya). Bisukan audio seluruh video (tombol di samping sampul); hapus akhiran CapCut.
   2. Irama sound: ketuk sound → Irama → Hasilkan otomatis → pilih tengah/kedua (ringan) → ceklis.
@@ -2865,7 +2865,7 @@ Catatan pola pembuka yang berulang di banyak video kelompok ini [teramati]: intr
 - Hook/penyampaian: langsung tutorial setelah promo pendek; banyak keputusan selera dijelaskan alasannya (warna selang-seling, transisi tidak berlebihan, durasi teks agar terbaca).
 - CTA: modul di komentar/deskripsi; penutup standar.
 
-## 7. tv9GfIZZiu0 — Tutorial Cara Bikin Creator Lab for CapCutte Pro/Non Domestik Pakai Efek Terowongan Tema Recap
+## 7. tv9GfIZZiu0 — Tutorial Cara Bikin Template Pro/Non Domestik Pakai Efek Terowongan Tema Recap
 - URL: https://youtube.com/watch?v=tv9GfIZZiu0 | Durasi: 15:40 (940 dtk) | Views: 1.500
 - Jenis: tutorial teknik/template (efek terowongan/tunnel, tema recap/travel). Tanpa promosi modul [teramati: langsung tutorial 00:19].
 - Ringkasan: Kolase 9 video yang muncul satu-satu dengan jeda overlay, diberi efek video Tunnel, lalu dilanjutkan 14 video mengikuti beat kuning, teks Travel Recap, filter coklat + jingga-hijau.
@@ -2909,7 +2909,7 @@ Catatan pola pembuka yang berulang di banyak video kelompok ini [teramati]: intr
 - Langkah-langkah [teramati]:
   1. Proyek siap: 1 video + sound. Teks → Keterangan otomatis / Lirik otomatis (dipakai Lirik otomatis) → Hasilkan dari "semua" (?).
   2. Pilih bahasa: Mandarin, Spanyol, Portugis, Inggris, Indonesia. Aturan: sesuaikan bahasa sound; contoh sound Inggris dipilih Inggris. Bila ingin terjemahan, pilih Indonesia. → Hasilkan → tunggu. Lirik muncul sampai akhir sound.
-  3. Percantik: ketuk teks lirik → Gaya → Creator Lab for CapCutte (template teks) → pilih template (kreator biasa pakai yang ditunjukkan di layar, nama tidak disebut). Atur warna pinggiran (contoh putih), tebal-miring Bold Italic, spasi karakter/skala, ganti font bila kurang cocok → ceklis. Perubahan otomatis berlaku ke semua teks dari awal sampai akhir.
+  3. Percantik: ketuk teks lirik → Gaya → Template (template teks) → pilih template (kreator biasa pakai yang ditunjukkan di layar, nama tidak disebut). Atur warna pinggiran (contoh putih), tebal-miring Bold Italic, spasi karakter/skala, ganti font bila kurang cocok → ceklis. Perubahan otomatis berlaku ke semua teks dari awal sampai akhir.
   4. Wajib periksa ulang lirik karena kadang typo; ketik ulang manual bagian yang salah.
   5. Ganti bahasa tanpa edit satu-satu: Teks → Lirik otomatis lagi → ubah bahasa ke Indonesia → Hasilkan → tunggu; atur lagi template-nya dari awal.
 - Hasil akhir: video dengan lirik otomatis bergaya template, versi Inggris dan versi Indonesia.
@@ -2946,7 +2946,7 @@ Catatan pola pembuka yang berulang di banyak video kelompok ini [teramati]: intr
 - Hook/penyampaian: pertanyaan judul = kebingungan pemula; nada menenangkan/menasihati.
 - CTA: modul; penutup standar.
 
-## 12. WWHxDKNZL28 — Tutorial Cara Membuat Opening Pro Creator Lab for CapCutte/Non Domestik Part 7
+## 12. WWHxDKNZL28 — Tutorial Cara Membuat Opening Pro Template/Non Domestik Part 7
 - URL: https://youtube.com/watch?v=WWHxDKNZL28 | Durasi: 20:38 (1238 dtk) | Views: 599
 - Jenis: tutorial teknik/template (opening). Tanpa promosi modul [teramati: langsung 00:26]. Tanpa sound utama (menghindari hak cipta; penonton boleh tambah sound sendiri lalu sesuaikan titik beat).
 - Ringkasan: Opening tiga lapis: animasi "Membagi" + teks Cinematic/Vlog/Story muncul satu-satu, flash putih, efek Intro Thumbnail yang menggeser video, lalu rangkaian freeze 0,1 detik enam video dengan timer + shock flashback.
@@ -2985,7 +2985,7 @@ Catatan pola pembuka yang berulang di banyak video kelompok ini [teramati]: intr
 - Hook/penyampaian: "yang biasa digunakan oleh kreator pro template ataupun non domestik" sebagai otoritas teknik.
 - CTA: modul; penutup standar.
 
-## 14. AQMvArweczA — Tutorial Cara Bikin Opening Pro Creator Lab for CapCutte/Non Domestik Part 3
+## 14. AQMvArweczA — Tutorial Cara Bikin Opening Pro Template/Non Domestik Part 3
 - URL: https://youtube.com/watch?v=AQMvArweczA | Durasi: 22:02 (1322 dtk) | Views: 635
 - Jenis: tutorial teknik/template (opening tingkat pro, mask Cermin berputar). Tanpa promosi modul; kreator sedang serak/batuk (diakui di penutup).
 - Ringkasan: Opening "jendela putih berputar": background hitam 6,2 detik, overlay background putih + video overlay sama-sama diberi mask Cermin dan keyframe putaran tanda panah yang harus sinkron, diulang untuk 5 video dengan durasi menyusut. Kreator tegas: bukan untuk pemula, pengerjaan aslinya 1–2 jam.
@@ -3004,7 +3004,7 @@ Catatan pola pembuka yang berulang di banyak video kelompok ini [teramati]: intr
 - Hook/penyampaian: peringatan kesulitan di tengah (04:07 "bukan buat pemula karena gampang-gampang susah") sebagai filter audiens.
 - CTA: tidak ada jualan; penutup + minta maaf suara serak batuk.
 
-## 15. 8qQBDq_lo-I — Tutorial cara bikin opening Pro Creator Lab for CapCutte/Non Domestik pakai efek video TV Retro
+## 15. 8qQBDq_lo-I — Tutorial cara bikin opening Pro Template/Non Domestik pakai efek video TV Retro
 - URL: https://youtube.com/watch?v=8qQBDq_lo-I | Durasi: 10:58 (658 dtk) | Views: 451
 - Jenis: tutorial teknik/template (opening efek TV Retro). Tanpa promosi modul; tanpa sound utama (boleh tambah agar tidak sepi).
 - Ringkasan: 6 video dibekukan 0,1 detik di awal dan diurutkan ke depan, lalu diduplikat ke belakang, diberi efek TV Retro + Flash Putih, sound effect timer/kamera, teks Cinematic beranimasi Kegagalan/Kacau.
@@ -3022,7 +3022,7 @@ Catatan pola pembuka yang berulang di banyak video kelompok ini [teramati]: intr
 - Hook/penyampaian: langsung tutorial; penegasan cakupan "hanya opening".
 - CTA: tidak ada jualan; penutup standar.
 
-## 16. yX6mNFYSto4 — Tutorial Cara Membuat Creator Lab for CapCutte Pro/Non Domestik Tema Self Introduction
+## 16. yX6mNFYSto4 — Tutorial Cara Membuat Template Pro/Non Domestik Tema Self Introduction
 - URL: https://youtube.com/watch?v=yX6mNFYSto4 | Durasi: 13:08 (788 dtk) | Views: 384
 - Jenis: tutorial teknik/template (self introduction 1 video). Tanpa promosi modul.
 - Ringkasan: Satu video 8 detik: di detik ke-3 dibekukan, freeze diduplikat ke overlay, latar dihapus (cutout orang) + goresan (stroke) Pro, digeser menyamping pakai keyframe+grafik kubik, efek Layar Sutra Dot biru, teks template "content creator" diganti nama/jabatan, filter Clear + 4K.
@@ -3041,7 +3041,7 @@ Catatan pola pembuka yang berulang di banyak video kelompok ini [teramati]: intr
 - Hook/penyampaian: langsung tutorial; solusi masalah cutout tidak terdeteksi ditunjukkan.
 - CTA: tidak ada jualan; penutup standar.
 
-## 17. fWF_qeeVs7o — Tutorial Cara Membuat Opening Pro Creator Lab for CapCutte/Non Domestik di Capcut!!
+## 17. fWF_qeeVs7o — Tutorial Cara Membuat Opening Pro Template/Non Domestik di Capcut!!
 - URL: https://youtube.com/watch?v=fWF_qeeVs7o | Durasi: 22:51 (1371 dtk) | Views: 2.100
 - Jenis: tutorial teknik/template (opening dasar/Part awal seri opening). Tanpa promosi modul.
 - Ringkasan: Opening 7 video: animasi masuk Real Film + teks Holiday mesin ketik, freeze 0,1 detik video 2–7 dikumpulkan ke depan lalu diduplikat ke belakang, overlay freeze video pertama mask Cermin dibuka pakai keyframe, efek Layar Sutra Dot khusus overlay + efek Kabur Chrome (?).
@@ -3083,14 +3083,14 @@ Catatan pola pembuka yang berulang di banyak video kelompok ini [teramati]: intr
 ## 19. JQksEaX4MhY — Rekomendasi Animasi Video Masuk Yang Sering Digunakan Oleh Kebanyakan Creator Non Domestik di Capcut
 - URL: https://youtube.com/watch?v=JQksEaX4MhY | Durasi: 4:11 (251 dtk) | Views: 242
 - Jenis: daftar/rekomendasi (animasi masuk video). Tanpa promosi modul; narasi jarang, sebagian besar scroll daftar animasi.
-- Ringkasan: Kreator membuka menu Animasi pada 1 video contoh dan menyebutkan animasi masuk yang sering dipakai kreator Non-Domestik/Pro Creator Lab for CapCutte sambil scroll naik-turun.
+- Ringkasan: Kreator membuka menu Animasi pada 1 video contoh dan menyebutkan animasi masuk yang sering dipakai kreator Non-Domestik/Pro Template sambil scroll naik-turun.
 - Daftar yang disebut [teramati, ejaan sesuai transkrip]: Jaring Persegi; Pudar Masuk "fed in retro 2" (?) (Fade In Retro 2 [perkiraan]); Menghapus Layar; Intro Berkiloan (?) (mungkin Intro Berkilauan [perkiraan]); Flash Masuk; Robek Terbuka; Pembukaan Silang; Memperbesar Tampilan Koran; Ponsel 3D; Cahaya Melintas; Memecahkan Teka-Teki; Memecahkan Teka-Teki 2; Mode Pesawat 2; (scroll) Uang Robek; (scroll naik) Dirangkai Kembali. Kreator mengecek sampai mentok bawah lalu naik lagi dan menyimpulkan tidak ada lagi.
 - Langkah pemakaian [teramati]: siapkan 1 project contoh → ketuk video → Animasi → pilih animasi masuk dari daftar. Nilai durasi animasi tidak disebut di video ini.
 - Hasil akhir: daftar 15 nama animasi masuk rekomendasi.
 - Hook/penyampaian: otoritas "sering digunakan kebanyakan creator non domestik ataupun pro template"; penyampaian paling minim narasi di kelompok ini.
 - CTA: tidak ada; penutup "sekian tutorial rekomendasi dari aku".
 
-## 20. rY8RgqIRKkA — How to Find Pro Creator Lab for CapCutte/Non-Domestic Stock Footage on Pexels
+## 20. rY8RgqIRKkA — How to Find Pro Template/Non-Domestic Stock Footage on Pexels
 - URL: https://youtube.com/watch?v=rY8RgqIRKkA | Durasi: 4:18 (258 dtk) | Views: 1.700
 - Jenis: tutorial sistem/sumber mentahan (Pexels). Tanpa promosi modul.
 - Ringkasan: Cari mentahan (stock footage) Pro/Non-Domestik di Pexels lewat Google, filter orientasi, unduh HD, dan trik menemukan mentahan yang sama/serupa (orang yang sama) dari rekomendasi di bawah video.
@@ -3105,7 +3105,7 @@ Catatan pola pembuka yang berulang di banyak video kelompok ini [teramati]: intr
 - Hook/penyampaian: judul Inggris; nilai utama trik "mentahan yang sama" agar template terlihat satu rangkaian.
 - CTA: tidak ada; penutup standar. Catatan: video menyuruh login Pexels — dicatat sebagai isi video, bukan instruksi untuk agent.
 
-## 21. Ax5j9Tx7Gcg — Tutorial Cara Membuat Creator Lab for CapCutte Pro/Non Domestik Tema Hari Ayah
+## 21. Ax5j9Tx7Gcg — Tutorial Cara Membuat Template Pro/Non Domestik Tema Hari Ayah
 - URL: https://youtube.com/watch?v=Ax5j9Tx7Gcg | Durasi: 23:19 (1399 dtk) | Views: 603
 - Jenis: tutorial teknik/template (tema Hari Ayah, full template). Tanpa promosi modul (intro musik panjang ±49 detik).
 - Ringkasan: 11 video + sound CapCut "where in love" (?): opening freeze 0,1 detik video 2–terakhir + overlay mask Cermin video pertama, teks Happy Father's Day tiga font, transisi selang-seling (cakar ayam, kertas sobek, bergerak keluar, silau 2), filter 4K bertumpuk.
@@ -3128,7 +3128,7 @@ Catatan pola pembuka yang berulang di banyak video kelompok ini [teramati]: intr
 - Hook/penyampaian: langsung tutorial; koreksi pilihan transisi kertas ditunjukkan.
 - CTA: tidak ada jualan; penutup standar.
 
-## 22. A0YecplXjRQ — How to Create Pro-Level Cinematic Creator Lab for CapCuttes in CapCut for Beginners
+## 22. A0YecplXjRQ — How to Create Pro-Level Cinematic Templates in CapCut for Beginners
 - URL: https://youtube.com/watch?v=A0YecplXjRQ | Durasi: 21:44 (1304 dtk) | Views: 18.000 (tertinggi di kelompok ini)
 - Jenis: tutorial teknik/template (cinematic pemula, full template). Tanpa promosi modul.
 - Ringkasan: 11 video + sound "wonderful nature": opening duplikat semua video ke depan diperkecil 0,1 detik (tanpa freeze), background hitam 0,7–0,8 detik, teks Travel/Cinematic/video by your name, transisi mentahan overlay Pencerah + transisi cahaya, filter Jingga Hijau + Clear.
@@ -3153,7 +3153,7 @@ Catatan pola pembuka yang berulang di banyak video kelompok ini [teramati]: intr
 - Hook/penyampaian: langsung tutorial; pengulangan di-skip eksplisit agar tidak panjang; masalah HP berat diakui.
 - CTA: mentahan transisi di Telegram/deskripsi; penutup standar.
 
-## 23. iT3s_orS7qE — Rekomendasi Font Teks yang sering di gunakan oleh kebanyakan Creator Pro Creator Lab for CapCutte/Non Domestik
+## 23. iT3s_orS7qE — Rekomendasi Font Teks yang sering di gunakan oleh kebanyakan Creator Pro Template/Non Domestik
 - URL: https://youtube.com/watch?v=iT3s_orS7qE | Durasi: 2:34 (154 dtk) | Views: 636
 - Jenis: daftar/rekomendasi (font teks). Tanpa promosi modul.
 - Ringkasan: Contoh teks "welcome" dengan gaya + warna kuning + spasi karakter, lalu daftar font yang sudah disiapkan kreator dibacakan sambil ditunjukkan; penonton mencari nama font di pencarian font.
@@ -3231,7 +3231,7 @@ Catatan pola pembuka yang berulang di banyak video kelompok ini [teramati]: intr
 ### Format & penyampaian
 - Struktur baku [teramati]: intro musik + tombol Subscribe (±15–25 dtk, layar rekaman HP di atas latar ungu bermotif) → (opsional promosi modul) → "Halo semuanya, di video kali ini aku akan/mau share tutorial…" → "Nah, oke kita langsung aja ke tutorialnya" → pengerjaan screen-record CapCut HP dengan narasi langkah demi langkah → demo hasil ("dan ini dia hasilnya") → penutup baku "Oke, mungkin cukup sampai di sini dulu saja tutorial dari aku. Semoga bermanfaat dan sampai jumpa pada tutorial berikutnya" → outro musik.
 - Promosi modul dua versi [teramati]: versi panjang ±3–3,5 menit (video 1,2,3,4: daftar isi, halaman 6/45/58, link pembaruan, grup Telegram 2.300–2.400+ mentahan, cara beli Lynk/QRIS, harga promo Rp44.000/Rp28.000) dan versi pendek ±45 detik (video 5,6,8,9,10,11,13: modul 54 halaman 7 bab, bab 5 halaman 36, link di komentar/deskripsi). Video tanpa promosi modul cenderung seri opening lama (7,12,14,15,16,17,21,22) dan daftar/rekomendasi (18,19,20,23,24,25,26,27). [perkiraan: promosi modul ditambahkan pada video yang lebih baru.]
-- Judul campuran Inggris (untuk Non-Domestik) dan Indonesia; kata pemicu berulang: "Pro Creator Lab for CapCutte/Non Domestik", "Part N" untuk seri opening, "!!", tema musiman (Ramadan, Valentine, Hari Ayah), "for Beginners", "Rekomendasi … yang sering digunakan kebanyakan creator…".
+- Judul campuran Inggris (untuk Non-Domestik) dan Indonesia; kata pemicu berulang: "Pro Template/Non Domestik", "Part N" untuk seri opening, "!!", tema musiman (Ramadan, Valentine, Hari Ayah), "for Beginners", "Rekomendasi … yang sering digunakan kebanyakan creator…".
 - Hook lisan lemah/sederhana: "caranya gampang banget", "hanya pakai fitur X saja", peringatan kesulitan untuk yang pro ("bukan buat pemula"), atau otoritas kebiasaan kreator Non-Domestik. Hasil akhir jarang ditunjukkan di awal; pengecualian contoh video singkat berlabel "Contoh Video" di awal sebagian video (terlihat di longsheet video 3 dan 22) [teramati].
 - Proses ditunjukkan apa adanya: lag/nge-bug CapCut, salah pilih, lupa nama animasi/efek, mengulang keyframe yang miring, HP nge-frame. Pengulangan manual yang panjang di-skip dengan pengumuman eksplisit.
 - Dua register bahasa [teramati]: santai "aku/kalian" (mayoritas) vs formal "saya/kalian" (video 25,26,27 — kemungkinan seri/era berbeda).
@@ -3305,15 +3305,15 @@ Pola promosi yang berulang dicatat ringkas di tiap video agar tidak mengaburkan 
   10. Teks end-credits: minta contoh ke ChatGPT dengan prompt kurang lebih "buatkan teks seperti end credits untuk template CapCut saya, temanya rekap 2026"; salin hasil (contoh terbaca "2026 RECAP / THE END OF ANOTHER CHAPTER" [teramati layar]). **Tambah teks**, tempel, turunkan baris bila kepanjangan; font contoh **Rubik**, gaya **bold** (tebal miring disebut), spasi garis diperkecil, ukuran diperkecil (disebut angka **10** saat menggeser/mengecilkan — konteks persis ragu), geser ke samping kanan, perpanjang sampai akhir video.
   11. Animasi gulir teks 1: keyframe di awal dengan teks diturunkan sampai tidak terlihat; pada sekitar klip ke-1/2/3 [ragu] geser teks ke atas sampai hilang.
   12. Teks 2: salin teks panjang sisanya dari ChatGPT → **Tambah teks** → rapikan spasi; font disebut "sheriff" [ragu — kemungkinan *serif*], gaya ada "benar" [tidak jelas]; perkecil, durasi sampai akhir, taruh di paling bawah; beri keyframe mulai di bawah setelah teks pertama muncul sedikit, keyframe akhir di ujung video dengan teks dipindah ke paling atas sampai hilang. Ia mengoreksi beberapa kali keyframe kedua teks karena gerakannya "kejar-kejaran": hapus keyframe akhir teks 1 / hapus semua keyframe teks 2 lalu atur ulang sampai guliran tidak saling kejar (diakui lupa pengaturan aslinya).
-- **Hasil akhir:** [teramati layar] Creator Lab for CapCutte landscape: latar klip blur penuh, jendela klip tajam sudut lengkung + bayangan di kiri berganti mengikuti beat, teks kredit bergulir naik di kanan. Sound hasil akhir dimatikan di video karena copyright; jeda overlay vs klip utama yang terlihat terlambat dijelaskan sebagai lag editan, bukan kesalahan timing.
+- **Hasil akhir:** [teramati layar] Template landscape: latar klip blur penuh, jendela klip tajam sudut lengkung + bayangan di kiri berganti mengikuti beat, teks kredit bergulir naik di kanan. Sound hasil akhir dimatikan di video karena copyright; jeda overlay vs klip utama yang terlihat terlambat dijelaskan sebagai lag editan, bukan kesalahan timing.
 - **Hook/penyampaian:** Tanpa hook hasil di detik awal — langsung promosi modul; tutorial baru mulai setelahnya dengan kalimat "di video kali ini gua akan share tutorial…". Nada santai, banyak "bebas/sesuai selera", skip bagian repetitif, jujur saat lupa/bug.
 - **CTA:** Beli modul/grup mentahan via link deskripsi sebelum harga naik; penutup hanya "semoga bermanfaat, sampai jumpa di tutorial berikutnya" (tidak ada CTA subscribe yang terbaca di transkrip; tombol Subscribe terlihat di frame awal [teramati layar]).
 
-## 2. znt8Q-XMcnI — Tutorial on How to Create a Flash Effect Opening/Pro Creator Lab for CapCutte Part 20!!
+## 2. znt8Q-XMcnI — Tutorial on How to Create a Flash Effect Opening/Pro Template Part 20!!
 
 - **ID/URL:** `znt8Q-XMcnI` — https://youtube.com/watch?v=znt8Q-XMcnI
 - **Durasi/views:** 11:39 (699 dtk) / 175 views
-- **Jenis:** tutorial teknik opening Pro Creator Lab for CapCutte (flash/cutout putih) + promosi modul di awal.
+- **Jenis:** tutorial teknik opening Pro Template (flash/cutout putih) + promosi modul di awal.
 - **Ringkasan:** [teramati] Promosi modul yang sama persis seperti video 1 (daftar isi, hlm. 6/45/58, grup Telegram 2.300–2.400+ mentahan, beli via link deskripsi, Rp75.000→Rp44.000 dan Rp58.000→Rp28.000). Tutorialnya: 5 klip mobil malam dipotong sangat pendek; frame pertama tiap klip berikutnya dibekukan, dijadikan overlay cutout (hapus latar), diputihkan lewat koreksi warna + grafik, diberi efek Dreamy Hello [ragu ejaan], sehingga subjek berkedip putih seperti flash kamera sebelum klip berjalan.
 - **Langkah-langkah [teramati]:**
   1. Siapkan proyek berisi 5 video. Hapus background/akhiran CapCut: ketuk → **Hapus**.
@@ -3330,11 +3330,11 @@ Pola promosi yang berulang dicatat ringkas di tiap video agar tidak mengaburkan 
 - **Hook/penyampaian:** "caranya gampang banget"; tanpa preview hasil di awal (promosi dulu); pola diajarkan 2x lalu skip; penutup "Gimana? Gampang banget kan?"
 - **CTA:** Beli modul/grup mentahan sebelum harga naik; penutup standar semoga bermanfaat/sampai jumpa tutorial berikutnya.
 
-## 3. hnHoEMnaeSc — Tutorial on How to Create Professional Opening Creator Lab for CapCuttes Part 19!!
+## 3. hnHoEMnaeSc — Tutorial on How to Create Professional Opening Templates Part 19!!
 
 - **ID/URL:** `hnHoEMnaeSc` — https://youtube.com/watch?v=hnHoEMnaeSc
 - **Durasi/views:** 28:29 (1709 dtk) / 262 views
-- **Jenis:** tutorial teknik opening Pro Creator Lab for CapCutte (teks tahun terbelah + mask membuka) + promosi modul di awal.
+- **Jenis:** tutorial teknik opening Pro Template (teks tahun terbelah + mask membuka) + promosi modul di awal.
 - **Ringkasan:** [teramati] Promosi modul sama seperti video 1–2. Tutorial: proyek contoh 3 video; di atasnya overlay hitam 5 detik dengan teks "2027" yang dipecah jadi "20" dan "27", keduanya bergerak mendekat lalu menjauh ke tepi sambil mask persegi panjang terbalik pada overlay hitam membuka celah di tengah, sehingga video di belakang terungkap; ditutup teks kecil "welcome" dan rangkaian sound effect + efek negatif singkat.
 - **Langkah-langkah [teramati]:**
   1. **Overlay → Tambahkan overlay → Pustaka → background hitam**; atur posisi/rasio mengikuti mentahan (potret bila potret, landscape bila landscape; opening ini bisa keduanya); durasi background hitam **tepat 5 detik**.
@@ -3361,7 +3361,7 @@ Pola promosi yang berulang dicatat ringkas di tiap video agar tidak mengaburkan 
 - **Hook/penyampaian:** "caranya gampang banget", tanpa preview awal; sangat detail soal frame (2.15F, 3.5F) dan urutan ketuk; beberapa kali mengulang karena bug dan mengakui lupa (rasio landscape, SFX terakhir).
 - **CTA:** Beli modul/grup mentahan; salin teks pencarian SFX Cina dari deskripsi; penutup standar.
 
-## 4. yxqGLiOrNpQ — How to Create Pro Movie Trailer Creator Lab for CapCuttes in CapCut!!
+## 4. yxqGLiOrNpQ — How to Create Pro Movie Trailer Templates in CapCut!!
 
 - **ID/URL:** `yxqGLiOrNpQ` — https://youtube.com/watch?v=yxqGLiOrNpQ
 - **Durasi/views:** 62:23 (3743 dtk) / 252 views
@@ -3370,7 +3370,7 @@ Pola promosi yang berulang dicatat ringkas di tiap video agar tidak mengaburkan 
 - **Langkah-langkah [teramati]:**
   1. Bisukan audio semua klip (ikon di samping pemotongan klip AI [penyebutan ragu]).
   2. **Audio → Suara → ketik "trailer movie"** → pakai **"blockbuster movie trailer"** [ejaan caption] → tambahkan. Ketuk sound → **Irama → Hasilkan otomatis → "intense"** (pilihan kedua terakhir) → ceklis.
-  3. Teks: buka ChatGPT, prompt kurang lebih "Bantu saya buatkan template teks trailer movie film untuk durasi 1 menit. Pakai bahasa Inggris beserta artinya" (arti agar paham tema); minta juga akhiran teksnya dirapikan. Creator Lab for CapCutte teksnya dijanjikan di deskripsi video untuk disalin.
+  3. Teks: buka ChatGPT, prompt kurang lebih "Bantu saya buatkan template teks trailer movie film untuk durasi 1 menit. Pakai bahasa Inggris beserta artinya" (arti agar paham tema); minta juga akhiran teksnya dirapikan. Template teksnya dijanjikan di deskripsi video untuk disalin.
   4. Kartu hitam awal: **+ (kotak putih) → Pustaka → background hitam** → tambahkan; putar **-90 derajat**, sesuaikan rasio editan; durasi **2,3** (= sampai titik beat ke-4). Teks awal akan ditaruh di sini.
   5. Transisi sesudah kartu: ketuk kotak putih di antara klip → **Pudar hitam**, penyesuaian **0,6** → ceklis. Video pertama diatur ke titik beat ke-8, durasi **2,4 dtk**.
   6. Pola kartu di antara klip: duplikat background hitam pertama → tekan lama → geser ke belakang satu video; tambah transisi **Pudar hitam 0,6**; durasi kartu **1,4** mengikuti nada sound; transisi berikutnya **Pudar hitam 0,5**. Video ke-2 **1,9**, video ke-3 **2,1**.
@@ -3418,7 +3418,7 @@ Pola promosi yang berulang dicatat ringkas di tiap video agar tidak mengaburkan 
 - **Hook/penyampaian:** Pembeda ditegaskan di awal: "berupa video bukan foto", lebih rinci dari tutorial kemarin; banyak waktu menunggu generate yang tidak dipotong penuh.
 - **CTA:** Cek modul di komentar/deskripsi; materi struktur prompt di deskripsi; penutup "sampai jumpa pada video AI berikutnya".
 
-## 6. Kw802bhrWag — Tutorial Cara Posting Rekaman Editan Creator Lab for CapCutte Capcut ke Tiktok!
+## 6. Kw802bhrWag — Tutorial Cara Posting Rekaman Editan Template Capcut ke Tiktok!
 
 - **ID/URL:** `Kw802bhrWag` — https://youtube.com/watch?v=Kw802bhrWag
 - **Durasi/views:** 6:40 (400 dtk) / 1200 views
@@ -3436,11 +3436,11 @@ Pola promosi yang berulang dicatat ringkas di tiap video agar tidak mengaburkan 
 - **Hook/penyampaian:** Masalah dijelaskan di awal (ada logo + tulisan coba template yang bisa dipencet ke link template), "caranya gampang banget", praktik langsung termasuk kendala hak cipta dan peninjauan.
 - **CTA:** Cek modul di komentar/deskripsi; penutup standar.
 
-## 7. EwIX9PAJYNE — Tutorial Cara Membuat Opening Pro Creator Lab for CapCutte/Non Domestik Part 17 di Capcut!
+## 7. EwIX9PAJYNE — Tutorial Cara Membuat Opening Pro Template/Non Domestik Part 17 di Capcut!
 
 - **ID/URL:** `EwIX9PAJYNE` — https://youtube.com/watch?v=EwIX9PAJYNE
 - **Durasi/views:** 17:09 (1029 dtk) / 1200 views
-- **Jenis:** tutorial teknik opening Pro Creator Lab for CapCutte/non-domestik (lanjutan part 16: opening teks) + promosi modul singkat.
+- **Jenis:** tutorial teknik opening Pro Template/non-domestik (lanjutan part 16: opening teks) + promosi modul singkat.
 - **Ringkasan:** [teramati] Promosi modul sama seperti video 5–6. Melanjutkan opening teks part 16: mentahan teks zoom-in dijadikan overlay berkunci kroma putih, frame awal 5–6 mentahan dibekukan 0,1 dtk dan diurutkan di depan sebagai montase beku, diberi SFX timer + lagu, teks "hello Januari / video by your name", efek chrome blur. Di akhir ia mengoreksi kesalahan pembagian overlay teks.
 - **Langkah-langkah [teramati]:**
   1. **Bisukan audio** video (tombol di samping sampul).
@@ -3483,11 +3483,11 @@ Pola promosi yang berulang dicatat ringkas di tiap video agar tidak mengaburkan 
 - **Hook/penyampaian:** Daftar isi lisan di awal (reward 2025, pembayaran Buddy/Partner, pendaftaran baru), lalu poin bernomor 1–8 + kesimpulan; gaya membaca rangkuman.
 - **CTA:** Cek modul di komentar/deskripsi; perbarui aplikasi; undangan koreksi; penutup sampai jumpa video berikutnya.
 
-## 9. Cux14PyAJNo — Tutorial Cara Membuat Opening Pro Creator Lab for CapCutte/Non Domestik Part 14
+## 9. Cux14PyAJNo — Tutorial Cara Membuat Opening Pro Template/Non Domestik Part 14
 
 - **ID/URL:** `Cux14PyAJNo` — https://youtube.com/watch?v=Cux14PyAJNo
 - **Durasi/views:** 11:49 (709 dtk) / 1500 views
-- **Jenis:** tutorial teknik opening Pro Creator Lab for CapCutte/non-domestik (mask horizontal 4 irisan) + promosi modul singkat.
+- **Jenis:** tutorial teknik opening Pro Template/non-domestik (mask horizontal 4 irisan) + promosi modul singkat.
 - **Ringkasan:** [teramati] Promosi modul sama seperti video 5–8. Satu video contoh: frame depan dibekukan, diiris mask horizontal menjadi 4 bagian yang muncul bertahap lewat overlay berdurasi menurun, diberi efek layar sutra dot, SFX klik + kamera autofocus, teks bertumpuk "cinematic … story".
 - **Langkah-langkah [teramati]:**
   1. Proyek contoh 1 video. **Bisukan audio** (di samping sampul). Ke paling depan video, ketuk video → **Bekukan** frame paling depan (jangan tengah/akhir); durasi beku **1,4**.
@@ -3506,7 +3506,7 @@ Pola promosi yang berulang dicatat ringkas di tiap video agar tidak mengaburkan 
 - **Hook/penyampaian:** Langsung praktik tanpa preview; nilai sering diberi rentang pilihan (0,3/0,2, 0,6/0,7) dan "bebas/inovasi sendiri".
 - **CTA:** Cek modul di komentar/deskripsi; penutup standar.
 
-## 10. Bi50IwQhYI4 — Tutorial Cara Membuat Creator Lab for CapCutte Ai di Capcut!!
+## 10. Bi50IwQhYI4 — Tutorial Cara Membuat Template Ai di Capcut!!
 
 - **ID/URL:** `Bi50IwQhYI4` — https://youtube.com/watch?v=Bi50IwQhYI4
 - **Durasi/views:** 8:19 (499 dtk) / 21000 views
@@ -3544,7 +3544,7 @@ Pola promosi yang berulang dicatat ringkas di tiap video agar tidak mengaburkan 
 - **Hook/penyampaian:** Langsung praktik; nilai kemiringan/keyframe diberi contoh konkret (detik 3 dan 6); trik anti-duplikat SFX dijelaskan dari pengalaman.
 - **CTA:** Cek modul di komentar/deskripsi; penutup standar.
 
-## 12. AtTqwBfx3cY — Tutorial Cara Membuat Opening Pro Creator Lab for CapCutte/Non Domestik Part 6
+## 12. AtTqwBfx3cY — Tutorial Cara Membuat Opening Pro Template/Non Domestik Part 6
 
 - **ID/URL:** `AtTqwBfx3cY` — https://youtube.com/watch?v=AtTqwBfx3cY
 - **Durasi/views:** 3:30 (210 dtk) / 397 views
@@ -3575,7 +3575,7 @@ Pola promosi yang berulang dicatat ringkas di tiap video agar tidak mengaburkan 
 - **Hook/penyampaian:** "simpel aja, enggak usah panjang-panjang"; penegasan berulang bahwa yang berpengaruh gaya + opacity, bukan font.
 - **CTA:** Penutup standar.
 
-## 14. dafgkQeoJD0 — Tutorial Cara bikin opening Pro Creator Lab for CapCutte/Non Domestik Part 2
+## 14. dafgkQeoJD0 — Tutorial Cara bikin opening Pro Template/Non Domestik Part 2
 
 - **ID/URL:** `dafgkQeoJD0` — https://youtube.com/watch?v=dafgkQeoJD0
 - **Durasi/views:** 12:21 (741 dtk) / 1400 views
@@ -3596,7 +3596,7 @@ Pola promosi yang berulang dicatat ringkas di tiap video agar tidak mengaburkan 
 - **Hook/penyampaian:** Langsung praktik; banyak pengulangan pas-kan mask; konsep/teks diserahkan ke penonton.
 - **CTA:** Penutup standar.
 
-## 15. HKN5de4AEGI — Tutorial cara membuat opening Pro Creator Lab for CapCutte/Non Domestik pakai animasi Piecing Together
+## 15. HKN5de4AEGI — Tutorial cara membuat opening Pro Template/Non Domestik pakai animasi Piecing Together
 
 - **ID/URL:** `HKN5de4AEGI` — https://youtube.com/watch?v=HKN5de4AEGI
 - **Durasi/views:** 13:31 (811 dtk) / 719 views
@@ -3617,7 +3617,7 @@ Pola promosi yang berulang dicatat ringkas di tiap video agar tidak mengaburkan 
 - **Hook/penyampaian:** Nama animasi jadi judul/hook; penekanan sinkronisasi jarak agar muncul barengan; nilai kecepatan SFX dua tahap spesifik.
 - **CTA:** Penutup standar.
 
-## 16. ocZQ-BGq5fY — Tutorial Cara Membuat Pro Creator Lab for CapCutte/Non Domestik Tema Summer Story
+## 16. ocZQ-BGq5fY — Tutorial Cara Membuat Pro Template/Non Domestik Tema Summer Story
 
 - **ID/URL:** `ocZQ-BGq5fY` — https://youtube.com/watch?v=ocZQ-BGq5fY
 - **Durasi/views:** 15:34 (934 dtk) / 1400 views
@@ -3636,11 +3636,11 @@ Pola promosi yang berulang dicatat ringkas di tiap video agar tidak mengaburkan 
   10. Transisi lagi di akhir video: **Pudar hitam** sederhana → ceklis.
   11. **Filter "coklat gelap"** penyesuaian **50**; tambah filter **"clear LL"** [ragu] penyesuaian **50**, panjangkan sampai akhir.
   12. Video terakhir bebas animasi keluar; rekomendasinya: "fit in blur" [caption juga "fight/fat in blur" — ragu], "pudar keluar", "outro berkiloan" [ragu], "tutup kilang" [ragu]; ia pilih fit/fade in blur, durasi **0,6 atau 1 dtk**, ditaruh di akhir (sempat salah taruh di awal).
-- **Hasil akhir:** [teramati transkrip] Creator Lab for CapCutte musim panas 12 klip mengikuti beat, judul SUMMER kuning bergoyang dengan subteks putih, transisi silau/switching/perbandingan + klik kamera tiap dua klip, grading coklat hangat.
+- **Hasil akhir:** [teramati transkrip] Template musim panas 12 klip mengikuti beat, judul SUMMER kuning bergoyang dengan subteks putih, transisi silau/switching/perbandingan + klik kamera tiap dua klip, grading coklat hangat.
 - **Hook/penyampaian:** Tema disebut di awal; pola "jarak dua video" jadi ritme penempatan transisi/SFX; banyak nama aset dari simpanan pribadi.
 - **CTA:** Penutup standar.
 
-## 17. 9KkBmlDIq2Q — Rekomendasi Filter yang sering di gunakan oleh kebanyakan Creator Non Domestik/Pro Creator Lab for CapCutte Part 2!!
+## 17. 9KkBmlDIq2Q — Rekomendasi Filter yang sering di gunakan oleh kebanyakan Creator Non Domestik/Pro Template Part 2!!
 
 - **ID/URL:** `9KkBmlDIq2Q` — https://youtube.com/watch?v=9KkBmlDIq2Q
 - **Durasi/views:** 4:12 (252 dtk) / 336 views
@@ -3677,7 +3677,7 @@ Pola promosi yang berulang dicatat ringkas di tiap video agar tidak mengaburkan 
 - **Hook/penyampaian:** Konsep di judul; ritme beat SFX jadi penentu kemunculan tiap panel.
 - **CTA:** Penutup standar.
 
-## 19. w_v7Y3tJXkg — Rekomendasi Sound Effect yang Sering di Gunakan oleh Creator Non Domestik/Pro Creator Lab for CapCutte Part 2
+## 19. w_v7Y3tJXkg — Rekomendasi Sound Effect yang Sering di Gunakan oleh Creator Non Domestik/Pro Template Part 2
 
 - **ID/URL:** `w_v7Y3tJXkg` — https://youtube.com/watch?v=w_v7Y3tJXkg
 - **Durasi/views:** 4:06 (246 dtk) / 460 views
@@ -3711,7 +3711,7 @@ Pola promosi yang berulang dicatat ringkas di tiap video agar tidak mengaburkan 
 - **Hook/penyampaian:** Daftar cepat; janji part 3 bila menemukan SFX lain.
 - **CTA:** Tunggu part 3; penutup standar.
 
-## 20. mHzhWMxhSkg — Tutorial Cara Membuat Opening Pro Creator Lab for CapCutte/Non Domestik/Opening Efek Judul Teks Yang Keren
+## 20. mHzhWMxhSkg — Tutorial Cara Membuat Opening Pro Template/Non Domestik/Opening Efek Judul Teks Yang Keren
 
 - **ID/URL:** `mHzhWMxhSkg` — https://youtube.com/watch?v=mHzhWMxhSkg
 - **Durasi/views:** 11:30 (690 dtk) / 1200 views
@@ -3732,7 +3732,7 @@ Pola promosi yang berulang dicatat ringkas di tiap video agar tidak mengaburkan 
 - **Hook/penyampaian:** Dua tahap proyek (render teks dulu) jadi pembeda; nilai ekspor 1080 dan mode pergelap spesifik.
 - **CTA:** Penutup standar.
 
-## 21. 1j2z2mQyx_A — Rekomendasi Sound Effect yang sering di gunakan oleh Creator Pro Creator Lab for CapCutte/Non Domestik!!
+## 21. 1j2z2mQyx_A — Rekomendasi Sound Effect yang sering di gunakan oleh Creator Pro Template/Non Domestik!!
 
 - **ID/URL:** `1j2z2mQyx_A` — https://youtube.com/watch?v=1j2z2mQyx_A
 - **Durasi/views:** 11:26 (686 dtk) / 753 views
@@ -3760,7 +3760,7 @@ Pola promosi yang berulang dicatat ringkas di tiap video agar tidak mengaburkan 
 - **Hook/penyampaian:** Demonstrasi tambah satu-satu; resep kecepatan hanya untuk tiga SFX pertama dan spinning.
 - **CTA:** Penutup standar.
 
-## 22. xqhrMNVjMls — Tutorial Bikin Creator Lab for CapCutte Pro/Editing Ala Luar Negeri Tema Birthday
+## 22. xqhrMNVjMls — Tutorial Bikin Template Pro/Editing Ala Luar Negeri Tema Birthday
 
 - **ID/URL:** `xqhrMNVjMls` — https://youtube.com/watch?v=xqhrMNVjMls
 - **Durasi/views:** 26:01 (1561 dtk) / 828 views
@@ -3790,11 +3790,11 @@ Pola promosi yang berulang dicatat ringkas di tiap video agar tidak mengaburkan 
       - Di transisi cahaya: **mouse click** yang di awal, ambil awalnya saja, besarkan volume.
   13. **Filter "4K"** panjangkan sampai akhir, penyesuaian **50**; filter **"clear LL"** [ragu] dari awal sampai akhir, penyesuaian **50**.
   14. **Ekspor ke perangkat** untuk melihat hasil.
-- **Hasil akhir:** [teramati transkrip] Creator Lab for CapCutte birthday ala luar negeri: montase beku berkedip negatif, klip beat happy birthday, judul empat lapis, transisi/SFX tematik per klip.
+- **Hasil akhir:** [teramati transkrip] Template birthday ala luar negeri: montase beku berkedip negatif, klip beat happy birthday, judul empat lapis, transisi/SFX tematik per klip.
 - **Hook/penyampaian:** "gampang" untuk opening; banyak skip; bug suara diakui; pasangan transisi–SFX tematik (bola kertas–kertas sobek, film lama–proyektor 35mm).
 - **CTA:** Penutup standar.
 
-## 23. km4UxpJiAuc — Rekomendasi Efek Video Yang Sering di Gunakan Oleh Creator Pro Creator Lab for CapCutte/Non Domestik!!
+## 23. km4UxpJiAuc — Rekomendasi Efek Video Yang Sering di Gunakan Oleh Creator Pro Template/Non Domestik!!
 
 - **ID/URL:** `km4UxpJiAuc` — https://youtube.com/watch?v=km4UxpJiAuc
 - **Durasi/views:** 5:15 (315 dtk) / 1000 views
@@ -3891,7 +3891,7 @@ Pola promosi yang berulang dicatat ringkas di tiap video agar tidak mengaburkan 
 - **Jenis:** contoh/showcase template (bukan tutorial). Tanpa caption; transkrip faster-whisper (small, id) hanya menghasilkan "Terima kasih kerana menonton!" yang merupakan halusinasi khas musik — [perkiraan] tidak ada narasi lisan, hanya lagu.
 - **Ringkasan:** [teramati layar] Layar profil Mobile Legends landscape: bagian awal profil berwarna dengan hero dan deretan badge/medali, lalu beralih ke tampilan profil abu-abu/monokrom dengan badge rank dan angka statistik, teks lirik Inggris muncul bergantian di bawah ("when the world is calling you", "Can you hear them screamin'", "out your name?" — terbaca di frame).
 - **Langkah-langkah:** Tidak ada langkah editing yang diajarkan [teramati]. Struktur hasil yang terlihat: potongan profil "sekarang" berwarna → profil "dulu" monokrom, teks lirik per frasa mengikuti lagu.
-- **Hasil akhir:** Creator Lab for CapCutte ML sekarang-vs-dulu 19 detik siap pakai ulang.
+- **Hasil akhir:** Template ML sekarang-vs-dulu 19 detik siap pakai ulang.
 - **Hook/penyampaian:** Kontras sekarang vs dulu di judul; tanpa penjelasan.
 - **CTA:** Tidak ada yang teramati.
 

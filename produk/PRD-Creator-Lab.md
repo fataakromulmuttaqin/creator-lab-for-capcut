@@ -1,4 +1,4 @@
-# PRD — Creator Lab for CapCut: CapCut Creator Lab for CapCutte Studio
+# PRD — Creator Lab for CapCut: CapCut Template Studio
 
 Versi: 0.1 (28 Des 2026) · Status: draft untuk didiskusikan pemilik · Produk: aplikasi desktop Windows
 Dokumen terkait: `SPESIFIKASI-AutoPick.md` (spesifikasi teknis auto-pick), `../ui-design/index.html` (mockup UI).
@@ -17,7 +17,7 @@ harus bisa editing, tanpa upload footage ke cloud.
 
 - Editing manual di CapCut memakan waktu; mayoritas kreator pemula/pemilik usaha cuma butuh
   “hasil rapi sesuai tren” untuk konten/template.
-- Riset template populer (tab Creator Lab for CapCuttes CapCut, 28 Des 2026): template **1–5 klip + judul pendek
+- Riset template populer (tab Templates CapCut, 28 Des 2026): template **1–5 klip + judul pendek
   emosional + teks serif/script** menembus uses raksasa (mis. *will be fine 2 foto* ±1,1 juta uses,
   *Pict aesthetic* ±912 ribu, *save the moment* ±490 ribu, *Love Me Not* ±518 ribu); keluarga
   **recap/collage 2026** (30–130+ klip) juga ramai. Artinya format sederhana & tema universal =
@@ -124,7 +124,7 @@ harus bisa editing, tanpa upload footage ke cloud.
 | Ketergantungan pyCapCut (tidak resmi) | risiko ToS / keberlanjutan | hanya menulis file lokal, tidak memodifikasi app; komunikasi jujur “bukan produk resmi CapCut”; hindari nama/merek CapCut di nama produk |
 | Lisensi aset | klaim hukum | hanya bundle: footage Pexels (lisensi jelas), font OFL (Playfair, Pacifico, Montserrat, Anton, Bebas), musik royalty-free berlabel lisensi; **jangan** bundle musik/font library CapCut |
 | Musik CapCut library tidak bisa dibundel | template publish butuh lagu CapCut | sediakan kolom “cari lagu di CapCut: keyword + BPM target” |
-| Ekspektasi berlebih (“auto viral”) | refund/komplain | bahasa pemasaran jujur: hemat waktu & rapi; tanpa janji uses/Pro Creator Lab for CapCutte |
+| Ekspektasi berlebih (“auto viral”) | refund/komplain | bahasa pemasaran jujur: hemat waktu & rapi; tanpa janji uses/Pro Template |
 | Akurasi auto-pick tidak sempurna | user kecewa | jelaskan alasan pilihan, sediakan override/reshuffle, mode L1/L2 transparan |
 
 ## 10. Metrik keberhasilan (beta & v0.1)

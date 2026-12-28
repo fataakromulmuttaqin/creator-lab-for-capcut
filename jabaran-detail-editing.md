@@ -1,4 +1,4 @@
-# Jabaran Detail Style Editing Kreator Creator Lab for CapCutte CapCut: Domestik vs Non-Domestik
+# Jabaran Detail Style Editing Kreator Template CapCut: Domestik vs Non-Domestik
 
 Tanggal: 27 Desember 2026. Disusun dari laporan riset kreator (`laporan.md`), laporan 3 video komunitas (`~/workspace/video-capcut-drive/laporan.md`), dan riset publik tambahan soal teknik editing CapCut, font, musik, dan pyCapCut.
 
@@ -13,7 +13,7 @@ Cara membaca dokumen ini:
 
 ## 0. Prinsip bersama semua pola
 
-1. **Rasio 9:16, 1080x1920.** Semua contoh di video dan riset memakai vertikal penuh. Material minimal 720p, idealnya 1080p, tidak kabur, tidak goyang, tanpa watermark, tanpa logo brand, tanpa figur publik (syarat Pro Creator Lab for CapCutte).
+1. **Rasio 9:16, 1080x1920.** Semua contoh di video dan riset memakai vertikal penuh. Material minimal 720p, idealnya 1080p, tidak kabur, tidak goyang, tanpa watermark, tanpa logo brand, tanpa figur publik (syarat Pro Template).
 2. **Struktur tiga babak selalu ada**, walau domestik lebih longgar: opening (hook teks), isi (slot pengguna), penutup (teks emosional/CTA). Dokumen komunitas menegaskan tema harus punya skenario jelas: opening, teks, kelanjutan transisi/efek, penutup. Tidak asal edit.
 3. **Durasi minimal 15 detik** untuk non-domestik (aturan komunitas). Domestik mengikuti potongan sound viral, sering 7-15 detik.
 4. **Efek dan transisi dibatasi**: non-domestik maksimal 2 efek dan 2-3 jenis transisi. Domestik justru menumpuk efek, tapi polanya berulang mengikuti beat.
@@ -213,7 +213,7 @@ Teknik beat: tandai beat lewat menu Irama/Beats, buat otomatis Irama 1 (ketukan 
 
 - **Sumber**: sound viral TikTok lokal, DJ remix, breakbeat, phonk, lagu galau Indonesia yang sedang tren. Sering diekstrak dari video TikTok lain atau diambil dari library sound CapCut kategori tren Indonesia.
 - **Edit**: potong bagian drop/beat paling dikenal, biasanya 7-15 detik. Beat marker rapat. Volume 100%. Tidak ada fade out halus; akhir dipotong agar loop.
-- **Risiko**: musik copyright dan sound tren lokal adalah alasan pola ini sulit jadi Pro Creator Lab for CapCutte dan reward per ekspor kecil menurut komunitas. Untuk template monetisasi, pola JJ dengan sound viral tidak lolos copyright check.
+- **Risiko**: musik copyright dan sound tren lokal adalah alasan pola ini sulit jadi Pro Template dan reward per ekspor kecil menurut komunitas. Untuk template monetisasi, pola JJ dengan sound viral tidak lolos copyright check.
 
 ### 5.4 Font dan teks
 
@@ -242,7 +242,7 @@ Acuan: pola quotes, kata-kata, curhat kehidupan, POV relate yang dominan di pasa
 
 Musik lagu galau Indonesia atau piano sedih sound TikTok lokal, potong reff paling emosional, fade in 0,5 detik, fade out 1,5 detik, volume 90-100%, kadang ditambah suara hujan overlay volume 15-25%. Font serif/italic atau handwriting untuk quotes, sans bold untuk POV; teks tengah, putih, shadow lembut, kata kunci kuning/oranye. Latar mentahan hujan, senja, jalan malam, kopi, dari Pexels/Pinterest, grading gelap: brightness -15, kontras +15, saturasi -20, vignette +35. Cover latar gelap + potongan quotes paling relate. Judul: kata-kata hari ini, quotes galau, POV capek. Hashtag: #katakata #quotes #galau #pov #fyp.
 
-Risiko sama seperti JJ: lagu galau copyright, sulit Pro Creator Lab for CapCutte, umur tren pendek, tapi produksi sangat cepat dan bahan cukup 3 klip latar.
+Risiko sama seperti JJ: lagu galau copyright, sulit Pro Template, umur tren pendek, tapi produksi sangat cepat dan bahan cukup 3 klip latar.
 
 ---
 
@@ -265,7 +265,7 @@ Timeline contoh 15 detik, 6 klip motor:
 | 8,00-12,00 | Drop JJ | Potongan cepat detail motor tiap beat | Punch zoom 115%, flash, shake tipis, ganti warna |
 | 12,00-15,00 | Penutup | Motor menjauh sunset | Teks kecil username/komunitas, fade out |
 
-Musik DJ/breakbeat lokal atau phonk, font bold kondensasi, grading kontras tinggi teal-orange, cover motor + judul besar. Hashtag: #cinematicmotor #jj #motor #fyp. Pasar domestik kuat karena budaya motor/touring, tapi musik dan material motor berlogo membuat peluang Pro Creator Lab for CapCutte kecil.
+Musik DJ/breakbeat lokal atau phonk, font bold kondensasi, grading kontras tinggi teal-orange, cover motor + judul besar. Hashtag: #cinematicmotor #jj #motor #fyp. Pasar domestik kuat karena budaya motor/touring, tapi musik dan material motor berlogo membuat peluang Pro Template kecil.
 
 ---
 
@@ -380,7 +380,7 @@ pyCapCut (GuanYixuan/pyCapCut, terinstall lokal v0.0.4) membuat file draft CapCu
 | Cover | Foto orang + teks slang | Frame HD + judul Inggris |
 | Judul/hashtag | Indonesia, #fyp | Kata kunci Inggris relevan |
 | Kecepatan viral | Cepat, umur tren pendek | Lambat, evergreen/musiman berulang |
-| Reward | Kecil per ekspor menurut komunitas | Lebih besar, peluang Pro Creator Lab for CapCutte |
+| Reward | Kecil per ekspor menurut komunitas | Lebih besar, peluang Pro Template |
 | Copyright | Sering bermasalah | Didesain lolos copyright check |
 | Produksi massal | Cepat, bahan foto sendiri | Butuh bank mentahan dan disiplin pola |
 
@@ -421,7 +421,7 @@ pyCapCut (GuanYixuan/pyCapCut, terinstall lokal v0.0.4) membuat file draft CapCu
 ## 14. Batasan dan hal tidak terverifikasi
 
 - Detail frame per frame akun tertentu tidak bisa diverifikasi dari web publik tanpa membuka template di aplikasi CapCut. Timeline di dokumen ini adalah rekonstruksi pola umum dari contoh teramati, dokumen komunitas, dan tutorial publik, ditandai sebagai perkiraan produksi.
-- Angka uses/pengikut dari CPTBoost/Creator Lab for CapCutteCut adalah pihak ketiga. Klaim penghasilan kreator di Threads tidak terverifikasi.
+- Angka uses/pengikut dari CPTBoost/TemplateCut adalah pihak ketiga. Klaim penghasilan kreator di Threads tidak terverifikasi.
 - Nama sound effect berkode berasal dari dokumen komunitas di video: ratchet 1084919, camera burst 1144135, paper turning pages 182350. Nama efek modifikasi musik di video tidak jelas dan trik speed copyright tidak disarankan.
-- Syarat program Buddy/Partner dan Pro Creator Lab for CapCutte berbasis dokumen 2025, cek ulang di Creator Center aplikasi versi terbaru sebelum eksekusi.
+- Syarat program Buddy/Partner dan Pro Template berbasis dokumen 2025, cek ulang di Creator Center aplikasi versi terbaru sebelum eksekusi.
 - Ketersediaan font, musik commercial, dan fitur auto-publish berbeda per akun, region, versi, dan status kreator terpilih.

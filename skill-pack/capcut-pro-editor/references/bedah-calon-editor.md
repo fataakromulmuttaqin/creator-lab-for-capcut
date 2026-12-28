@@ -8,7 +8,7 @@ Sumber lengkap: `bedah-calon-editor.md` di root workspace.
 
 ## 1. Channel & dua format
 
-- Channel edukasi editing CapCut (Indonesia), tutorial "Pro Creator Lab for CapCutte / Non Domestik" + Shorts demo template
+- Channel edukasi editing CapCut (Indonesia), tutorial "Pro Template / Non Domestik" + Shorts demo template
   (`#sharingtemplate`). Shorts = katalog template siap pakai ulang; video panjang = tutorial sistem.
 - **Shorts (124 video, 4 kelompok)** — mayoritas template travel/nature cinematic Inggris; sisanya musiman
   (Ramadan, Imlek, Idulfitri, Valentine, Father's Day, birthday), JJ Indonesia, MLBB, rekaman layar timeline.
@@ -33,14 +33,14 @@ Sumber lengkap: `bedah-calon-editor.md` di root workspace.
     −25 s/d −39 dB); beberapa mulai senyap 1–2 dtk lalu musik masuk saat judul/full-screen; cut grid ke beat.
   - Stok klip alam yang sama dipakai ulang lintas template → variasi dari **hook + judul + tempo + urutan**.
   - JJ: 1–4 foto/karakter diulang, zoom punch/shake per beat, strobo/black flash, 12–18 dtk.
-- **Video panjang (108 tutorial, 4 kelompok)** — seri inti "Opening Pro Creator Lab for CapCutte/Non-Domestik Part 1–20",
+- **Video panjang (108 tutorial, 4 kelompok)** — seri inti "Opening Pro Template/Non-Domestik Part 1–20",
   cinematic part 1–3, tema musiman, teknik satuan (match cut teks, perspective text, flash, reverse, tunnel,
   belah empat/ketupat, kertas sobek, zoom, teks transparan, keyframe+grafik), rekomendasi aset (font, filter,
   transisi, efek, animasi teks/video, SFX), sistem kreator (daftar creator, auto-publish, ekspor per template,
   gaji/level, copyright, FYP, Pexels, sound TikTok).
   - Cara mengajar: contoh hasil dulu → langkah layar CapCut HP → nama menu/nilai disebut → preview → arahan posting.
 
-## 2. Resep "Pro Creator Lab for CapCutte" lengkap (gabungan kelompok 0–3) [teramati]
+## 2. Resep "Pro Template" lengkap (gabungan kelompok 0–3) [teramati]
 
 1. **Bahan**: 6–14 klip sejenis (Pexels/Telegram vertikal) + 1 sound utama (CapCut trending/ekstrak TikTok).
 2. **Persiapan wajib**: bisukan audio semua klip (volume 0 / tombol dekat sampul), hapus akhiran CapCut.

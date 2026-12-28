@@ -4,7 +4,7 @@
 - **Pasar:** Domestik (Indonesia)
 - **Durasi / slot:** 15 detik · 6 slot
 - **Judul template (kata kunci):** CINEMATIC MOTOR
-- **Caption:** Creator Lab for CapCutte motor cinematic dengan drop jedag-jedug di bagian tengah.
+- **Caption:** Template motor cinematic dengan drop jedag-jedug di bagian tengah.
 - **Hashtag:** #cinematicmotor #jj #motor #bikers #fyp
 
 ## Isi bundle

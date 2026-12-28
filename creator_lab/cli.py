@@ -43,7 +43,7 @@ def main(argv: list[str] | None = None) -> int:
         sys.stdout.reconfigure(encoding="utf-8", errors="replace")
     except Exception:
         pass
-    ap = argparse.ArgumentParser(prog="creator-lab", description="Creator Lab for CapCut — CapCut Creator Lab for CapCutte Studio (T1 auto-pick L1)")
+    ap = argparse.ArgumentParser(prog="creator-lab", description="Creator Lab for CapCut — Template Studio (auto-pick L1, builder draft CapCut, UI lokal)")
     sub = ap.add_subparsers(dest="cmd", required=True)
     sub.add_parser("themes", help="daftar tema (ThemeSpec JSON)")
     pp = sub.add_parser("plan", help="buat rencana pilihan aset otomatis (L1)")

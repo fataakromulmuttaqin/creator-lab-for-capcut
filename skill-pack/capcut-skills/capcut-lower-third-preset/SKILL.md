@@ -11,7 +11,7 @@ tags: [Text templates, Save as preset, lower third, typography, animation]
 sources:
   - title: "How To Save Text Preset In CapCut PC (Quick Guide) · Your Fix Guide"
     url: "https://www.youtube.com/watch?v=_29DWaUzheA"
-  - title: "How To Add Text Creator Lab for CapCuttes In CapCut PC · HelperMan"
+  - title: "How To Add Text Templates In CapCut PC · HelperMan"
     url: "https://www.youtube.com/watch?v=9_nSYZd5iD0"
   - title: "剪映导入字幕预设和LUT完整教程！Mac和Windows版本操作全讲清楚 · 数字丛林"
     url: "https://www.youtube.com/watch?v=tZJfmDMPPGE"

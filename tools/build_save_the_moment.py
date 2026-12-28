@@ -1,4 +1,4 @@
-"""ND-K Save The Moment — template minimal aesthetic (hasil belajar tab Creator Lab for CapCuttes: 1-5 klip, judul emosional
+"""ND-K Save The Moment — template minimal aesthetic (hasil belajar tab Templates: 1-5 klip, judul emosional
 serif+script, banyak uses) + lagu baru CapCut library 'Aesthetic Music for Café' (125 BPM, 4/4)."""
 import json
 import sqlite3

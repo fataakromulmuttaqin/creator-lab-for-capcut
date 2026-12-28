@@ -1,4 +1,4 @@
-# Log Hasil Creator Lab for CapCutte CapCut
+# Log Hasil Template CapCut
 
 Salin file ini ke folder kerja, isi setiap kali selesai upload template. Satu baris = satu template.
 Bandingkan pola yang sama; ubah **satu variabel per iterasi** (tema / cover / judul / musik / jumlah slot).
@@ -13,7 +13,7 @@ Bandingkan pola yang sama; ubah **satu variabel per iterasi** (tema / cover / ju
 Keterangan kolom:
 - **Pola**: daily-vlog / weekend-story / coming-soon / birthday / recap / jj / quotes / birthday-cute / jj-motor.
 - **Pasar**: non-domestik / domestik.
-- **Status**: belum upload / Buddy / Partner / Pro Creator Lab for CapCutte / ditolak / didiamkan.
+- **Status**: belum upload / Buddy / Partner / Pro Template / ditolak / didiamkan.
 - **Uses / Ekspor / Komentar**: ambil dari Creator Center (angka nyata, bukan perkiraan).
 
 ## Target & aturan loop
@@ -27,6 +27,6 @@ Keterangan kolom:
 
 ## Ringkasan mingguan (opsional)
 
-| Minggu | Creator Lab for CapCutte upload | Total uses | Total ekspor | Pola terbaik | Variabel yang diubah | Rencana minggu depan |
+| Minggu | Template upload | Total uses | Total ekspor | Pola terbaik | Variabel yang diubah | Rencana minggu depan |
 |---|---:|---:|---:|---|---|---|
 |  |  |  |  |  |  |  |

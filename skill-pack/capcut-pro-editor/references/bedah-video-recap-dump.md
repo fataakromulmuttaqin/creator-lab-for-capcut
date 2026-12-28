@@ -1,4 +1,4 @@
-# Bedah Video Creator Lab for CapCutte CapCut — Recap Kredit Film & Travel Dump Grid (27 Des 2026)
+# Bedah Video Template CapCut — Recap Kredit Film & Travel Dump Grid (27 Des 2026)
 
 Ringkasan pelajaran dari dokumen bedah pemilik (`bedah-video-2026-12-27.md`) atas **3 video template
 non-domestik** (Inggris penuh) yang diunggah pemilik. Metode bedah: ffprobe, ekstraksi frame tiap 0,5 dtk
@@ -19,7 +19,7 @@ Sumber asli: `bedah-video-2026-12-27.md` (149 baris). Dokumen ini adalah versi r
 | Slot visual | 1 klip hero kereta + ±31 foto montage | ±9 foto grid + 17 foto full-screen | 1 klip hero jembatan + ±40 foto montage |
 | Watermark | Logo CapCut kiri bawah sepanjang video | Logo CapCut | Logo CapCut + "CapCut ID:chocholvte" kiri bawah |
 
-**Pelajaran format [teramati]:** ketiganya ekspor **720x1280**, bukan 1080x1920. Creator Lab for CapCutte laris tidak
+**Pelajaran format [teramati]:** ketiganya ekspor **720x1280**, bukan 1080x1920. Template laris tidak
 wajib resolusi penuh — komposisi dan ritme lebih menentukan.
 
 ## 2. Pola A — Recap Kredit Film (dari Video 1 & 3)
@@ -193,5 +193,5 @@ Kontras tebal-tipis dalam satu judul.
   padanannya.
 - Nilai keyframe persis dan kurva easing tidak terbaca; gerakan dinilai dari frame 0,5 dtk.
 - Apakah foto montage adalah slot pengguna atau stok kreator tidak bisa dipastikan.
-- Angka uses/ekspor dan status Pro Creator Lab for CapCutte ketiga video tidak diketahui dari file.
+- Angka uses/ekspor dan status Pro Template ketiga video tidak diketahui dari file.
 - Estimasi BPM dari autokorelasi onset bisa meleset kelipatan dua; dipakai hanya untuk membaca pola potong.
