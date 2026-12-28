@@ -1,0 +1,138 @@
+{
+  "draft": "CREATOR LAB — Neon Glitch",
+  "theme": "neon_glitch",
+  "dibuat": "2026-12-28T17:37:17",
+  "duration": 17.6,
+  "draft_dir": "C:\\Users\\asus_\\AppData\\Local\\CapCut\\User Data\\Projects\\com.lveditor.draft\\CREATOR LAB — Neon Glitch",
+  "cover": "C:\\Project Fata\\Capcut Creator\\output\\creator_lab_neon_glitch_cover.jpg",
+  "music": "capcut_cinematic_piano_7448932770816509962.mp3",
+  "assets_used": {
+    "font_judul": "Bungee-Regular",
+    "font_line2": "XanhMono",
+    "transisi": [
+      "Atomic Charge",
+      "Rave Rays",
+      "Digital Tear",
+      "Zoom Strike",
+      "Clockwipe Warp",
+      "Atomic Charge",
+      "Rave Rays"
+    ],
+    "filter": "Mono Glitch",
+    "filter_intensity": 45.0,
+    "efek_video": "Pale Static",
+    "sfx": [
+      {
+        "nama": "Glitch sound that matches the sound logo(1124041)",
+        "pada": 0.3
+      },
+      {
+        "nama": "swish_whoosh (large)(794558)",
+        "pada": 2.2
+      },
+      {
+        "nama": "Boom: Distorted Bass Drop(1104183)",
+        "pada": 14.57
+      },
+      {
+        "nama": "riser cinematic looming(1470984)",
+        "pada": 13.57
+      }
+    ],
+    "animasi_teks": [
+      {
+        "type": "in",
+        "nama": "Pixel Crash",
+        "id": "7698667656043400469"
+      },
+      {
+        "type": "out",
+        "nama": "RGB Text Shrink",
+        "id": "7717631389687909650"
+      },
+      {
+        "type": "in",
+        "nama": "Signal Tear",
+        "id": "7696776482563149076"
+      },
+      {
+        "type": "out",
+        "nama": "Neon Spin Out",
+        "id": "7715439945569045768"
+      }
+    ]
+  },
+  "jadwal": [
+    {
+      "urutan": 1,
+      "role": "fullscreen",
+      "file": "slot_02.mp4",
+      "mulai": 0.0,
+      "durasi": 2.2
+    },
+    {
+      "urutan": 2,
+      "role": "fullscreen",
+      "file": "slot_05.mp4",
+      "mulai": 2.2,
+      "durasi": 2.2
+    },
+    {
+      "urutan": 3,
+      "role": "fullscreen",
+      "file": "slot_07.mp4",
+      "mulai": 4.4,
+      "durasi": 2.2
+    },
+    {
+      "urutan": 4,
+      "role": "fullscreen",
+      "file": "slot_04.mp4",
+      "mulai": 6.6,
+      "durasi": 2.2
+    },
+    {
+      "urutan": 5,
+      "role": "fullscreen",
+      "file": "slot_09.mp4",
+      "mulai": 8.8,
+      "durasi": 2.2
+    },
+    {
+      "urutan": 6,
+      "role": "fullscreen",
+      "file": "slot_01.mp4",
+      "mulai": 11.0,
+      "durasi": 2.2
+    },
+    {
+      "urutan": 7,
+      "role": "fullscreen",
+      "file": "slot_00.mp4",
+      "mulai": 13.2,
+      "durasi": 2.2
+    },
+    {
+      "urutan": 8,
+      "role": "fullscreen",
+      "file": "slot_06.mp4",
+      "mulai": 15.4,
+      "durasi": 2.2
+    }
+  ],
+  "qa": {
+    "ok": true,
+    "problems": [],
+    "stats": {
+      "duration": 17.6,
+      "tracks": 10,
+      "segments": 17,
+      "transitions": 7,
+      "filters": 1,
+      "video_effects": 1,
+      "texts": 2,
+      "audios": 5,
+      "animations": 4
+    }
+  }
+}

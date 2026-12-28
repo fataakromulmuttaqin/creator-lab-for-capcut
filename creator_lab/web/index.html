@@ -691,7 +691,7 @@ function render() {
 (async function init() {
   try {
     const j = await getJSON('/api/state');
-    const ORDER = ['minimal_aesthetic', 'travel_dump', 'dump_2026', 'daily_vlog', 'city_weekend', 'note_to_myself', 'coming_soon', 'recap_credit'];
+    const ORDER = ['minimal_aesthetic', 'travel_dump', 'dump_2026', 'daily_vlog', 'city_weekend', 'note_to_myself', 'coming_soon', 'recap_credit', 'neon_glitch'];
     state.themes = (j.themes || []).sort((a, b) => ORDER.indexOf(a.id) - ORDER.indexOf(b.id));
     state.capcut = !!j.capcut_running;
     state.themeId = state.themes[0] ? state.themes[0].id : null;

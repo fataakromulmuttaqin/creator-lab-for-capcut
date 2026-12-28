@@ -1495,6 +1495,232 @@
           "pakai": "judul besar"
         }
       ]
+    },
+    "neon_glitch": {
+      "nama": "Neon Glitch",
+      "showcase": "gaya baru — glitch neon, cut cepat 2,2 dtk",
+      "vibe": "tegas, neon, glitch — 8 cut cepat 2,2 dtk, font blocky + mono, transisi & efek digital",
+      "contoh_teks": [
+        "NEON GLITCH",
+        "after hours",
+        "city lights",
+        "no signal"
+      ],
+      "musik_saran": {
+        "judul": "Cinematic Piano (Aliaksei Yukhnevich)",
+        "music_id": "7448932770816509962",
+        "bpm": 109.1
+      },
+      "font": {
+        "judul": {
+          "nama": "Bungee-Regular",
+          "id": "7314592672792973826",
+          "file": "Bungee-Regular",
+          "sumber": "vectcutapi-capcut"
+        },
+        "subjudul": {
+          "nama": "XanhMono",
+          "id": "7532290430755409169",
+          "file": "XanhMono",
+          "sumber": "katalog_live"
+        },
+        "body": {
+          "nama": "Inter-SB",
+          "id": "7533523458274151681",
+          "file": "Inter-SB",
+          "sumber": "katalog_live"
+        }
+      },
+      "transisi": [
+        {
+          "nama": "Atomic Charge",
+          "id": "7691884426241903892",
+          "sumber": "katalog_live",
+          "durasi_detik": 2.0
+        },
+        {
+          "nama": "Rave Rays",
+          "id": "7665091234733624596",
+          "sumber": "katalog_live",
+          "durasi_detik": 2.0
+        },
+        {
+          "nama": "Digital Tear",
+          "id": "7703138504833781013",
+          "sumber": "katalog_live",
+          "durasi_detik": 2.0
+        },
+        {
+          "nama": "Zoom Strike",
+          "id": "7676858401627852039",
+          "sumber": "katalog_live",
+          "durasi_detik": 2.0
+        },
+        {
+          "nama": "Clockwipe Warp",
+          "id": "7689807450525994258",
+          "sumber": "katalog_live",
+          "durasi_detik": 2.0
+        }
+      ],
+      "filter": [
+        {
+          "nama": "Mono Glitch",
+          "id": "7674873598535798037",
+          "sumber": "katalog_live",
+          "intensity_saran": 45
+        },
+        {
+          "nama": "Cold Sky",
+          "id": "7708670010163531009",
+          "sumber": "katalog_live",
+          "intensity_saran": 20
+        },
+        {
+          "nama": "Y2K Babe",
+          "id": "7668224391540428052",
+          "sumber": "katalog_live",
+          "intensity_saran": 25
+        }
+      ],
+      "efek_video": [
+        {
+          "nama": "Pale Static",
+          "id": "7678630531067563285",
+          "sumber": "katalog_live",
+          "params_default": {
+            "effects_adjust_speed": 0.5
+          }
+        },
+        {
+          "nama": "RGB Aura Pulse",
+          "id": "7716788583679511826",
+          "sumber": "katalog_live",
+          "params_default": {
+            "effects_adjust_speed": 1.0
+          }
+        },
+        {
+          "nama": "Neon Line Drop",
+          "id": "7708934662374182151",
+          "sumber": "katalog_live",
+          "params_default": {
+            "effects_adjust_speed": 0.5
+          }
+        },
+        {
+          "nama": "Stutter Strips",
+          "id": "7691180216101653812",
+          "sumber": "katalog_live",
+          "params_default": {
+            "effects_adjust_speed": 0.5
+          }
+        }
+      ],
+      "animasi_teks": {
+        "in": [
+          {
+            "nama": "Pixel Crash",
+            "id": "7698667656043400469",
+            "sumber": "katalog_live",
+            "durasi_detik": 0.5
+          },
+          {
+            "nama": "Signal Tear",
+            "id": "7696776482563149076",
+            "sumber": "katalog_live",
+            "durasi_detik": 0.5
+          },
+          {
+            "nama": "Static Rub",
+            "id": "7698652784765193492",
+            "sumber": "katalog_live",
+            "durasi_detik": 0.5
+          },
+          {
+            "nama": "Projection 2",
+            "id": "7641260445180939541",
+            "sumber": "katalog_live",
+            "durasi_detik": 0.5
+          }
+        ],
+        "out": [
+          {
+            "nama": "RGB Text Shrink",
+            "id": "7717631389687909650",
+            "sumber": "katalog_live",
+            "durasi_detik": 0.5
+          },
+          {
+            "nama": "Neon Spin Out",
+            "id": "7715439945569045768",
+            "sumber": "katalog_live",
+            "durasi_detik": 0.5
+          },
+          {
+            "nama": "Wrong Neon-O",
+            "id": "7677283468845255957",
+            "sumber": "katalog_live",
+            "durasi_detik": 0.5
+          },
+          {
+            "nama": "Zoom In 2",
+            "id": "7054480833201050114",
+            "sumber": "katalog_live",
+            "durasi_detik": 0.5
+          }
+        ],
+        "loop": [
+          {
+            "nama": "RGB Text Shift",
+            "id": "7716468733018918150",
+            "sumber": "katalog_live",
+            "durasi_detik": 0.5
+          },
+          {
+            "nama": "Aqua Glitch",
+            "id": "7706589975629827334",
+            "sumber": "katalog_live",
+            "durasi_detik": 0.5
+          },
+          {
+            "nama": "Shade Flash",
+            "id": "7663319594718825735",
+            "sumber": "katalog_live",
+            "durasi_detik": 0.5
+          }
+        ]
+      },
+      "sfx": [
+        {
+          "nama": "Glitch sound that matches the sound logo(1124041)",
+          "id": "7021300962560051202",
+          "sumber": "katalog_live",
+          "durasi_detik": 0.833,
+          "pakai": "glitch teks"
+        },
+        {
+          "nama": "swish_whoosh (large)(794558)",
+          "id": "6940659030947792897",
+          "sumber": "katalog_live",
+          "durasi_detik": 0.8,
+          "pakai": "transisi"
+        },
+        {
+          "nama": "Boom: Distorted Bass Drop(1104183)",
+          "id": "7021300767726241794",
+          "sumber": "katalog_live",
+          "durasi_detik": 3.0,
+          "pakai": "drop/impact"
+        },
+        {
+          "nama": "riser cinematic looming(1470984)",
+          "id": "7267991355162232833",
+          "sumber": "katalog_live",
+          "durasi_detik": 6.4,
+          "pakai": "build-up"
+        }
+      ]
     }
   }
 }

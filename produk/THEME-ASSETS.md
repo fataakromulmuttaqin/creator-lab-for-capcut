@@ -1,4 +1,4 @@
-# Pemetaan Aset per Tema — Creator Lab for CapCut (8 tema MVP)
+# Pemetaan Aset per Tema — Creator Lab for CapCut (9 tema: 8 MVP + Neon Glitch)
 
 Dibuat otomatis oleh `tools/build_theme_assets.py` dari `produk/theme-assets.json` (sumber `aset.db`).
 
@@ -81,3 +81,13 @@ Dibuat otomatis oleh `tools/build_theme_assets.py` dari `produk/theme-assets.jso
 - **Efek video**: Film_Frame, Grain, Light_leak, Prism Flare
 - **Animasi teks**: masuk Fade-In Reveal, Shiny Dust-I, Luxury Vogue | keluar Slow Fade-Out, Light Erase | loop Star Twinkle, Glow Wobble
 - **SFX**: riser cinematic looming(1470984) (build-up), Flip the paper (kredit mulai), Shutter Sound of the Camera (foto hero), Sparkle (for expressing the beauty of sparkling)(104410) (judul besar)
+
+## Neon Glitch (`neon_glitch`) — gaya baru — glitch neon, cut cepat 2,2 dtk
+*tegas, neon, glitch — 8 cut cepat 2,2 dtk, font blocky + mono, transisi & efek digital* · Musik saran: Cinematic Piano (Aliaksei Yukhnevich) (109.1 BPM)
+
+- **Font**: judul=Bungee-Regular, subjudul=XanhMono, body=Inter-SB
+- **Transisi**: Atomic Charge, Rave Rays, Digital Tear, Zoom Strike, Clockwipe Warp
+- **Filter**: Mono Glitch 45%, Cold Sky 20%, Y2K Babe 25%
+- **Efek video**: Pale Static, RGB Aura Pulse, Neon Line Drop, Stutter Strips
+- **Animasi teks**: masuk Pixel Crash, Signal Tear, Static Rub, Projection 2 | keluar RGB Text Shrink, Neon Spin Out, Wrong Neon-O, Zoom In 2 | loop RGB Text Shift, Aqua Glitch, Shade Flash
+- **SFX**: Glitch sound that matches the sound logo(1124041) (glitch teks), swish_whoosh (large)(794558) (transisi), Boom: Distorted Bass Drop(1104183) (drop/impact), riser cinematic looming(1470984) (build-up)

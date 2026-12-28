@@ -185,6 +185,22 @@ TEMA = {
         "sfx": [("riser cinematic looming(1470984)", "build-up"), ("Flip the paper", "kredit mulai"),
                 ("Shutter Sound of the Camera", "foto hero"), ("Sparkle (for expressing the beauty of sparkling)(104410)", "judul besar")],
     },
+    "neon_glitch": {
+        "nama": "Neon Glitch", "showcase": "gaya baru — glitch neon, cut cepat 2,2 dtk", "musik_saran": MUSIK["piano"],
+        "vibe": "tegas, neon, glitch — 8 cut cepat 2,2 dtk, font blocky + mono, transisi & efek digital",
+        "contoh_teks": ["NEON GLITCH", "after hours", "city lights", "no signal"],
+        "font": {"judul": "Bungee-Regular", "subjudul": "XanhMono", "body": "Inter-SB"},
+        "transisi": ["Atomic Charge", "Rave Rays", "Digital Tear", "Zoom Strike", "Clockwipe Warp"],
+        "filter": [("Mono Glitch", 45), ("Cold Sky", 20), ("Y2K Babe", 25)],
+        "efek_video": ["Pale Static", "RGB Aura Pulse", "Neon Line Drop", "Stutter Strips"],
+        "animasi_teks": {"in": ["Pixel Crash", "Signal Tear", "Static Rub", "Projection 2"],
+                         "out": ["RGB Text Shrink", "Neon Spin Out", "Wrong Neon-O", "Zoom In 2"],
+                         "loop": ["RGB Text Shift", "Aqua Glitch", "Shade Flash"]},
+        "sfx": [("Glitch sound that matches the sound logo(1124041)", "glitch teks"),
+                ("swish_whoosh (large)(794558)", "transisi"),
+                ("Boom: Distorted Bass Drop(1104183)", "drop/impact"),
+                ("riser cinematic looming(1470984)", "build-up")],
+    },
 }
 
 
@@ -207,7 +223,7 @@ def build():
     OUT.write_text(json.dumps(out, ensure_ascii=False, indent=2), encoding="utf-8")
 
     # ringkasan MD
-    lines = ["# Pemetaan Aset per Tema — Creator Lab for CapCut (8 tema MVP)", "",
+    lines = ["# Pemetaan Aset per Tema — Creator Lab for CapCut (9 tema: 8 MVP + Neon Glitch)", "",
              "Dibuat otomatis oleh `tools/build_theme_assets.py` dari `produk/theme-assets.json` (sumber `aset.db`).", ""]
     for key, d in out["tema"].items():
         lines.append(f"## {d['nama']} (`{key}`) — {d['showcase']}")

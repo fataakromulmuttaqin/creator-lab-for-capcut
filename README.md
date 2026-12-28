@@ -374,7 +374,7 @@ Durasi sudah tampil di kartu Home karena `tm_duration` diisi; cover CapCut dibua
 | Langkah 2 — Footage | Langkah 3 — Teks & Musik | Langkah 4 — Buat Project |
 |---|---|---|
 | ![](docs/screenshots/ui-2-footage.png) | ![](docs/screenshots/ui-3-teks-musik.png) | ![](docs/screenshots/ui-4-buat-project.png) |
-- **Presets** — galeri 8 resep editing lengkap (font, transisi, filter, efek, animasi teks, SFX, musik, slot) +
+- **Presets** — galeri 9 resep editing lengkap (termasuk **Neon Glitch** — gaya glitch neon: Bungee + XanhMono, transisi Atomic Charge/Rave Rays/Digital Tear/Zoom Strike/Clockwipe Warp, filter Mono Glitch 45%, efek Pale Static, animasi Pixel Crash/Signal Tear → RGB Text Shrink/Neon Spin Out, SFX glitch/boom/riser, musik Cinematic Piano, 8 cut cepat 2,2 dtk) (font, transisi, filter, efek, animasi teks, SFX, musik, slot) +
   tombol "Pakai preset ini di Studio" (`GET /api/presets`).
 - **Library** — tab Footage (49 file bank lokal + thumbnail), Musik (5 track + BPM/durasi + pemutar),
   Aset CapCut (335 item `katalog_live`, filter kategori + cari) (`GET /api/library`, `/api/thumb`, `/api/music`).
