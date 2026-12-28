@@ -94,6 +94,7 @@
   .bars { display: flex; gap: 2px; align-items: flex-end; height: 22px; }
   .bars i { width: 3px; display: block; background: #d2451e; border-radius: 2px; }
   .music small { display: block; color: #8a8378; font-size: 11px; }
+  .stylegrid { display: grid; grid-template-columns: 1fr 1fr; gap: 0 12px; }
   .busy { opacity: .55; pointer-events: none; }
   /* storyboard + preview */
   .sb { display: flex; gap: 6px; overflow-x: auto; margin-top: 10px; padding-bottom: 4px; }
@@ -159,12 +160,14 @@ const GRAD = {
   coming_soon: 'linear-gradient(165deg,#454b58,#1d212b 60%,#0d0f13)',
   recap_credit: 'linear-gradient(165deg,#f2d7b6,#c98d5e 55%,#6b4226)'
 };
+const emptyStyle = () => ({ transisi: '', filter: '', filter_intensity: '', efek_video: '', font_judul: '', font_line2: '', anim_in: '', anim_out: '', sfx: true });
 const state = {
   themes: [], presets: [], themeId: null, step: 1, dir: '', seed: 42, plan: null, line1: '', line2: '',
   name: '', withMusic: true, closeCapcut: true, busy: false, result: null, error: '', capcut: false,
   view: 'studio', libTab: 'footage', libData: null, libQ: '', libKat: 'semua', presetsLoaded: false,
   musicLib: [], musicFile: '', locks: {}, openSlot: null, preview: null, previewBusy: false,
-  sbIdx: -1, sbTimer: null, selectedPreset: null
+  sbIdx: -1, sbTimer: null, selectedPreset: null,
+  style: emptyStyle(), stylePools: null, styleDefault: null
 };
 const $ = s => document.querySelector(s);
 const esc = s => String(s ?? '').replace(/[&<>"]/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
@@ -239,6 +242,7 @@ function renderStep1() {
     if (state.themeId === li.dataset.t) return;
     state.themeId = li.dataset.t; state.plan = null; state.result = null; state.error = ''; state.locks = {};
     state.preview = null; state.musicFile = ''; state.openSlot = null; state.sbIdx = -1;
+    state.style = emptyStyle(); state.stylePools = null; state.styleDefault = null;
     const t = theme();
     state.line1 = (t.contoh_teks || [])[0] || ''; state.line2 = (t.contoh_teks || [])[1] || '';
     state.name = 'CREATOR LAB — ' + t.nama; render();
@@ -350,26 +354,100 @@ async function doPlan(seed, keepLocks) {
   state.busy = false; render();
 }
 
+function styleOptions(pool, cur, defLabel, withNone) {
+  let h = `<option value="">Default tema — ${esc(defLabel || '-')}</option>`;
+  if (withNone) h += `<option value="__none__" ${cur === '__none__' ? 'selected' : ''}>Tanpa ${esc(withNone)}</option>`;
+  for (const x of (pool || [])) h += `<option value="${esc(x.id)}" ${x.id === cur ? 'selected' : ''}>${esc(x.nama)}</option>`;
+  return h;
+}
+
+async function loadStylePools() {
+  if (state.stylePools) return;
+  try {
+    const j = await getJSON('/api/style?theme=' + encodeURIComponent(state.themeId));
+    if (j.ok) { state.stylePools = j.pools; state.styleDefault = j['default']; }
+  } catch (e) {}
+  if (state.view === 'studio' && state.step === 3) render();
+}
+
+function stylePayload() {
+  const s = state.style; const out = {};
+  if (s.transisi) out.transisi = [s.transisi];
+  if (s.filter === '__none__') out.filter = null; else if (s.filter) out.filter = s.filter;
+  if (s.filter_intensity !== '' && s.filter_intensity !== null) { const v = Number(s.filter_intensity); if (!isNaN(v)) out.filter_intensity = v; }
+  if (s.efek_video === '__none__') out.efek_video = null; else if (s.efek_video) out.efek_video = s.efek_video;
+  if (s.font_judul) out.font_judul = s.font_judul;
+  if (s.font_line2) out.font_line2 = s.font_line2;
+  if (s.anim_in) out.anim_in = s.anim_in;
+  if (s.anim_out) out.anim_out = s.anim_out;
+  if (s.sfx === false) out.sfx = false;
+  return out;
+}
+
+function randomStyle() {
+  const P = state.stylePools; if (!P) return;
+  const pick = a => (a && a.length ? a[Math.floor(Math.random() * a.length)].id : '');
+  state.style = {
+    transisi: pick(P.transisi), filter: pick(P.filter),
+    filter_intensity: String(12 + Math.floor(Math.random() * 20)),
+    efek_video: pick(P.efek_video), font_judul: pick(P.font), font_line2: pick(P.font),
+    anim_in: pick(P.animasi_masuk), anim_out: pick(P.animasi_keluar), sfx: state.style.sfx
+  };
+  state.preview = null; render();
+}
+
 function renderStep3() {
   const th = theme(); const p = state.plan;
   const m = th.musik || {};
   const cur = state.musicFile || defaultMusicFile(th);
+  if (!state.stylePools) loadStylePools();
+  const P = state.stylePools || { transisi: [], filter: [], efek_video: [], font: [], animasi_masuk: [], animasi_keluar: [] };
+  const D = state.styleDefault || {};
+  const s = state.style;
+  const defFilter = D.filter && D.filter.nama ? D.filter.nama + (D.filter.intensity ? ' ' + D.filter.intensity + '%' : '') : '-';
+  const defFek = D.efek_video && D.efek_video.nama ? D.efek_video.nama : '-';
+  const defTr = (D.transisi || []).slice(0, 2).join(', ') || '-';
+  const defF1 = (D.font_judul || {}).nama || '-';
+  const defF2 = (D.font_line2 || {}).nama || '-';
+  const defAi = ((D.animasi_teks || {}).in || [])[0] || '-';
+  const defAo = ((D.animasi_teks || {}).out || [])[0] || '-';
+  const styleHtml = !state.stylePools ? '<p class="hint">Memuat opsi gaya…</p>' : `
+    <div class="stylegrid">
+      <div class="field"><label>Transisi</label><select id="stTransisi">${styleOptions(P.transisi, s.transisi, defTr)}</select></div>
+      <div class="field"><label>Filter</label><select id="stFilter">${styleOptions(P.filter, s.filter, defFilter, 'filter')}</select></div>
+      <div class="field"><label>Intensitas filter (%)</label><input type="number" id="stIntensity" min="5" max="100" value="${s.filter_intensity === '' ? '' : esc(String(s.filter_intensity))}" placeholder="${D.filter && D.filter.intensity ? D.filter.intensity : 15}"></div>
+      <div class="field"><label>Efek video</label><select id="stEfek">${styleOptions(P.efek_video, s.efek_video, defFek, 'efek')}</select></div>
+      <div class="field"><label>Font judul</label><select id="stFont1">${styleOptions(P.font, s.font_judul, defF1)}</select></div>
+      <div class="field"><label>Font baris 2</label><select id="stFont2">${styleOptions(P.font, s.font_line2, defF2)}</select></div>
+      <div class="field"><label>Animasi teks masuk</label><select id="stAnimIn">${styleOptions(P.animasi_masuk, s.anim_in, defAi)}</select></div>
+      <div class="field"><label>Animasi teks keluar</label><select id="stAnimOut">${styleOptions(P.animasi_keluar, s.anim_out, defAo)}</select></div>
+    </div>
+    <div class="row" style="align-items:center">
+      <button class="btn dark" id="stRandom" type="button">🎲 Acak gaya — aset CapCut Pro</button>
+      <label class="chk" style="margin:0"><input type="checkbox" id="stSfx" ${s.sfx ? 'checked' : ''}> Pakai SFX tema</label>
+    </div>
+    <p class="hint">Default tema memakai resep preset (transisi bergilir, filter ${esc(defFilter)}, efek ${esc(defFek)}). Pool: ${P.transisi.length} transisi · ${P.filter.length} filter · ${P.efek_video.length} efek · ${P.font.length} font · ${P.animasi_masuk.length}+${P.animasi_keluar.length} animasi teks — semua hasil panen CapCut Pro.</p>`;
+  const ideas = [];
+  if ((th.contoh_teks || []).length >= 2) ideas.push([th.contoh_teks[0], th.contoh_teks[1]]);
+  if ((th.contoh_teks || []).length >= 4) ideas.push([th.contoh_teks[2], th.contoh_teks[3]]);
+  const ideaHtml = ideas.length ? `<div class="row" style="margin-top:6px">${ideas.map((pr, i) => `<button class="btn tiny" data-idea="${i}" type="button">${esc(pr[0])} / ${esc(pr[1])}</button>`).join('')}</div>` : '';
   const opts = `<option value="">Default tema — ${esc(m.judul || '-')} (${m.bpm || th.bpm || 110} BPM)</option>` +
     state.musicLib.map(x => `<option value="${esc(x.file)}" ${x.file === cur && state.musicFile ? 'selected' : ''}>${esc(x.name.replace(/^capcut_/, '').replace(/^mixkit_/, 'Mixkit '))}${x.bpm ? ' · ' + x.bpm + ' BPM' : ''}${x.duration ? ' · ' + Math.round(x.duration) + ' dtk' : ''}</option>`).join('');
-  $('#left').innerHTML = `<div class="kicker">Teks &amp; Musik</div><h1>Teks &amp; lagu.</h1>
-    <p class="lede">Teks ini muncul di video &amp; cover. Musik bisa pakai default tema atau pilih lagu lain dari Library.</p>
+  $('#left').innerHTML = `<div class="kicker">Gaya, Teks &amp; Musik</div><h1>Gaya &amp; teks.</h1>
+    <p class="lede">Ganti gaya editing (transisi, filter, efek, font, animasi) dari aset CapCut Pro, edit teks, dan pilih musik.</p>
+    ${styleHtml}
     <div class="field"><label>Teks baris 1 (judul)</label><input type="text" id="l1" value="${esc(state.line1)}" maxlength="28"></div>
-    <div class="field"><label>Teks baris 2 (sub / script)</label><input type="text" id="l2" value="${esc(state.line2)}" maxlength="28"></div>
+    <div class="field"><label>Teks baris 2 (sub / script)</label><input type="text" id="l2" value="${esc(state.line2)}" maxlength="28">${ideaHtml}</div>
     <div class="field"><label>Musik</label><select id="musicSel">${opts}</select></div>
     <div class="summary-mini">
-      <div><span>Animasi teks</span><b>in: ${esc(((((state.presets.find(x => x.id === th.id) || {}).animasi_teks || {}).in) || [])[0] || 'Fade-In Reveal')}</b></div>
-      <div><span>Transisi &amp; filter</span><b>${esc((th.transisi || []).slice(0, 2).join(' → '))} · ${esc((th.filter || [])[0] || '-')}</b></div>
+      <div><span>Transisi</span><b>${esc(s.transisi ? (P.transisi.find(x => x.id === s.transisi) || {}).nama : defTr)}</b></div>
+      <div><span>Filter · efek</span><b>${esc(s.filter === '__none__' ? 'tanpa filter' : s.filter ? (P.filter.find(x => x.id === s.filter) || {}).nama : defFilter)} · ${esc(s.efek_video === '__none__' ? 'tanpa efek' : s.efek_video ? (P.efek_video.find(x => x.id === s.efek_video) || {}).nama : defFek)}</b></div>
       <div><span>Musik dipilih</span><b>${esc(state.musicFile ? musicLabel(state.musicFile) : (m.judul || '-'))}</b></div>
     </div>`;
   $('#stage').innerHTML = `<div class="phone">${phoneHTML(th)}</div>` + stageInfo(th, `
       <div><label>Tema</label><b>${esc(th.nama)}</b></div>
       <div><label>Footage</label><b>${p ? p.ringkasan.slot_terisi + ' / ' + p.ringkasan.slot_dibutuhkan + ' slot' : '-'}</b></div>
-      <div><label>Musik</label><b>${esc(state.musicFile ? musicLabel(state.musicFile) : (m.judul || '-'))}</b></div>
+      <div><label>Gaya</label><b>${s.transisi || s.filter || s.efek_video || s.font_judul ? 'kustom (override)' : 'preset tema'}</b></div>
       <div><label>Beat-sync</label><b>${m.bpm || th.bpm || 110} BPM</b></div>`,
     `<button class="go" id="next3" ${p ? '' : 'disabled'}>Lanjut ke Buat Project <span>→</span></button>
      <button class="back" id="back2">← kembali ke footage</button>`);
@@ -378,6 +456,16 @@ function renderStep3() {
   $('#musicSel').onchange = e => { state.musicFile = e.target.value; state.preview = null; render(); };
   $('#back2').onclick = () => { state.step = 2; render(); };
   $('#next3').onclick = () => { state.step = 4; render(); };
+  const bind = (id, key) => { const el = document.getElementById(id); if (el) el.onchange = () => { state.style[key] = el.value; state.preview = null; render(); }; };
+  bind('stTransisi', 'transisi'); bind('stFilter', 'filter'); bind('stIntensity', 'filter_intensity');
+  bind('stEfek', 'efek_video'); bind('stFont1', 'font_judul'); bind('stFont2', 'font_line2');
+  bind('stAnimIn', 'anim_in'); bind('stAnimOut', 'anim_out');
+  const rnd = $('#stRandom'); if (rnd) rnd.onclick = randomStyle;
+  const sfx = $('#stSfx'); if (sfx) sfx.onchange = () => { state.style.sfx = sfx.checked; render(); };
+  document.querySelectorAll('[data-idea]').forEach(b => b.onclick = () => {
+    const pr = ideas[+b.dataset.idea]; if (!pr) return;
+    state.line1 = pr[0]; state.line2 = pr[1]; state.result = null; state.preview = null; render();
+  });
 }
 
 function updateStagePhone() { const th = theme(); const ph = document.querySelector('#stage .phone'); if (ph) ph.innerHTML = phoneHTML(th); }
@@ -483,7 +571,7 @@ async function doBuild() {
   try {
     const j = await api('/api/build', { theme: state.themeId, plan: state.plan, name: state.name,
       with_music: state.withMusic, close_capcut: state.closeCapcut, line1: state.line1, line2: state.line2,
-      music_file: state.withMusic ? (state.musicFile || null) : null });
+      music_file: state.withMusic ? (state.musicFile || null) : null, style: stylePayload() });
     if (j.ok) { state.result = j.result; state.capcut = false; }
     else if (j.need_close) { state.error = 'CapCut sedang berjalan — centang "Tutup CapCut otomatis" lalu coba lagi.'; }
     else state.error = j.error || 'Gagal membuat draft';
@@ -524,7 +612,7 @@ function renderPresets() {
     <button class="go" id="usePreset" style="max-width:330px">Pakai preset ini di Studio →</button>`;
   rb.appendChild(box);
   document.querySelector('#usePreset').onclick = () => {
-    state.themeId = sel.id; state.view = 'studio'; state.step = 1; state.plan = null; state.result = null; state.locks = {}; state.preview = null;
+    state.themeId = sel.id; state.view = 'studio'; state.step = 1; state.plan = null; state.result = null; state.locks = {}; state.preview = null; state.style = emptyStyle(); state.stylePools = null; state.styleDefault = null;
     const t = theme(); if (t) { state.line1 = (t.contoh_teks || [])[0] || ''; state.line2 = (t.contoh_teks || [])[1] || ''; state.name = 'CREATOR LAB — ' + t.nama; }
     render();
   };

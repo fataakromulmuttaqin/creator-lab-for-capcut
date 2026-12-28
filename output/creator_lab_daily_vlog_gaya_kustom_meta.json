@@ -1,0 +1,146 @@
+{
+  "draft": "CREATOR LAB — Daily Vlog (Gaya Kustom)",
+  "theme": "daily_vlog",
+  "dibuat": "2026-12-28T17:33:53",
+  "duration": 21.567,
+  "draft_dir": "C:\\Users\\asus_\\AppData\\Local\\CapCut\\User Data\\Projects\\com.lveditor.draft\\CREATOR LAB — Daily Vlog (Gaya Kustom)",
+  "cover": "C:\\Project Fata\\Capcut Creator\\output\\creator_lab_daily_vlog_gaya_kustom_cover.jpg",
+  "music": "capcut_travel_folk_7377879412664240140.mp3",
+  "assets_used": {
+    "font_judul": "Rubik",
+    "font_line2": "Pacifico-Regular",
+    "transisi": [
+      "Zoom Strike",
+      "Zoom Strike",
+      "Zoom Strike",
+      "Zoom Strike",
+      "Zoom Strike",
+      "Zoom Strike",
+      "Zoom Strike",
+      "Zoom Strike"
+    ],
+    "filter": "Y2K Babe",
+    "filter_intensity": 28.0,
+    "efek_video": "Prism Flare",
+    "sfx": [
+      {
+        "nama": "Notification ringtone 15",
+        "pada": 0.3
+      },
+      {
+        "nama": "Click, click sound",
+        "pada": 2.37
+      },
+      {
+        "nama": "Scene Transition 2",
+        "pada": 19.17
+      },
+      {
+        "nama": "Typing Sound",
+        "pada": 17.54
+      }
+    ],
+    "animasi_teks": [
+      {
+        "type": "in",
+        "nama": "Chalk Jelly",
+        "id": "7664536297440038152"
+      },
+      {
+        "type": "out",
+        "nama": "Glitter Wipe",
+        "id": "7719725656145399092"
+      },
+      {
+        "type": "in",
+        "nama": "Chalk Jelly",
+        "id": "7664536297440038152"
+      },
+      {
+        "type": "out",
+        "nama": "Glitter Wipe",
+        "id": "7719725656145399092"
+      }
+    ]
+  },
+  "jadwal": [
+    {
+      "urutan": 1,
+      "role": "fullscreen",
+      "file": "slot_03.mp4",
+      "mulai": 0.0,
+      "durasi": 2.37
+    },
+    {
+      "urutan": 2,
+      "role": "fullscreen",
+      "file": "slot_08.mp4",
+      "mulai": 2.37,
+      "durasi": 2.4
+    },
+    {
+      "urutan": 3,
+      "role": "fullscreen",
+      "file": "slot_05.mp4",
+      "mulai": 4.77,
+      "durasi": 2.4
+    },
+    {
+      "urutan": 4,
+      "role": "fullscreen",
+      "file": "slot_04.mp4",
+      "mulai": 7.17,
+      "durasi": 2.4
+    },
+    {
+      "urutan": 5,
+      "role": "fullscreen",
+      "file": "slot_07.mp4",
+      "mulai": 9.57,
+      "durasi": 2.4
+    },
+    {
+      "urutan": 6,
+      "role": "fullscreen",
+      "file": "slot_01.mp4",
+      "mulai": 11.97,
+      "durasi": 2.4
+    },
+    {
+      "urutan": 7,
+      "role": "fullscreen",
+      "file": "slot_02.mp4",
+      "mulai": 14.37,
+      "durasi": 2.4
+    },
+    {
+      "urutan": 8,
+      "role": "fullscreen",
+      "file": "slot_00.mp4",
+      "mulai": 16.77,
+      "durasi": 2.4
+    },
+    {
+      "urutan": 9,
+      "role": "fullscreen",
+      "file": "slot_06.mp4",
+      "mulai": 19.17,
+      "durasi": 2.4
+    }
+  ],
+  "qa": {
+    "ok": true,
+    "problems": [],
+    "stats": {
+      "duration": 21.57,
+      "tracks": 10,
+      "segments": 18,
+      "transitions": 8,
+      "filters": 1,
+      "video_effects": 1,
+      "texts": 2,
+      "audios": 5,
+      "animations": 4
+    }
+  }
+}

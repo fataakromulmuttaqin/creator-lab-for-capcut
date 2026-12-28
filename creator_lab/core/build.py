@@ -63,17 +63,47 @@ def _sfx_cache_map() -> dict[str, str]:
 
 
 def _anim_params_by_id() -> dict[str, dict]:
-    """resource_id animasi teks -> params (path_example, category_id, category_name, duration)."""
+    """resource_id animasi teks -> {nama, path_example, category_id, category_name, duration} (live + aset jalan)."""
     out: dict[str, dict] = {}
     try:
         con = sqlite3.connect(DB_PATH)
         for kat in ("animasi_teks_masuk", "animasi_teks_keluar", "animasi_teks_loop"):
-            for rid, pj in con.execute("SELECT resource_id, params FROM katalog_live WHERE kategori=?", (kat,)):
-                if rid and pj:
+            for rid, nama, pj in con.execute("SELECT resource_id, nama, params FROM katalog_live WHERE kategori=?", (kat,)):
+                if rid:
                     try:
-                        out[rid] = json.loads(pj)
+                        d = json.loads(pj) if pj else {}
                     except Exception:
-                        pass
+                        d = {}
+                    d["nama"] = nama
+                    out[str(rid)] = d
+        for r in con.execute("SELECT resource_id, nama_enum, nama_tampil FROM aset WHERE kategori LIKE 'animasi_teks_%' AND status_uji='jalan' AND sumber<>'capcut_ui_live'"):
+            rid = str(r[0] or "")
+            if rid and rid not in out:
+                out[rid] = {"nama": r[2] or r[1] or "", "path_example": "", "category_id": "", "category_name": ""}
+        con.close()
+    except Exception:
+        pass
+    return out
+
+
+def _catalog_map() -> dict[str, dict]:
+    """resource_id -> {kategori, nama, file, params} dari katalog_live + aset jalan (non-live)."""
+    out: dict[str, dict] = {}
+    try:
+        con = sqlite3.connect(DB_PATH)
+        for kat, nama, rid, nfile, pj in con.execute(
+                "SELECT kategori, nama, resource_id, nama_file, params FROM katalog_live WHERE resource_id<>'' OR effect_id<>''"):
+            if not rid:
+                continue
+            try:
+                params = json.loads(pj) if pj else {}
+            except Exception:
+                params = {}
+            out[str(rid)] = {"kategori": kat, "nama": nama, "file": nfile or "", "params": params}
+        for r in con.execute("SELECT kategori, nama_enum, nama_tampil, resource_id, effect_id FROM aset WHERE status_uji='jalan' AND sumber<>'capcut_ui_live'"):
+            rid = str(r[3] or r[4] or "")
+            if rid and rid not in out:
+                out[rid] = {"kategori": r[0], "nama": r[2] or r[1], "file": r[1] or "", "params": {}}
         con.close()
     except Exception:
         pass
@@ -136,7 +166,8 @@ def _photo_canvas(path: Path, out_jpg: Path) -> None:
 
 
 def gen_cover(theme_id: str, spec: dict, assets: dict, plan: dict, plan_dir: Path, out_path: Path,
-              line1: str | None = None, line2: str | None = None) -> Path:
+              line1: str | None = None, line2: str | None = None,
+              font_judul: str | None = None, font_line2: str | None = None) -> Path:
     tmp = Path(tempfile.mkdtemp(prefix="creator_lab_cover_"))
     try:
         e = plan["slots"][0]
@@ -160,8 +191,8 @@ def gen_cover(theme_id: str, spec: dict, assets: dict, plan: dict, plan_dir: Pat
         line2 = line2 if line2 is not None else (teks[1] if len(teks) > 1 else "")
         f1a = assets["font"]["judul"]
         f2a = assets["font"].get("script") or assets["font"].get("subjudul") or assets["font"].get("aksen") or f1a
-        f1_path = _find_ttf(f1a.get("file") or f1a.get("nama"))
-        f2_path = _find_ttf(f2a.get("file") or f2a.get("nama")) or f1_path
+        f1_path = _find_ttf(font_judul or f1a.get("file") or f1a.get("nama")) or _find_ttf(f1a.get("file") or f1a.get("nama"))
+        f2_path = _find_ttf(font_line2 or f2a.get("file") or f2a.get("nama")) or f1_path
         size1 = 190
         f1 = None
         while size1 > 50:
@@ -186,13 +217,21 @@ def gen_cover(theme_id: str, spec: dict, assets: dict, plan: dict, plan_dir: Pat
 def build_from_plan(theme_id: str, plan, draft_name: str | None = None, with_music: bool = True,
                     out_dir: str | Path | None = None, fps: int = 30,
                     title_line1: str | None = None, title_line2: str | None = None,
-                    music_file: str | None = None) -> dict:
+                    music_file: str | None = None, style: dict | None = None) -> dict:
     if capcut_running():
         raise RuntimeError("CapCut sedang berjalan — tutup dulu sebelum build draft (draft ditulis ke folder Projects).")
     if isinstance(plan, (str, Path)):
         plan = json.loads(Path(plan).read_text(encoding="utf-8"))
     spec = load_theme(theme_id)
     assets = load_theme_assets()["tema"][theme_id]
+    style = style or {}
+    cat = _catalog_map()
+
+    def _res(rid):
+        r = cat.get(str(rid))
+        if not r:
+            return None
+        return {"nama": r["nama"], "id": str(rid), "file": r.get("file") or "", "params": r.get("params") or {}}
     plan_dir = Path(plan["dir"])
     if not plan_dir.is_absolute():
         plan_dir = ROOT / plan_dir
@@ -222,6 +261,11 @@ def build_from_plan(theme_id: str, plan, draft_name: str | None = None, with_mus
 
     # ---------- transisi di junction (lewati grid_tile & segmen sangat pendek) ----------
     trans_assets = assets.get("transisi", [])
+    if style.get("transisi"):
+        ov = style["transisi"] if isinstance(style["transisi"], list) else [style["transisi"]]
+        res = [x for x in (_res(v) for v in ov) if x]
+        if res:
+            trans_assets = res
     trans_plan: list[tuple[int, dict]] = []
     if trans_assets:
         k = 0
@@ -236,6 +280,8 @@ def build_from_plan(theme_id: str, plan, draft_name: str | None = None, with_mus
 
     # ---------- SFX: judul (0.30) -> junction pertama -> junction terakhir -> penutup ----------
     sfx_assets = assets.get("sfx") or []
+    if style.get("sfx") is False:
+        sfx_assets = []
     sfx_map = _sfx_cache_map()
     junctions_t = [sched[i]["start"] for i, _ in trans_plan] or [sched[i]["start"] for i in range(1, len(sched))]
     sfx_slots = [0.30] + junctions_t[:1] + (junctions_t[-1:] if len(junctions_t) > 1 else []) + [max(0.0, END - 2.0)]
@@ -290,9 +336,18 @@ def build_from_plan(theme_id: str, plan, draft_name: str | None = None, with_mus
     teks = assets.get("contoh_teks") or [spec.get("text", {}).get("title", "CREATOR LAB")]
     line1 = title_line1 if title_line1 else teks[0]
     line2 = title_line2 if title_line2 is not None else (teks[1] if len(teks) > 1 else "")
-    font1 = assets["font"]["judul"]["id"]
-    f2 = assets["font"].get("script") or assets["font"].get("subjudul") or assets["font"].get("aksen") or assets["font"]["judul"]
-    font2 = f2["id"]
+    f1a = assets["font"]["judul"]
+    f2 = assets["font"].get("script") or assets["font"].get("subjudul") or assets["font"].get("aksen") or f1a
+    font1, f1name, f1file = f1a["id"], f1a["nama"], f1a.get("file") or f1a["nama"]
+    font2, f2name, f2file = f2["id"], f2["nama"], f2.get("file") or f2["nama"]
+    if style.get("font_judul"):
+        r = _res(style["font_judul"])
+        if r:
+            font1, f1name, f1file = r["id"], r["nama"], r.get("file") or r["nama"]
+    if style.get("font_line2"):
+        r = _res(style["font_line2"])
+        if r:
+            font2, f2name, f2file = r["id"], r["nama"], r.get("file") or r["nama"]
     kit.add_text(script, "t1", line1, 0.30, END - 0.30, font_name=config.FONT_SANS_BOLD, size=14,
                  color=kit.CREAM, y=0.085, shadow=kit.SOFT_SHADOW_WIDE, intro="渐显", outro="渐隐",
                  intro_dur=0.45 * SEC, outro_dur=0.3 * SEC)
@@ -301,14 +356,40 @@ def build_from_plan(theme_id: str, plan, draft_name: str | None = None, with_mus
                      color=kit.WHITE, y=-0.02, shadow=kit.SOFT_SHADOW_WIDE, intro="渐显", outro="渐隐",
                      intro_dur=0.45 * SEC, outro_dur=0.3 * SEC)
 
-    # ---------- efek video + filter ----------
+    # ---------- efek video + filter (bisa dioverride style) ----------
     fx_asset = (assets.get("efek_video") or [None])[0]
     flt_asset = (assets.get("filter") or [None])[0]
+    flt_intensity = float(flt_asset.get("intensity_saran", 15)) if flt_asset else 15.0
+    if "filter" in style:
+        fv = style.get("filter")
+        if fv in (None, "", False):
+            flt_asset = None
+        else:
+            r = _res(fv)
+            if r:
+                flt_asset = {"nama": r["nama"], "id": r["id"]}
+    if style.get("filter_intensity") not in (None, ""):
+        try:
+            flt_intensity = float(style["filter_intensity"])
+        except Exception:
+            pass
+    if "efek_video" in style:
+        ev = style.get("efek_video")
+        if ev in (None, "", False):
+            fx_asset = None
+        else:
+            r = _res(ev)
+            if r:
+                fx_new = {"nama": r["nama"], "id": r["id"]}
+                pd = {x.get("name"): x.get("value", x.get("default"))
+                      for x in (r.get("params", {}).get("adjust_params") or []) if x.get("name")}
+                if pd:
+                    fx_new["params_default"] = pd
+                fx_asset = fx_new
     if fx_asset:
         script.add_effect(cc.VideoSceneEffectType.Betamax, trange_seconds(0, end=END), "fx1")
     if flt_asset:
-        script.add_filter(cc.FilterType.温柔, trange_seconds(0, end=END), "grade",
-                          intensity=float(flt_asset.get("intensity_saran", 15)))
+        script.add_filter(cc.FilterType.温柔, trange_seconds(0, end=END), "grade", intensity=flt_intensity)
 
     # ---------- musik ----------
     music_path = None
@@ -385,12 +466,19 @@ def build_from_plan(theme_id: str, plan, draft_name: str | None = None, with_mus
         for seg in tr.get("segments", []):
             for ref in seg.get("extra_material_refs", []) or []:
                 ma_dur[ref] = seg.get("target_timerange", {}).get("duration", 0)
+    anim_cfg = dict(assets.get("animasi_teks") or {})
+    for typ, key in (("in", "anim_in"), ("out", "anim_out")):
+        rid = style.get(key)
+        if rid:
+            r = _res(rid)
+            if r:
+                anim_cfg[typ] = [{"nama": r["nama"], "id": r["id"]}]
     anims_used: list[dict] = []
     for ma in content["materials"].get("material_animations", []):
         tdur = ma_dur.get(ma.get("id")) or 0
         for a in ma.get("animations", []) or []:
             typ = a.get("type")
-            cand_list = (assets.get("animasi_teks") or {}).get(typ) or []
+            cand_list = anim_cfg.get(typ) or []
             if not cand_list:
                 continue
             n = sum(1 for x in anims_used if x["type"] == typ)
@@ -413,7 +501,8 @@ def build_from_plan(theme_id: str, plan, draft_name: str | None = None, with_mus
     out_dir.mkdir(parents=True, exist_ok=True)
     slug = re.sub(r"[^a-z0-9]+", "_", draft_name.lower()).strip("_") or "creator_lab"
     cover_out = out_dir / f"{slug}_cover.jpg"
-    gen_cover(theme_id, spec, assets, plan, plan_dir, cover_out, line1=line1, line2=line2)
+    gen_cover(theme_id, spec, assets, plan, plan_dir, cover_out, line1=line1, line2=line2,
+              font_judul=f1file, font_line2=f2file)
     shutil.copy2(cover_out, p.parent / "draft_cover.jpg")
 
     # ---------- QA ----------
@@ -423,9 +512,10 @@ def build_from_plan(theme_id: str, plan, draft_name: str | None = None, with_mus
         "draft": draft_name, "theme": theme_id, "dibuat": datetime.now().isoformat(timespec="seconds"),
         "duration": END, "draft_dir": str(p.parent), "cover": str(cover_out),
         "music": music_path.name if music_path else None,
-        "assets_used": {"font_judul": assets["font"]["judul"]["nama"], "font_line2": f2["nama"],
+        "assets_used": {"font_judul": f1name, "font_line2": f2name,
                         "transisi": [a["nama"] for _, a in trans_plan],
                         "filter": flt_asset["nama"] if flt_asset else None,
+                        "filter_intensity": flt_intensity if flt_asset else None,
                         "efek_video": fx_asset["nama"] if fx_asset else None,
                         "sfx": [{"nama": sp["asset"]["nama"], "pada": sp["start"]} for sp in sfx_plan],
                         "animasi_teks": anims_used},

@@ -99,6 +99,46 @@ def _presets_payload() -> list[dict]:
     return out
 
 
+def _style_payload(theme_id: str | None = None) -> dict:
+    """Pool aset CapCut Pro (katalog_live + aset jalan) untuk override gaya + default tema."""
+    con = sqlite3.connect(DB_PATH)
+    con.row_factory = sqlite3.Row
+
+    def rows(kat: str) -> list[dict]:
+        return [{"nama": r["nama"], "id": r["resource_id"] or r["effect_id"], "durasi": r["durasi_detik"]}
+                for r in con.execute("SELECT nama, resource_id, effect_id, durasi_detik FROM katalog_live WHERE kategori=? ORDER BY nama COLLATE NOCASE", (kat,))]
+
+    pools: dict = {"transisi": rows("transisi"), "filter": rows("filter"), "efek_video": rows("efek_video"),
+                   "animasi_masuk": rows("animasi_teks_masuk"), "animasi_keluar": rows("animasi_teks_keluar"),
+                   "animasi_loop": rows("animasi_teks_loop"), "sfx": rows("efek_suara"), "font": []}
+    seen = set()
+    for r in con.execute("SELECT nama, nama_file, resource_id FROM katalog_live WHERE kategori='font' AND resource_id<>'' ORDER BY urutan"):
+        if r["resource_id"] not in seen:
+            seen.add(r["resource_id"])
+            pools["font"].append({"nama": r["nama"], "id": r["resource_id"], "file": r["nama_file"] or r["nama"]})
+    for r in con.execute("SELECT nama_enum, nama_tampil, resource_id FROM aset WHERE kategori='font' AND status_uji='jalan' AND sumber<>'capcut_ui_live'"):
+        rid = r["resource_id"]
+        if rid and rid not in seen:
+            seen.add(rid)
+            pools["font"].append({"nama": r["nama_tampil"] or r["nama_enum"], "id": rid, "file": r["nama_enum"]})
+    con.close()
+    out: dict = {"ok": True, "pools": pools}
+    if theme_id:
+        ta = load_theme_assets()["tema"].get(theme_id, {})
+        fonts = ta.get("font", {}) or {}
+        f2 = fonts.get("script") or fonts.get("subjudul") or fonts.get("aksen") or fonts.get("judul") or {}
+        out["default"] = {
+            "transisi": [x["nama"] for x in ta.get("transisi", [])],
+            "filter": (ta.get("filter") or [{}])[0],
+            "efek_video": (ta.get("efek_video") or [{}])[0],
+            "font_judul": fonts.get("judul") or {},
+            "font_line2": f2,
+            "animasi_teks": {k: [x["nama"] for x in v] for k, v in (ta.get("animasi_teks") or {}).items()},
+            "sfx": [x["nama"] for x in ta.get("sfx", [])],
+        }
+    return out
+
+
 def _footage_items() -> list[dict]:
     out: list[dict] = []
     if not ASSETS_BANK.is_dir():
@@ -313,6 +353,9 @@ class Handler(BaseHTTPRequestHandler):
         if path == "/api/presets":
             self._json({"ok": True, "presets": _presets_payload()})
             return
+        if path == "/api/style":
+            self._json(_style_payload((qs.get("theme") or [None])[0]))
+            return
         if path == "/api/library":
             tab = (qs.get("tab") or ["footage"])[0]
             if tab == "footage":
@@ -393,6 +436,7 @@ class Handler(BaseHTTPRequestHandler):
                 l1 = (body.get("line1") or "").strip() or None
                 l2 = body.get("line2")
                 mfile = (body.get("music_file") or "").strip() or None
+                style = body.get("style") if isinstance(body.get("style"), dict) else None
                 if not theme or not plan:
                     self._json({"ok": False, "error": "theme & plan wajib"}, 400)
                     return
@@ -405,7 +449,7 @@ class Handler(BaseHTTPRequestHandler):
                             self._json({"ok": False, "error": "Gagal menutup CapCut — tutup manual lalu coba lagi"}, 500)
                             return
                     res = build_from_plan(theme, plan, draft_name=name, with_music=with_music,
-                                          title_line1=l1, title_line2=l2, music_file=mfile)
+                                          title_line1=l1, title_line2=l2, music_file=mfile, style=style)
                 self._json({"ok": bool(res["qa"]["ok"]), "result": res})
                 return
         except Exception as e:  # noqa: BLE001
