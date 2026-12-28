@@ -2,152 +2,165 @@
 <html lang="id">
 <head>
 <meta charset="utf-8">
-<title>Creator Lab for CapCut — Template Studio</title>
+<title>Creator Lab for CapCut — Editor</title>
 <style>
   * { box-sizing: border-box; margin: 0; padding: 0; }
-  body { font-family: "Segoe UI", system-ui, sans-serif; background: #f7f4ef; color: #1c1a17; min-height: 100%; }
-  .wrap { max-width: 1440px; margin: 0 auto; min-height: 100vh; display: flex; flex-direction: column; }
-  header { height: 76px; display: flex; align-items: center; padding: 0 44px; gap: 22px; }
-  .brand { font-size: 22px; font-weight: 800; letter-spacing: -0.03em; cursor: pointer; }
-  .brand i { color: #d2451e; font-style: normal; }
-  .tabs { display: flex; gap: 4px; background: #ece6db; border-radius: 999px; padding: 4px; }
-  .tabs button { border: 0; background: transparent; font-family: inherit; font-size: 12.5px; font-weight: 600; color: #6c665d; padding: 7px 16px; border-radius: 999px; cursor: pointer; }
-  .tabs button.on { background: #1c1a17; color: #f7f4ef; }
-  .dots { display: flex; gap: 8px; align-items: center; margin-left: 4px; }
-  .dots b { font-size: 11px; letter-spacing: .14em; text-transform: uppercase; color: #8a8378; font-weight: 600; }
-  .dots span { width: 22px; height: 4px; border-radius: 3px; background: #ded8cd; }
-  .dots span.on { background: #d2451e; }
-  .cap { margin-left: auto; font-size: 12px; color: #6c665d; display: flex; gap: 8px; align-items: center; }
-  .cap i { width: 7px; height: 7px; border-radius: 50%; background: #2f9e6e; display: inline-block; }
-  .cap.off i { background: #c9c2b6; }
-  main { flex: 1; display: grid; grid-template-columns: 440px 1fr; gap: 40px; padding: 6px 44px 30px; }
-  main.wide { grid-template-columns: 1fr; }
-  .kicker { font-size: 11px; letter-spacing: .2em; text-transform: uppercase; color: #d2451e; font-weight: 700; }
-  h1 { font-family: Georgia, "Times New Roman", serif; font-weight: 400; font-size: 44px; letter-spacing: -0.02em; margin-top: 8px; line-height: 1.05; }
-  .lede { color: #77706a; font-size: 13.5px; margin-top: 10px; line-height: 1.55; max-width: 390px; }
-  ul.themes { list-style: none; margin-top: 20px; border-top: 1px solid #ddd6ca; }
-  ul.themes li { display: flex; align-items: center; gap: 14px; padding: 11px 6px 11px 4px; border-bottom: 1px solid #e4ddd2; cursor: pointer; }
-  ul.themes li .no { font-family: Georgia, serif; font-style: italic; font-size: 15px; color: #b3aa9c; width: 26px; }
-  ul.themes li b { font-size: 15px; font-weight: 600; display: block; }
-  ul.themes li small { font-size: 11.5px; color: #99917f; letter-spacing: .03em; }
-  ul.themes li .arr { margin-left: auto; color: #cfc7b8; font-size: 16px; }
-  ul.themes li.on { background: #1c1a17; color: #f7f4ef; border-radius: 10px; border-bottom-color: transparent; padding-left: 14px; padding-right: 14px; margin: 5px -10px; }
-  ul.themes li.on .no { color: #f0a48e; }
-  ul.themes li.on small { color: #b9b2a4; }
-  ul.themes li.on .arr { color: #f7f4ef; }
-  .stage { display: flex; align-items: center; gap: 44px; }
-  .phone { width: 262px; height: 466px; border-radius: 34px; padding: 9px; background: #1c1a17; box-shadow: 0 30px 60px rgba(40,28,18,.28); flex: none; overflow: hidden; }
-  .phone .glass { width: 100%; height: 100%; border-radius: 27px; display: flex; flex-direction: column; align-items: center; justify-content: center; color: #fff; text-align: center; padding: 0 14px; overflow: hidden; }
-  .phone .t1 { font-family: Georgia, serif; font-weight: 700; font-size: 34px; line-height: 1.05; word-break: break-word; }
-  .phone .t2 { font-family: "Segoe Script", cursive; font-size: 18px; margin-top: 4px; }
-  .phone .ph-hint { font-size: 12px; opacity: .8; font-family: "Segoe UI", sans-serif; }
-  .phone .frame { width: 100%; height: 100%; object-fit: cover; border-radius: 27px; display: block; }
-  .phone video { width: 100%; height: 100%; object-fit: cover; border-radius: 27px; background: #000; }
-  .info { flex: 1; max-width: 470px; min-width: 0; }
-  .eyebrow { font-size: 11px; letter-spacing: .18em; text-transform: uppercase; color: #8a8378; font-weight: 700; }
-  .info h2 { font-family: Georgia, serif; font-weight: 400; font-size: 40px; letter-spacing: -0.02em; margin-top: 6px; line-height: 1.05; }
-  .info .desc { color: #6c665d; font-size: 14px; line-height: 1.6; margin-top: 10px; }
-  .specs { display: grid; grid-template-columns: 1fr 1fr; gap: 1px; background: #ddd6ca; border: 1px solid #ddd6ca; border-radius: 12px; overflow: hidden; margin-top: 18px; }
-  .specs div { background: #fbf9f5; padding: 10px 14px; }
-  .specs label { display: block; font-size: 10.5px; letter-spacing: .14em; text-transform: uppercase; color: #948c7e; }
-  .specs b { display: block; font-size: 14px; margin-top: 2px; font-weight: 600; word-break: break-word; }
-  .go { display: flex; align-items: center; justify-content: space-between; width: 100%; margin-top: 16px; background: #d2451e; color: #fff; border: 0; border-radius: 12px; padding: 15px 18px; font-weight: 700; font-size: 15px; cursor: pointer; font-family: inherit; }
-  .go:disabled { opacity: .45; cursor: default; }
-  .go.alt { background: #1c1a17; }
-  .go.small { padding: 11px 14px; font-size: 13px; margin-top: 10px; }
-  .hint { font-size: 11.5px; color: #99917f; margin-top: 9px; line-height: 1.5; }
-  .back { background: none; border: 0; color: #8a8378; font-size: 12px; cursor: pointer; margin-top: 12px; text-decoration: underline; font-family: inherit; }
-  .field { margin-top: 14px; }
-  .field label { display: block; font-size: 11px; letter-spacing: .14em; text-transform: uppercase; color: #948c7e; font-weight: 700; margin-bottom: 6px; }
-  .field input[type=text], .field select { width: 100%; padding: 11px 13px; border: 1px solid #d8d1c5; border-radius: 10px; background: #fffdf9; font-size: 13.5px; font-family: inherit; color: #1c1a17; }
-  .field input:focus, .field select:focus { outline: 2px solid rgba(210,69,30,.35); border-color: #d2451e; }
-  .row { display: flex; gap: 8px; margin-top: 10px; flex-wrap: wrap; }
-  .btn { padding: 9px 13px; border-radius: 10px; border: 1px solid #d8d1c5; background: #fffdf9; font-family: inherit; font-size: 12.5px; cursor: pointer; color: #1c1a17; }
-  .btn:hover { border-color: #b8b0a1; }
-  .btn.dark { background: #1c1a17; color: #f7f4ef; border-color: #1c1a17; }
-  .btn:disabled { opacity: .5; cursor: default; }
-  .btn.tiny { padding: 5px 9px; font-size: 11px; border-radius: 8px; }
-  .list { margin-top: 14px; border-top: 1px solid #ddd6ca; max-height: 330px; overflow: auto; }
-  .item { display: flex; gap: 10px; align-items: center; padding: 8px 4px; border-bottom: 1px solid #e9e2d7; font-size: 12.5px; }
-  .item .n { color: #b3aa9c; font-family: Georgia, serif; font-style: italic; width: 20px; }
-  .item b { font-weight: 600; }
-  .item .meta { margin-left: auto; color: #8a8378; white-space: nowrap; font-size: 11.5px; }
-  .item .role { font-size: 10px; letter-spacing: .08em; text-transform: uppercase; color: #d2451e; }
-  .item .acts { display: flex; gap: 5px; margin-left: 6px; }
-  .alts { background: #f1ece3; border-radius: 10px; padding: 8px 10px; margin: 2px 0 8px; }
-  .alt { display: flex; align-items: center; gap: 8px; font-size: 12px; padding: 5px 0; border-bottom: 1px dashed #d9d0c1; }
+  html, body { height: 100%; background: #0b0d11; }
+  body { font-family: "Segoe UI", system-ui, sans-serif; color: #e7eaf0; overflow: hidden; }
+  .app { height: 100vh; display: flex; flex-direction: column; background: #0f1115; }
+  /* ---------------- top bar ---------------- */
+  .topbar { height: 46px; flex: none; display: flex; align-items: center; gap: 12px; padding: 0 14px; background: #12151b; border-bottom: 1px solid #1f242e; }
+  .brand { font-size: 16px; font-weight: 800; letter-spacing: -0.02em; cursor: pointer; }
+  .brand i { color: #e2572b; font-style: normal; }
+  .proj { font-weight: 500; font-size: 12px; color: #8a93a3; margin-left: 8px; padding-left: 10px; border-left: 1px solid #2a303c; }
+  .steps { display: flex; gap: 4px; margin-left: 16px; }
+  .steps span { font-size: 11px; letter-spacing: .04em; color: #6f7887; padding: 5px 11px; border-radius: 99px; border: 1px solid transparent; cursor: pointer; }
+  .steps .done { color: #9aa3b2; }
+  .steps .on { color: #0f1115; background: #e2572b; font-weight: 700; }
+  .steps .next { border-color: #2a303c; }
+  .tright { margin-left: auto; display: flex; align-items: center; gap: 8px; }
+  .saved { font-size: 11px; color: #7f8a99; }
+  .cap { font-size: 11px; color: #9aa3b2; display: flex; align-items: center; gap: 6px; padding: 5px 10px; border: 1px solid #2a303c; border-radius: 99px; white-space: nowrap; }
+  .cap i { width: 6px; height: 6px; border-radius: 50%; background: #5fd39a; display: inline-block; }
+  .cap.off i { background: #6f7887; }
+  .btn { font-size: 11.5px; font-weight: 600; padding: 7px 12px; border-radius: 8px; border: 1px solid #2f3542; color: #dfe4ec; background: transparent; cursor: pointer; font-family: inherit; }
+  .btn:hover { border-color: #4a5468; }
+  .btn.cta { background: #e2572b; border-color: #e2572b; color: #fff; }
+  .btn.cta:disabled, .btn:disabled { opacity: .45; cursor: default; }
+  .btn.mini { font-size: 10.5px; padding: 4px 8px; border-radius: 6px; }
+  /* ---------------- middle ---------------- */
+  .mid { flex: 1; min-height: 0; display: flex; }
+  .lib { width: 272px; flex: none; background: #12151b; border-right: 1px solid #1f242e; display: flex; flex-direction: column; min-height: 0; }
+  .libtabs, .insTabs, .itabs { display: flex; gap: 2px; padding: 9px 10px 0; border-bottom: 1px solid #1f242e; }
+  .libtabs span, .itabs span { font-size: 11.5px; padding: 6px 11px 8px; color: #7c8494; border-bottom: 2px solid transparent; cursor: pointer; white-space: nowrap; }
+  .libtabs .on, .itabs .on { color: #fff; border-bottom-color: #e2572b; font-weight: 600; }
+  .libbody { flex: 1; overflow: auto; min-height: 0; padding-bottom: 8px; }
+  .search { margin: 9px 10px 4px; padding: 7px 10px; background: #0d1015; border: 1px solid #232833; border-radius: 8px; font-size: 11px; color: #dfe4ec; width: calc(100% - 20px); font-family: inherit; }
+  .search::placeholder { color: #5d6676; }
+  .shead { display: flex; justify-content: space-between; align-items: baseline; padding: 8px 12px 4px; font-size: 10px; letter-spacing: .14em; text-transform: uppercase; color: #6f7887; }
+  .shead small { letter-spacing: 0; text-transform: none; font-size: 10.5px; color: #525b6a; }
+  .tlist { list-style: none; padding: 0 6px; }
+  .tlist li { display: flex; align-items: center; gap: 9px; padding: 5px 6px; border-radius: 8px; margin-bottom: 1px; cursor: pointer; }
+  .tlist li i.g { width: 44px; height: 28px; border-radius: 5px; flex: none; display: block; }
+  .tlist li b { display: block; font-size: 12px; font-weight: 600; line-height: 1.15; }
+  .tlist li small { display: block; font-size: 10px; color: #6f7887; margin-top: 1px; }
+  .tg { margin-left: auto; font-size: 9px; letter-spacing: .06em; color: #c9a0ff; background: #2a2138; padding: 2px 6px; border-radius: 99px; white-space: nowrap; }
+  .tlist li.on { background: #1d222c; outline: 1px solid #3a4354; }
+  .tlist li.on b { color: #fff; }
+  .fpath { margin: 9px 10px 0; }
+  .fpath input { width: 100%; padding: 7px 9px; background: #0d1015; border: 1px solid #232833; border-radius: 8px; color: #e7eaf0; font-size: 11px; font-family: inherit; }
+  .row { display: flex; gap: 6px; margin: 7px 10px 0; flex-wrap: wrap; }
+  .item { display: flex; gap: 8px; align-items: center; padding: 6px 8px; border-bottom: 1px solid #1a1f29; font-size: 11.5px; }
+  .item .n { color: #5d6676; font-family: Georgia, serif; font-style: italic; width: 18px; flex: none; }
+  .item b { font-weight: 600; word-break: break-all; }
+  .item .meta { margin-left: auto; color: #8a93a3; white-space: nowrap; font-size: 10.5px; }
+  .item .role { font-size: 9px; letter-spacing: .08em; text-transform: uppercase; color: #e2572b; }
+  .item .acts { display: flex; gap: 4px; margin-left: 4px; }
+  .alts { background: #171c25; border-radius: 8px; padding: 4px 8px; margin: 2px 6px 6px; }
+  .alt { display: flex; align-items: center; gap: 6px; font-size: 10.5px; padding: 4px 0; border-bottom: 1px dashed #262d3a; }
   .alt:last-child { border-bottom: 0; }
-  .alt .sc { margin-left: auto; color: #8a8378; font-size: 11px; }
-  .tag { display: inline-block; font-size: 10.5px; padding: 2px 8px; border-radius: 99px; background: #efe9df; color: #6c665d; margin: 0 4px 4px 0; }
-  .warn { background: #fdf1e3; border: 1px solid #f0cfa8; color: #8a4b12; border-radius: 10px; padding: 8px 10px; font-size: 12px; margin-top: 8px; line-height: 1.45; }
-  .err { background: #fdecec; border: 1px solid #f0b9b9; color: #9c2b2b; border-radius: 10px; padding: 9px 11px; font-size: 12.5px; margin-top: 10px; line-height: 1.45; }
-  .okcard { background: #eef6ef; border: 1px solid #b9d8bd; color: #1d5b2c; border-radius: 12px; padding: 12px 14px; font-size: 12.5px; margin-top: 12px; line-height: 1.55; }
-  .okcard.bad { background: #fdecec; border-color: #f0b9b9; color: #9c2b2b; }
-  .okcard code { font-family: Consolas, monospace; font-size: 11.5px; word-break: break-all; }
-  .chk { display: flex; align-items: center; gap: 9px; font-size: 12.5px; margin-top: 8px; color: #4b463f; }
-  .chk input { width: 15px; height: 15px; accent-color: #d2451e; }
-  .summary-mini { margin-top: 12px; border-top: 1px solid #ddd6ca; }
-  .summary-mini div { display: flex; justify-content: space-between; padding: 7px 2px; border-bottom: 1px solid #e9e2d7; font-size: 12.5px; gap: 10px; }
-  .summary-mini span { color: #8a8378; flex: none; }
-  .summary-mini b { text-align: right; }
-  .music { display: flex; gap: 10px; align-items: center; background: #f1ece3; border-radius: 10px; padding: 10px 12px; margin-top: 12px; }
-  .bars { display: flex; gap: 2px; align-items: flex-end; height: 22px; }
-  .bars i { width: 3px; display: block; background: #d2451e; border-radius: 2px; }
-  .music small { display: block; color: #8a8378; font-size: 11px; }
-  .stylegrid { display: grid; grid-template-columns: 1fr 1fr; gap: 0 12px; }
-  .busy { opacity: .55; pointer-events: none; }
-  /* storyboard + preview */
-  .sb { display: flex; gap: 6px; overflow-x: auto; margin-top: 10px; padding-bottom: 4px; }
-  .sb .f { flex: none; width: 62px; cursor: pointer; }
-  .sb .f img { width: 62px; height: 110px; object-fit: cover; border-radius: 8px; display: block; border: 2px solid transparent; }
-  .sb .f.on img { border-color: #d2451e; }
-  .sb .f span { display: block; font-size: 10px; color: #8a8378; margin-top: 3px; text-align: center; }
-  .prevbox { margin-top: 10px; display: flex; gap: 14px; align-items: flex-start; }
-  .prevbox video { width: 150px; border-radius: 12px; background: #000; }
-  /* presets */
-  .recipe { margin-top: 14px; }
-  .recipe h4 { font-size: 11px; letter-spacing: .14em; text-transform: uppercase; color: #948c7e; margin: 12px 0 5px; }
-  .chips { display: flex; flex-wrap: wrap; gap: 6px; }
-  .chip { font-size: 12px; background: #fbf9f5; border: 1px solid #ddd6ca; border-radius: 99px; padding: 4px 11px; }
-  .chip b { font-weight: 600; }
-  /* library */
-  .libwrap { display: flex; flex-direction: column; gap: 14px; }
-  .libbar { display: flex; align-items: center; gap: 10px; flex-wrap: wrap; }
-  .libbar .tabs button { font-size: 12.5px; }
-  .libbar input[type=text] { padding: 9px 13px; border: 1px solid #d8d1c5; border-radius: 10px; font-family: inherit; font-size: 13px; width: 260px; background: #fffdf9; }
-  .fgrid { display: grid; grid-template-columns: repeat(auto-fill, minmax(122px, 1fr)); gap: 12px; }
-  .fcard { background: #fff; border: 1px solid #e6e4de; border-radius: 12px; padding: 6px; }
-  .fcard img { width: 100%; aspect-ratio: 9/14; object-fit: cover; border-radius: 8px; display: block; background: #ece6db; }
-  .fcard b { display: block; font-size: 11px; margin-top: 5px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
-  .fcard small { font-size: 10px; color: #8a8378; }
-  .fgroup { font-family: Georgia, serif; font-size: 19px; margin: 12px 0 2px; }
-  .mrow { display: flex; align-items: center; gap: 12px; background: #fff; border: 1px solid #e6e4de; border-radius: 12px; padding: 10px 14px; margin-top: 8px; }
-  .mrow b { font-size: 13.5px; }
-  .mrow small { color: #8a8378; font-size: 11.5px; display: block; }
-  .mrow audio { height: 30px; margin-left: auto; max-width: 280px; }
-  .atable { width: 100%; border-collapse: collapse; font-size: 12.5px; }
-  .atable th { text-align: left; font-size: 10.5px; text-transform: uppercase; letter-spacing: .1em; color: #948c7e; padding: 6px 8px; border-bottom: 1px solid #ddd6ca; }
-  .atable td { padding: 6px 8px; border-bottom: 1px solid #ece6db; }
-  .atable td.id { font-family: Consolas, monospace; font-size: 11px; color: #8a8378; }
-  .scrollbox { max-height: 560px; overflow: auto; border: 1px solid #e6e4de; border-radius: 12px; background: #fff; padding: 6px 10px; }
+  .alt .sc { margin-left: auto; color: #8a93a3; font-size: 10px; }
+  .hint { font-size: 10.5px; color: #6f7887; padding: 4px 12px; line-height: 1.5; }
+  .warn { background: #2a1f12; border: 1px solid #5b4423; color: #e7c07a; border-radius: 8px; padding: 6px 8px; font-size: 10.5px; margin: 6px 10px; line-height: 1.45; }
+  .err { background: #2c1515; border: 1px solid #6b2a2a; color: #ff9b9b; border-radius: 8px; padding: 7px 9px; font-size: 11px; margin: 6px 10px; line-height: 1.45; }
+
+  .player { flex: 1; min-width: 0; display: flex; flex-direction: column; background: radial-gradient(120% 90% at 50% 40%, #171b23 0%, #0d1015 70%); }
+  .stage { flex: 1; display: flex; align-items: center; justify-content: center; position: relative; min-height: 0; }
+  .steps-float { position: absolute; left: 14px; top: 12px; font-size: 10.5px; color: #5d6676; letter-spacing: .06em; }
+  .phone { width: 240px; height: 426px; border-radius: 26px; border: 1px solid #2c3340; overflow: hidden; position: relative; box-shadow: 0 26px 60px rgba(0,0,0,.55); background-size: cover; background-position: center; }
+  .phone::after { content: ""; position: absolute; inset: 0; background: linear-gradient(180deg, rgba(0,0,0,.10), transparent 28%, transparent 66%, rgba(0,0,0,.42)); pointer-events: none; }
+  .phone .ttl { position: absolute; left: 10px; right: 10px; top: 122px; text-align: center; font-family: "Segoe Script", "Brush Script MT", cursive; font-size: 30px; font-weight: 700; color: #fff; text-shadow: 0 3px 14px rgba(0,0,0,.55); z-index: 2; word-break: break-word; }
+  .phone .sub { position: absolute; left: 16px; right: 16px; top: 190px; text-align: center; font-size: 12.5px; font-weight: 500; color: #fff; text-shadow: 0 2px 10px rgba(0,0,0,.6); z-index: 2; }
+  .phone .pcap { position: absolute; left: 14px; right: 14px; bottom: 50px; text-align: center; font-size: 12px; font-weight: 600; letter-spacing: .02em; color: #fff; text-shadow: 0 2px 10px rgba(0,0,0,.65); z-index: 2; }
+  .prevwrap { display: flex; flex-direction: column; align-items: center; gap: 8px; max-height: 100%; }
+  .prevwrap video { max-height: calc(100vh - 46px - 296px - 60px); max-width: 100%; border-radius: 12px; background: #000; box-shadow: 0 20px 50px rgba(0,0,0,.5); }
+  .pcontrols { height: 42px; flex: none; display: flex; align-items: center; gap: 10px; padding: 0 16px; border-top: 1px solid #1b2029; background: #10131a; }
+  .ic { width: 24px; height: 24px; border-radius: 6px; display: grid; place-items: center; font-size: 11px; color: #9aa3b2; background: #1a1f29; cursor: pointer; border: 0; }
+  .play { width: 28px; height: 28px; border-radius: 50%; background: #e2572b; color: #fff; display: grid; place-items: center; font-size: 11px; cursor: pointer; border: 0; }
+  .tc { font-family: Consolas, monospace; font-size: 11.5px; color: #dfe4ec; margin-left: 4px; }
+  .tc em { color: #5d6676; font-style: normal; }
+  .sp { margin-left: auto; }
+  .pill { font-size: 10.5px; color: #8a93a3; border: 1px solid #262c37; border-radius: 99px; padding: 3px 9px; white-space: nowrap; }
+  .inspect { width: 300px; flex: none; background: #12151b; border-left: 1px solid #1f242e; display: flex; flex-direction: column; min-height: 0; }
+  .ibody { padding: 10px 12px; overflow: auto; min-height: 0; }
+  .ihead { display: flex; justify-content: space-between; align-items: center; font-size: 10px; letter-spacing: .14em; text-transform: uppercase; color: #6f7887; margin: 10px 0 6px; }
+  .ihead:first-child { margin-top: 0; }
+  .mini2 { font-size: 10.5px; font-weight: 600; color: #fff; background: #e2572b; border-radius: 6px; padding: 4px 8px; letter-spacing: 0; text-transform: none; border: 0; cursor: pointer; font-family: inherit; }
+  .frow { margin-bottom: 7px; }
+  .frow label { display: block; font-size: 10px; color: #6f7887; margin-bottom: 3px; letter-spacing: .03em; }
+  .sel { display: flex; align-items: center; justify-content: space-between; font-size: 11.5px; color: #e7eaf0; background: #0d1015; border: 1px solid #232833; border-radius: 7px; padding: 6px 9px; }
+  .sel.muted { color: #7c8494; }
+  .sel .val { color: #e2572b; font-weight: 700; font-size: 11px; }
+  .field select, .field input[type=text], .field input[type=number] { width: 100%; background: #0d1015; border: 1px solid #232833; border-radius: 7px; padding: 6px 8px; color: #e7eaf0; font-size: 11.5px; font-family: inherit; }
+  .field select:focus, .field input:focus { outline: 1px solid #e2572b; }
+  .slider { height: 4px; border-radius: 3px; background: #232833; margin-top: 6px; position: relative; }
+  .slider i { position: absolute; left: 0; top: 0; bottom: 0; border-radius: 3px; background: #e2572b; }
+  .slider b { position: absolute; top: -4px; width: 12px; height: 12px; border-radius: 50%; background: #fff; margin-left: -6px; }
+  .chips { display: flex; flex-wrap: wrap; gap: 4px; }
+  .chip { font-size: 10.5px; padding: 4px 8px; border-radius: 99px; border: 1px solid #262c37; color: #9aa3b2; background: transparent; cursor: pointer; font-family: inherit; }
+  .chip.on { background: #2b1a12; border-color: #e2572b; color: #ffb593; }
+  .inp { width: 100%; font-size: 12px; color: #e7eaf0; background: #0d1015; border: 1px solid #232833; border-radius: 7px; padding: 7px 9px; font-family: inherit; }
+  hr { border: 0; border-top: 1px solid #1f242e; margin: 10px 0 8px; }
+  .sum { display: flex; flex-wrap: wrap; gap: 5px; margin-top: 2px; }
+  .sum span { font-size: 10px; color: #8a93a3; background: #1a1f29; border-radius: 99px; padding: 3px 8px; }
+  .chk { display: flex; align-items: center; gap: 8px; font-size: 11.5px; margin-top: 8px; color: #c8ceda; }
+  .chk input { accent-color: #e2572b; width: 14px; height: 14px; }
+  .okcard { background: #14261a; border: 1px solid #2c5a38; color: #b9efc7; border-radius: 8px; padding: 8px 10px; font-size: 10.5px; margin-top: 8px; line-height: 1.55; word-break: break-word; }
+  .okcard.bad { background: #2c1515; border-color: #6b2a2a; color: #ffb3b3; }
+  .okcard code { font-family: Consolas, monospace; font-size: 9.5px; }
+  /* ---------------- timeline ---------------- */
+  .tl { height: 296px; flex: none; background: #0d1015; border-top: 1px solid #1f242e; display: flex; flex-direction: column; }
+  .tbar { height: 36px; display: flex; align-items: center; gap: 6px; padding: 0 12px; border-bottom: 1px solid #1a1f29; }
+  .tool { font-size: 11px; color: #9aa3b2; padding: 4px 9px; border-radius: 6px; background: #151922; border: 1px solid #222834; cursor: pointer; font-family: inherit; }
+  .tool.act { color: #0f1115; background: #e2572b; border-color: #e2572b; font-weight: 700; cursor: default; }
+  .tool:disabled { opacity: .45; cursor: default; }
+  .zoom { margin-left: auto; font-size: 11px; color: #7c8494; display: flex; align-items: center; gap: 8px; }
+  .zbody { flex: 1; display: flex; min-height: 0; position: relative; }
+  .labels { width: 54px; flex: none; border-right: 1px solid #1a1f29; display: flex; flex-direction: column; }
+  .labels .rulerpad { height: 22px; border-bottom: 1px solid #1a1f29; flex: none; }
+  .labels .lbl { display: flex; align-items: center; justify-content: center; font-size: 9px; color: #6f7887; letter-spacing: .04em; border-bottom: 1px solid #12161d; flex: none; }
+  .lanes { flex: 1; position: relative; overflow: hidden; min-width: 0; }
+  .ruler { height: 22px; position: relative; border-bottom: 1px solid #1a1f29; background: #0d1015; }
+  .ruler span { position: absolute; top: 5px; font-family: Consolas, monospace; font-size: 9.5px; color: #5d6676; transform: translateX(4px); }
+  .ruler i { position: absolute; bottom: 0; width: 1px; height: 6px; background: #2a303c; }
+  .lane { position: relative; border-bottom: 1px solid #12161d; }
+  .h34 { height: 34px; } .h30 { height: 30px; } .h24 { height: 24px; }
+  .seg { position: absolute; top: 4px; bottom: 4px; border-radius: 5px; font-size: 9.5px; color: #fff; display: flex; align-items: center; padding: 0 7px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+  .seg.txt { background: #6b4a1e; border: 1px solid #8a6229; }
+  .seg.txt.hero { background: #7a3418; border-color: #a94a22; }
+  .seg.filter { background: #3c2f6b; border: 1px solid #5645a0; color: #d9d0ff; font-size: 9px; }
+  .seg.audio { background: #14414b; border: 1px solid #1f5f6d; padding: 0; }
+  .seg.v { padding: 0; border: 1px solid #2a303c; overflow: hidden; background-size: cover; background-position: center; }
+  .seg.v .nm { position: absolute; left: 5px; bottom: 3px; font-size: 8.5px; color: #fff; text-shadow: 0 1px 4px rgba(0,0,0,.85); z-index: 1; max-width: 90%; overflow: hidden; text-overflow: ellipsis; }
+  .seg.v .du { position: absolute; right: 5px; top: 3px; font-size: 8px; color: rgba(255,255,255,.85); font-family: Consolas, monospace; z-index: 1; }
+  .seg.v.now { outline: 2px solid #e2572b; z-index: 2; }
+  .seg.ghost { background: #1a1f29; border: 1px dashed #333b4a; color: #5d6676; }
+  .wave { display: flex; align-items: center; gap: 2px; padding: 0 8px; height: 100%; overflow: hidden; }
+  .wave i { display: block; width: 3px; flex: none; border-radius: 1px; background: rgba(140,235,220,.55); }
+  .wave span { position: absolute; left: 10px; top: 3px; font-size: 9px; color: #bfeee6; z-index: 1; }
+  .playhead { position: absolute; top: 0; bottom: 0; width: 1.5px; background: #e2572b; z-index: 5; pointer-events: none; }
+  .playhead::before { content: ""; position: absolute; top: 0; left: -5px; border-left: 5.5px solid transparent; border-right: 5.5px solid transparent; border-top: 8px solid #e2572b; }
+  .busy .mid, .busy .tl { opacity: .6; pointer-events: none; }
 </style>
 </head>
 <body>
-<div class="wrap">
-  <header>
-    <div class="brand" id="brand">creator lab<i>.</i></div>
-    <nav class="tabs" id="navTabs">
-      <button data-view="studio" class="on">Studio</button>
-      <button data-view="presets">Presets</button>
-      <button data-view="library">Library</button>
-    </nav>
-    <div class="dots" id="stepsBox"><b id="stepLabel">Langkah 1 dari 4</b><span id="d1"></span><span id="d2"></span><span id="d3"></span><span id="d4"></span></div>
-    <div class="cap" id="capStatus"><i></i>CapCut Desktop …</div>
-  </header>
-  <main id="main">
-    <section id="left"></section>
-    <section class="stage" id="stage"></section>
-  </main>
+<div class="app" id="app">
+  <header class="topbar" id="topbar"></header>
+  <div class="mid">
+    <aside class="lib"><div class="libtabs" id="libTabs"></div><div class="libbody" id="libBody"></div></aside>
+    <section class="player">
+      <div class="stage" id="stage"></div>
+      <div class="pcontrols" id="pcontrols"></div>
+    </section>
+    <aside class="inspect"><div class="itabs" id="insTabs"></div><div class="ibody" id="insBody"></div></aside>
+  </div>
+  <footer class="tl">
+    <div class="tbar" id="tlBar"></div>
+    <div class="zbody">
+      <div class="labels" id="tlLabels"></div>
+      <div class="lanes" id="tlLanes"></div>
+    </div>
+  </footer>
 </div>
 <script>
 const GRAD = {
@@ -158,21 +171,38 @@ const GRAD = {
   city_weekend: 'linear-gradient(165deg,#9179f2,#4a3aa8 55%,#1c1840)',
   note_to_myself: 'linear-gradient(165deg,#dccbbb,#8e7c6c 55%,#3e352e)',
   coming_soon: 'linear-gradient(165deg,#454b58,#1d212b 60%,#0d0f13)',
-  recap_credit: 'linear-gradient(165deg,#f2d7b6,#c98d5e 55%,#6b4226)'
+  recap_credit: 'linear-gradient(165deg,#f2d7b6,#c98d5e 55%,#6b4226)',
+  neon_glitch: 'linear-gradient(165deg,#8b5cf6,#4c1d95 50%,#1e1b4b)',
+  top10_will_be_fine: 'linear-gradient(165deg,#f7d9b0,#d98e52 55%,#7a4a2c)',
+  top10_save_the_moment: 'linear-gradient(165deg,#ffe0b3,#f2a65e 50%,#9c5a2a)',
+  top10_love_miss_you: 'linear-gradient(165deg,#f7b6c2,#c25b7c 55%,#5a2440)',
+  top10_birthday_scroll_frame: 'linear-gradient(165deg,#ffe9a8,#f7a76c 55%,#c95f45)',
+  top10_aesthetic_cinema: 'linear-gradient(165deg,#c9ccd4,#6b7280 55%,#2b2f36)',
+  top10_travel_moments_script: 'linear-gradient(165deg,#f6d27a,#e0973f 45%,#7a4a25)',
+  top10_cute_couple: 'linear-gradient(165deg,#ffd6e0,#f08fa8 55%,#8a3f5a)',
+  top10_and_with_that_the_season_ends: 'linear-gradient(165deg,#d9c7b9,#9b8474 55%,#4d3c31)',
+  top10_velocity_photo_beat: 'linear-gradient(165deg,#f97316,#b91c1c 55%,#1c1917)',
+  top10_monthly_photo_dump_grid: 'linear-gradient(165deg,#e2e8f0,#94a3b8 55%,#475569)'
 };
+const SLOT_GRADS = ['linear-gradient(120deg,#f6d27a,#e0973f 60%,#7a4a25)', 'linear-gradient(120deg,#9fc7e8,#4f7fa8 60%,#27455e)', 'linear-gradient(120deg,#cfe3a8,#7ba85c 60%,#3d5c2c)', 'linear-gradient(120deg,#f3b3c7,#b05a7d 60%,#5e2a40)', 'linear-gradient(120deg,#f5c48c,#c97a3f 60%,#6e3c1a)', 'linear-gradient(120deg,#a9dfe0,#55959b 60%,#235257)', 'linear-gradient(120deg,#d9c7a0,#8a7a52 60%,#4a3f26)', 'linear-gradient(120deg,#c4b5fd,#7c5cd6 60%,#3b2a6e)'];
+const ORDER = ['minimal_aesthetic', 'travel_dump', 'dump_2026', 'daily_vlog', 'city_weekend', 'note_to_myself', 'coming_soon', 'recap_credit', 'neon_glitch',
+  'top10_will_be_fine', 'top10_save_the_moment', 'top10_love_miss_you', 'top10_birthday_scroll_frame', 'top10_aesthetic_cinema',
+  'top10_travel_moments_script', 'top10_cute_couple', 'top10_and_with_that_the_season_ends', 'top10_velocity_photo_beat', 'top10_monthly_photo_dump_grid'];
 const emptyStyle = () => ({ transisi: '', filter: '', filter_intensity: '', efek_video: '', font_judul: '', font_line2: '', anim_in: '', anim_out: '', sfx: true });
 const state = {
-  themes: [], presets: [], themeId: null, step: 1, dir: '', seed: 42, plan: null, line1: '', line2: '',
-  name: '', withMusic: true, closeCapcut: true, busy: false, result: null, error: '', capcut: false,
-  view: 'studio', libTab: 'footage', libData: null, libQ: '', libKat: 'semua', presetsLoaded: false,
-  musicLib: [], musicFile: '', locks: {}, openSlot: null, preview: null, previewBusy: false,
-  sbIdx: -1, sbTimer: null, selectedPreset: null,
-  style: emptyStyle(), stylePools: null, styleDefault: null
+  themes: [], themeId: null, step: 1, leftTab: 'tema', insTab: 'gaya',
+  dir: '', seed: 42, plan: null, assetsQ: '', assetsKat: 'semua', assetsData: null,
+  line1: '', line2: '', name: '', withMusic: true, closeCapcut: true, musicFile: '',
+  style: emptyStyle(), stylePools: null, styleDefault: null,
+  musicLib: [], locks: {}, openSlot: null,
+  busy: false, error: '', result: null, preview: null, previewBusy: false,
+  playing: false, playT: 0, playTimer: null, capcut: false
 };
 const $ = s => document.querySelector(s);
-const esc = s => String(s ?? '').replace(/[&<>"]/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+const esc = s => String(s ?? '').replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
 const theme = () => state.themes.find(t => t.id === state.themeId) || state.themes[0];
-const num = n => ('0' + n).slice(-2);
+const isTop10 = th => /^top10_/.test(th.id || '');
+const num2 = n => ('0' + n).slice(-2);
 
 async function api(path, body) {
   const r = await fetch(path, { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify(body || {}) });
@@ -182,7 +212,6 @@ async function getJSON(url) { const r = await fetch(url); return await r.json();
 
 function fileUrl(file) { return (state.dir.replace(/\\/g, '/').replace(/\/+$/, '') + '/' + file); }
 function thumbUrl(file) { return '/api/thumb?path=' + encodeURIComponent(fileUrl(file)); }
-
 function defaultMusicFile(th) {
   const mid = (th.musik || {}).music_id || '';
   const m = state.musicLib.find(x => mid && x.file.includes(mid));
@@ -194,182 +223,280 @@ function musicLabel(file) {
   return m.name.replace(/^capcut_/, '').replace(/^mixkit_/, 'Mixkit ') + (m.bpm ? ' · ' + m.bpm + ' BPM' : '');
 }
 
-function header() {
-  document.querySelectorAll('#navTabs button').forEach(b => b.classList.toggle('on', b.dataset.view === state.view));
-  $('#stepsBox').style.display = state.view === 'studio' ? 'flex' : 'none';
-  if (state.view === 'studio') {
-    $('#stepLabel').textContent = `Langkah ${state.step} dari 4`;
-    for (let i = 1; i <= 4; i++) $('#d' + i).className = i <= state.step ? 'on' : '';
+/* ---------- schedule / timeline math ---------- */
+function schedule(th, plan) {
+  const sp = th.slot_plan || [];
+  let order;
+  if (plan && plan.slots && plan.slots.length) {
+    order = plan.slots.map(s => {
+      const ex = sp[(s.slot || 1) - 1] || { detik: th.slot_detik || 4 };
+      let d = ex.detik || 4;
+      if (s.tipe === 'video' && s.durasi) {
+        const st = (s.best_window || {}).start || 0;
+        d = Math.min(d, Math.max(0.1, s.durasi - st - 0.05));
+      }
+      return { role: s.role, dur: Math.max(2, Math.round(d * 30)) / 30, e: s };
+    });
+  } else {
+    const arr = [];
+    for (const s of sp) for (let i = 0; i < s.count; i++) arr.push({ role: s.role, dur: Math.max(2, Math.round((s.detik || 4) * 30)) / 30 });
+    order = arr;
   }
-  const c = $('#capStatus');
-  c.className = 'cap' + (state.capcut ? ' off' : '');
-  c.innerHTML = `<i></i>${state.capcut ? 'CapCut Desktop sedang berjalan' : 'CapCut Desktop tersambung'} · Auto-sync ON`;
+  let t = 0; const clips = [];
+  for (const o of order) { clips.push({ ...o, start: t }); t += o.dur; }
+  return { clips, total: t };
 }
+function fmtTC(t) {
+  t = Math.max(0, t); const f = Math.floor((t - Math.floor(t)) * 30 + 1e-6);
+  const s = Math.floor(t) % 60, m = Math.floor(t / 60) % 60, h = Math.floor(t / 3600);
+  return `${num2(h)}:${num2(m)}:${num2(s)}:${num2(f)}`;
+}
+const pct = (t, total) => (total > 0 ? Math.max(0, Math.min(100, (t / total) * 100)) : 0);
 
-/* ------------------------------------------------------------- studio ---- */
-function phoneHTML(th) {
-  const l1 = state.line1, l2 = state.line2;
-  if (!l1 && !l2) return `<div class="glass" style="background:${GRAD[th.id] || '#444'}"><div class="ph-hint">${esc(th.nama)}</div></div>`;
-  return `<div class="glass" style="background:${GRAD[th.id] || '#444'}"><div class="t1">${esc(l1)}</div>${l2 ? `<div class="t2">${esc(l2)}</div>` : ''}</div>`;
-}
-function stageInfo(th, extraSpecs, cta) {
-  const fontNames = Object.values(th.font || {}).slice(0, 2).join(' · ');
-  return `<div class="info">
-    <div class="eyebrow">Tema terpilih</div>
-    <h2>${esc(th.nama)}</h2>
-    <p class="desc">${esc(th.vibe || '')}</p>
-    <div class="specs">${extraSpecs || `
-      <div><label>Slot</label><b>${th.slots_total} klip</b></div>
-      <div><label>Beat-sync</label><b>${th.bpm || 110} BPM</b></div>
-      <div><label>Font</label><b>${esc(fontNames)}</b></div>
-      <div><label>Musik</label><b>${esc((th.musik || {}).judul || '-')}</b></div>`}
-    </div>
-    ${cta}
-  </div>`;
-}
-
-function renderStep1() {
+/* ---------- top bar ---------- */
+function renderHeader() {
   const th = theme();
-  const list = state.themes.map((t, i) => `<li class="${t.id === state.themeId ? 'on' : ''}" data-t="${t.id}">
-      <span class="no">${num(i + 1)}</span><div><b>${esc(t.nama)}</b><small>${t.slots_total} klip · ${t.bpm || 110} BPM · ${esc((t.slots || []).map(s => s.role + '×' + s.count).join(' + '))}</small></div><span class="arr">→</span></li>`).join('');
-  $('#left').innerHTML = `<div class="kicker">Pilih tema</div><h1>Mulai dari<br>satu tema.</h1>
-    <p class="lede">Creator Lab for CapCut yang menyusun klip, potongan, teks, dan beat-nya. Kamu tinggal masukkan foto &amp; video.</p>
-    <ul class="themes" id="themeList">${list}</ul>`;
-  $('#stage').innerHTML = `<div class="phone">${phoneHTML(th)}</div>` + stageInfo(th, null,
-    `<button class="go" id="next1">Lanjut ke Footage <span>→</span></button>
-     <p class="hint">Draft ditulis ke CapCut → Projects, lalu tersinkron otomatis ☁ ke HP-mu. CapCut Desktop harus tertutup saat menulis.</p>`);
-  document.querySelectorAll('#themeList li').forEach(li => li.onclick = () => {
-    if (state.themeId === li.dataset.t) return;
-    state.themeId = li.dataset.t; state.plan = null; state.result = null; state.error = ''; state.locks = {};
-    state.preview = null; state.musicFile = ''; state.openSlot = null; state.sbIdx = -1;
-    state.style = emptyStyle(); state.stylePools = null; state.styleDefault = null;
-    const t = theme();
-    state.line1 = (t.contoh_teks || [])[0] || ''; state.line2 = (t.contoh_teks || [])[1] || '';
-    state.name = 'CREATOR LAB — ' + t.nama; render();
-  });
-  $('#next1').onclick = () => { state.step = 2; state.error = ''; render(); };
+  const step = state.step || 1;
+  const cls = n => (n === step ? 'on' : (n < step ? 'done' : 'next'));
+  $('#topbar').innerHTML = `
+    <div class="brand" id="brandBtn">creator lab<i>.</i><span class="proj">${esc((state.name || (th ? th.nama : '')).replace(/^CREATOR LAB — /, ''))}</span></div>
+    <div class="steps">
+      <span class="${cls(1)}" data-step="1">${step > 1 ? '✓ ' : ''}1 Tema</span>
+      <span class="${cls(2)}" data-step="2">${step > 2 ? '✓ ' : ''}2 Footage</span>
+      <span class="${cls(3)}" data-step="3">3 Gaya &amp; Teks</span>
+      <span class="${cls(4)}" data-step="4">4 Buat Project</span>
+    </div>
+    <div class="tright">
+      <span class="saved"><b style="color:#5fd39a">●</b> ${state.plan ? 'Tersimpan' : 'Draft'}</span>
+      <span class="cap ${state.capcut ? 'off' : ''}"><i></i>${state.capcut ? 'CapCut berjalan' : 'CapCut tersambung'} · ☁ ON</span>
+      <button class="btn" id="btnPrev">▷ Preview</button>
+      <button class="btn cta" id="btnBuild">${state.busy ? 'Menulis…' : 'Buat Project →'}</button>
+    </div>`;
+  document.querySelectorAll('#topbar .steps span').forEach(el => el.onclick = () => setStep(+el.dataset.step));
+  $('#brandBtn').onclick = () => { state.leftTab = 'tema'; state.insTab = 'gaya'; state.step = 1; render(); };
+  $('#btnPrev').onclick = doPreview;
+  $('#btnBuild').onclick = () => { state.insTab = 'output'; state.step = 4; if (state.plan) doBuild(); else render(); };
+}
+function setStep(n) {
+  state.step = n;
+  if (n === 1) state.leftTab = 'tema';
+  if (n === 2) state.leftTab = 'footage';
+  if (n === 3) state.insTab = 'gaya';
+  if (n === 4) state.insTab = 'output';
+  render();
 }
 
+/* ---------- left panel ---------- */
 function slotRow(s, i) {
   const locked = !!state.locks[s.slot];
   const open = state.openSlot === i;
   let html = `<div class="item"><span class="n">${s.urutan}</span>
-      <div><b>${esc(s.file)}</b>${locked ? ' <span class="tag">🔒 dikunci</span>' : ''}<br><span class="role">${esc(s.role)}</span></div>
+      <div style="min-width:0"><b>${esc(s.file)}</b>${locked ? ' <span class="tg" style="color:#ffd28a;background:#3a2c12">🔒 kunci</span>' : ''}<br><span class="role">${esc(s.role)}</span></div>
       <span class="meta">${s.skor.final.toFixed(1)}</span>
-      <span class="acts"><button class="btn tiny" data-alt="${i}">Opsi ▾</button><button class="btn tiny" data-lock="${s.slot}">${locked ? '🔓' : '🔒'}</button></span></div>`;
+      <span class="acts"><button class="btn mini" data-alt="${i}">Opsi ▾</button><button class="btn mini" data-lock="${s.slot}">${locked ? '🔓' : '🔒'}</button></span></div>`;
   if (open) {
-    const alts = (s.alternatif || []);
-    html += `<div class="alts">${alts.length ? alts.map((a, ai) => `<div class="alt"><span>${esc(a.file)}</span>
-        <span class="role">${esc(a.role)}</span><span class="sc">skor ${a.skor.final.toFixed(1)}</span>
-        <button class="btn tiny dark" data-swap="${i}:${ai}">Pakai ini</button></div>`).join('')
-      : '<span class="hint">Tidak ada kandidat alternatif tersisa.</span>'}</div>`;
+    const alts = s.alternatif || [];
+    html += `<div class="alts">${alts.length ? alts.map((a, ai) => `<div class="alt"><span>${esc(a.file)}</span><span class="sc">${a.skor.final.toFixed(1)}</span><button class="btn mini" data-swap="${i}:${ai}">Pakai</button></div>`).join('') : '<span class="hint">Tidak ada kandidat alternatif.</span>'}</div>`;
   }
   return html;
 }
 
-function renderStep2() {
-  const th = theme(); const p = state.plan;
-  let list = '', stats = '';
-  if (p) {
-    list = `<div class="list">${p.slots.map((s, i) => slotRow(s, i)).join('')}</div>`;
-    if (p.ditolak.length) list += `<p class="hint" style="margin-top:10px">Ditolak: ${p.ditolak.map(d => esc(d.file) + ' (' + esc(d.alasan) + ')').join('; ')}</p>`;
-    if (p.skip.length) list += `<p class="hint">Skip: ${p.skip.map(d => esc(d.file)).join(', ')}</p>`;
-    if (p.warnings.length) list += `<div class="warn">${p.warnings.map(w => esc(w)).join('<br>')}</div>`;
-    stats = `<div><label>Kandidat lolos</label><b>${p.ringkasan.kandidat_lolos}</b></div>
-      <div><label>Ditolak / skip</label><b>${p.ringkasan.ditolak} / ${p.ringkasan.skip}</b></div>
-      <div><label>Slot terisi</label><b>${p.ringkasan.slot_terisi} / ${p.ringkasan.slot_dibutuhkan}</b></div>
-      <div><label>Waktu analisis</label><b>${p.ringkasan.waktu_detik} dtk</b></div>`;
-  }
-  const lockN = Object.keys(state.locks).length;
-  $('#left').innerHTML = `<div class="kicker">Footage</div><h1>Masukkan<br>footage.</h1>
-    <p class="lede">Pilih folder berisi foto/video (MP4, MOV, JPG, PNG). Sistem memilih yang tajam &amp; cocok — tiap slot bisa diganti manual.</p>
-    <div class="field"><label>Folder footage</label>
-      <input type="text" id="dir" value="${esc(state.dir)}" placeholder="C:\\...\\footage" ${state.busy ? 'disabled' : ''}>
-      <div class="row">
-        <button class="btn" id="pick" ${state.busy ? 'disabled' : ''}>Pilih folder…</button>
-        <button class="btn dark" id="analyze" ${state.busy ? 'disabled' : ''}>${state.busy ? 'Menganalisis…' : 'Analisis footage'}</button>
-        <button class="btn" id="reshuffle" ${(!p || state.busy) ? 'disabled' : ''}>Acak ulang (seed ${state.seed + 1})${lockN ? ' · ' + lockN + ' 🔒' : ''}</button>
-      </div></div>
-    ${state.error ? `<div class="err">${esc(state.error)}</div>` : ''}
-    ${p ? `<p class="hint" style="margin-top:10px">Auto-pick aktif — klik <b>Opsi ▾</b> di tiap slot untuk lihat kandidat lain &amp; ganti, atau <b>🔒</b> untuk mengunci slot dari acak ulang.</p>` : ''}
-    ${list}`;
-  $('#stage').innerHTML = `<div class="phone">${phoneHTML(th)}</div>` + stageInfo(th, stats ||
-    `<div><label>Kandidat lolos</label><b>–</b></div><div><label>Ditolak / skip</label><b>–</b></div>
-     <div><label>Slot terisi</label><b>– / ${th.slots_total}</b></div><div><label>Waktu analisis</label><b>–</b></div>`,
-    `<button class="go" id="next2" ${p ? '' : 'disabled'}>Lanjut ke Teks &amp; Musik <span>→</span></button>
-     <button class="back" id="back1">← kembali ke pilih tema</button>`);
-  $('#pick').onclick = async () => { const j = await api('/api/pick-folder'); if (j.ok && j.path) { state.dir = j.path; render(); } };
-  $('#dir').oninput = e => { state.dir = e.target.value; };
-  $('#analyze').onclick = () => doPlan(state.seed, false);
-  $('#reshuffle').onclick = () => doPlan(state.seed + 1, true);
-  $('#back1').onclick = () => { state.step = 1; render(); };
-  $('#next2').onclick = () => { state.step = 3; state.error = ''; render(); };
-  document.querySelectorAll('[data-alt]').forEach(b => b.onclick = () => {
-    const i = +b.dataset.alt; state.openSlot = state.openSlot === i ? null : i; render();
-  });
-  document.querySelectorAll('[data-lock]').forEach(b => b.onclick = () => {
-    const k = b.dataset.lock; if (state.locks[k]) delete state.locks[k]; else state.locks[k] = true; render();
-  });
-  document.querySelectorAll('[data-swap]').forEach(b => b.onclick = () => {
-    const [i, ai] = b.dataset.swap.split(':').map(Number);
-    const slot = state.plan.slots[i]; const alt = (slot.alternatif || [])[ai]; if (!alt) return;
-    const old = { ...slot };
-    for (const k of ['file', 'tipe', 'hash', 'resolusi', 'durasi', 'captured_at', 'skor', 'metrik', 'alasan', 'best_window'])
-      if (k in alt) slot[k] = alt[k]; else delete slot[k];
-    // bekas pilihan masuk daftar alternatif
-    alt.file = old.file; alt.tipe = old.tipe; alt.hash = old.hash; alt.resolusi = old.resolusi; alt.durasi = old.durasi;
-    alt.captured_at = old.captured_at; alt.skor = old.skor; alt.metrik = old.metrik; alt.alasan = old.alasan;
-    if (old.best_window) alt.best_window = old.best_window; else delete alt.best_window;
-    state.result = null; state.preview = null; state.openSlot = null; render();
-  });
-}
-
-async function doPlan(seed, keepLocks) {
+function renderLib() {
   const th = theme();
-  if (!state.dir.trim()) { state.error = 'Folder footage belum diisi.'; render(); return; }
-  const lockedEntries = {};
-  if (keepLocks && state.plan) {
-    for (const k of Object.keys(state.locks)) {
-      const old = state.plan.slots.find(s => String(s.slot) === String(k));
-      if (old) lockedEntries[k] = old;
+  $('#libTabs').innerHTML = ['tema', 'footage', 'musik', 'aset'].map(k => `<span class="${state.leftTab === k ? 'on' : ''}" data-lt="${k}">${{ tema: 'Tema', footage: 'Footage', musik: 'Musik', aset: 'Aset' }[k]}</span>`).join('');
+  document.querySelectorAll('#libTabs span').forEach(el => el.onclick = () => { state.leftTab = el.dataset.lt; if (state.leftTab === 'aset' && !state.assetsData) loadAssets(); renderLib(); });
+  const b = $('#libBody');
+  if (state.leftTab === 'tema') {
+    const items = state.themes.map(t => `<li class="${t.id === state.themeId ? 'on' : ''}" data-th="${t.id}">
+        <i class="g" style="background:${GRAD[t.id] || '#444'}"></i>
+        <div style="min-width:0"><b>${esc(t.nama)}</b><small>${t.slots_total} slot · ${t.bpm || 110} BPM${isTop10(t) ? ' · ' + (t.slot_plan?.[0]?.detik || 3) + ' dtk' : ''}</small></div>
+        ${isTop10(t) ? '<span class="tg">top10</span>' : ''}</li>`).join('');
+    b.innerHTML = `<div class="shead">Preset editing <small>${state.themes.length} tema</small></div><ul class="tlist" id="themeList">${items}</ul>`;
+    document.querySelectorAll('#themeList li').forEach(li => li.onclick = () => selectTheme(li.dataset.th));
+  } else if (state.leftTab === 'footage') {
+    const p = state.plan;
+    let list = '';
+    if (p) {
+      list = `<div class="shead">Slot terpilih <small>${p.ringkasan.slot_terisi}/${p.ringkasan.slot_dibutuhkan}</small></div>
+        <div style="padding:0 4px">${p.slots.map((s, i) => slotRow(s, i)).join('')}</div>`;
+      if (p.warnings.length) list += `<div class="warn">${p.warnings.map(w => esc(w)).join('<br>')}</div>`;
+      if (p.ditolak.length) list += `<div class="hint">Ditolak: ${p.ditolak.map(d => esc(d.file)).join(', ')}</div>`;
     }
+    b.innerHTML = `<div class="shead">Footage <small>${p ? 'auto-pick ✓' : 'belum dianalisis'}</small></div>
+      <div class="fpath"><input id="dir" type="text" value="${esc(state.dir)}" placeholder="Folder footage… (mis. assets_bank\\top10_will_be_fine)"></div>
+      <div class="row"><button class="btn mini" id="pick">Pilih folder…</button><button class="btn mini cta" id="analyze">⚡ ${p ? 'Analisis ulang' : 'Analisis footage'}</button><button class="btn mini" id="reshuffle" ${p ? '' : 'disabled'}>⟲ Acak ulang</button></div>
+      ${state.error ? `<div class="err">${esc(state.error)}</div>` : ''}
+      ${list || '<p class="hint" style="margin-top:8px">Isi folder lalu klik Analisis footage. Auto-pick memilih klip tajam &amp; cocok; tiap slot bisa diganti lewat tombol <b>Opsi ▾</b>.</p>'}`;
+    $('#pick').onclick = async () => { const j = await api('/api/pick-folder'); if (j.ok && j.path) { state.dir = j.path; renderLib(); } };
+    $('#dir').oninput = e => { state.dir = e.target.value; };
+    $('#analyze').onclick = () => doPlan(state.seed, false);
+    $('#reshuffle').onclick = () => doPlan(state.seed + 1, true);
+    document.querySelectorAll('[data-alt]').forEach(el => el.onclick = () => { const i = +el.dataset.alt; state.openSlot = state.openSlot === i ? null : i; renderLib(); });
+    document.querySelectorAll('[data-lock]').forEach(el => el.onclick = () => { const k = el.dataset.lock; if (state.locks[k]) delete state.locks[k]; else state.locks[k] = true; renderLib(); });
+    document.querySelectorAll('[data-swap]').forEach(el => el.onclick = () => swapSlot(el.dataset.swap));
+  } else if (state.leftTab === 'musik') {
+    const defFile = defaultMusicFile(th);
+    const cur = state.musicFile || defFile;
+    b.innerHTML = `<div class="shead">Musik <small>${state.musicLib.length} track · CapCut library + Mixkit</small></div>` +
+      state.musicLib.map(m => `<div class="item"><div style="min-width:0"><b>${esc(m.name.replace(/^capcut_/, '').replace(/^mixkit_/, 'Mixkit '))}</b><br><span class="role">${m.bpm ? m.bpm + ' BPM' : '—'}${m.duration ? ' · ' + Math.round(m.duration) + ' dtk' : ''}</span></div>
+        <span class="acts" style="margin-left:auto"><button class="btn mini" data-playm="${esc(m.file)}">▶</button><button class="btn mini ${m.file === cur ? 'cta' : ''}" data-usem="${esc(m.file)}">${m.file === cur ? '✓ dipakai' : 'Pakai'}</button></span></div>`).join('') +
+      `<p class="hint">Musik default tema: <b>${esc((th.musik || {}).judul || '-')}</b> (${(th.musik || {}).bpm || th.bpm || 110} BPM).</p>
+       <audio id="musPrev" controls style="width:calc(100% - 24px); margin:6px 12px 0; height:28px; display:none"></audio>`;
+    document.querySelectorAll('[data-playm]').forEach(el => el.onclick = () => { const a = $('#musPrev'); a.style.display = 'block'; a.src = '/api/music/' + encodeURIComponent(el.dataset.playm); a.play(); });
+    document.querySelectorAll('[data-usem]').forEach(el => el.onclick = () => { state.musicFile = el.dataset.usem; state.withMusic = true; state.preview = null; renderLib(); renderTimeline(); });
+  } else {
+    const cats = [['semua', 'Semua'], ...((state.assetsData && state.assetsData.kategori) || []).map(c => [c.kategori, c.kategori + ' (' + c.n + ')'])];
+    b.innerHTML = `<div class="shead">Aset CapCut Pro <small>katalog_live</small></div>
+      <input class="search" id="asetQ" placeholder="Cari aset… (mis. whoosh, dissolve, playfair)" value="${esc(state.assetsQ)}">
+      <div class="chips" style="padding:0 10px 6px; flex-wrap:wrap">${cats.map(([k, l]) => `<button class="chip ${state.assetsKat === k ? 'on' : ''}" data-kat="${esc(k)}">${esc(l)}</button>`).join('')}</div>
+      <div id="assetList">${assetListHTML()}</div>`;
+    const q = $('#asetQ');
+    q.oninput = e => { state.assetsQ = e.target.value; clearTimeout(window.__at); window.__at = setTimeout(() => loadAssets(), 350); };
+    document.querySelectorAll('[data-kat]').forEach(el => el.onclick = () => { state.assetsKat = el.dataset.kat; loadAssets(); });
   }
-  state.busy = true; state.error = ''; state.result = null; state.preview = null; render();
+}
+function assetListHTML() {
+  const rows = (state.assetsData && state.assetsData.items) || [];
+  if (!rows.length) return '<p class="hint">Memuat / tidak ada hasil…</p>';
+  return rows.slice(0, 120).map(it => `<div class="item"><div style="min-width:0"><b>${esc(it.nama)}</b><br><span class="role">${esc(it.kategori)}${it.durasi_detik ? ' · ' + it.durasi_detik + ' dtk' : ''}</span></div><span class="meta" style="font-family:Consolas,monospace;font-size:9px">${esc(String(it.resource_id || '').slice(0, 8))}…</span></div>`).join('');
+}
+async function loadAssets() {
   try {
-    const j = await api('/api/plan', { theme: th.id, dir: state.dir.trim(), seed });
+    const url = '/api/library?tab=assets&kategori=' + encodeURIComponent(state.assetsKat) + '&q=' + encodeURIComponent(state.assetsQ);
+    state.assetsData = await getJSON(url);
+  } catch (e) { state.assetsData = { items: [] }; }
+  const el = $('#assetList'); if (el) el.innerHTML = assetListHTML();
+}
+function swapSlot(pair) {
+  const [i, ai] = pair.split(':').map(Number);
+  const slot = state.plan.slots[i]; const alt = (slot.alternatif || [])[ai]; if (!alt) return;
+  const old = { ...slot };
+  for (const k of ['file', 'tipe', 'hash', 'resolusi', 'durasi', 'captured_at', 'skor', 'metrik', 'alasan', 'best_window'])
+    if (k in alt) slot[k] = alt[k]; else delete slot[k];
+  alt.file = old.file; alt.tipe = old.tipe; alt.hash = old.hash; alt.resolusi = old.resolusi; alt.durasi = old.durasi;
+  alt.captured_at = old.captured_at; alt.skor = old.skor; alt.metrik = old.metrik; alt.alasan = old.alasan;
+  if (old.best_window) alt.best_window = old.best_window; else delete alt.best_window;
+  state.result = null; state.preview = null; state.openSlot = null; renderAll();
+}
+function selectTheme(id) {
+  if (state.themeId === id) { state.step = 1; renderHeader(); return; }
+  stopPlay();
+  state.themeId = id; state.plan = null; state.result = null; state.error = ''; state.locks = {}; state.openSlot = null;
+  state.preview = null; state.previewBusy = false; state.style = emptyStyle(); state.stylePools = null; state.styleDefault = null;
+  state.musicFile = ''; state.step = 1; state.playT = 0;
+  const t = theme();
+  state.line1 = (t.contoh_teks || [])[0] || ''; state.line2 = (t.contoh_teks || [])[1] || '';
+  state.name = 'CREATOR LAB — ' + (t.nama || id);
+  state.musicFile = defaultMusicFile(t);
+  state.assetsData = null;
+  renderAll();
+}
+async function doPlan(seed, keepLocks) {
+  if (state.busy) return;
+  if (!state.dir.trim()) { state.error = 'Folder footage belum diisi.'; state.leftTab = 'footage'; renderLib(); return; }
+  const locked = {};
+  if (keepLocks && state.plan) for (const k of Object.keys(state.locks)) { const o = state.plan.slots.find(s => String(s.slot) === String(k)); if (o) locked[String(k)] = o; }
+  state.busy = true; state.error = ''; state.result = null; state.preview = null; renderAll();
+  try {
+    const j = await api('/api/plan', { theme: state.themeId, dir: state.dir.trim(), seed });
     if (j.ok) {
       let plan = j.plan;
-      if (keepLocks && Object.keys(lockedEntries).length) {
-        plan.slots = plan.slots.map(s => {
-          const o = lockedEntries[String(s.slot)];
-          return o ? { ...o, urutan: s.urutan } : s;
-        });
-      } else { state.locks = {}; }
-      state.plan = plan; state.seed = seed; state.openSlot = null; state.sbIdx = -1;
-      if (!state.line1 && !state.line2) { state.line1 = (th.contoh_teks || [])[0] || ''; state.line2 = (th.contoh_teks || [])[1] || ''; }
-      if (!state.name) state.name = 'CREATOR LAB — ' + th.nama;
-      if (!state.musicFile) state.musicFile = defaultMusicFile(th);
+      if (keepLocks && Object.keys(locked).length) plan.slots = plan.slots.map(s => { const o = locked[String(s.slot)]; return o ? { ...o, urutan: s.urutan } : s; });
+      else state.locks = {};
+      state.plan = plan; state.seed = seed; state.openSlot = null; state.playT = 0; state.step = 2; state.leftTab = 'footage';
+      if (!state.line1 && !state.line2) { const th = theme(); state.line1 = (th.contoh_teks || [])[0] || ''; state.line2 = (th.contoh_teks || [])[1] || ''; }
     } else state.error = j.error || 'Gagal analisis';
   } catch (e) { state.error = String(e); }
-  state.busy = false; render();
+  state.busy = false; renderAll();
 }
 
+/* ---------- player ---------- */
+function currentCaption(th, idx) {
+  const caps = th.captions || [];
+  return caps.length ? (caps[idx % caps.length] || '') : '';
+}
+function renderPlayer() {
+  const th = theme(); const sch = schedule(th, state.plan);
+  const total = sch.total;
+  const stage = $('#stage');
+  if (state.preview) {
+    stage.innerHTML = `<div class="steps-float">PREVIEW MP4 · ffmpeg (perkiraan)</div>
+      <div class="prevwrap"><video controls autoplay src="${state.preview.url}"></video><button class="btn mini" id="closePrev">✕ Tutup pratinjau</button></div>`;
+    $('#closePrev').onclick = () => { state.preview = null; renderPlayer(); };
+  } else {
+    const l1 = state.line1 || (th.contoh_teks || [])[0] || '';
+    const l2 = state.line2 || '';
+    let bg = GRAD[th.id] || '#333';
+    let cap = currentCaption(th, 0);
+    if (state.plan && state.playing) {
+      const i = Math.max(0, sch.clips.findIndex(c => state.playT >= c.start && state.playT < c.start + c.dur));
+      const c = sch.clips[Math.min(i, sch.clips.length - 1)];
+      if (c && c.e) bg = `url("${thumbUrl(c.e.file)}") center/cover no-repeat, ${GRAD[th.id] || '#333'}`;
+      cap = currentCaption(th, i);
+    }
+    stage.innerHTML = `<div class="steps-float">PREVIEW · 9:16 · 1080×1920${state.plan ? '' : ' · belum ada footage'}</div>
+      <div class="phone" id="phone" style="background:${bg}">
+        <div class="ttl">${esc(l1)}</div>
+        <div class="sub">${esc(l2)}</div>
+        <div class="pcap" id="phoneCap">${esc(cap)}</div>
+      </div>`;
+  }
+  const th2 = theme();
+  const musLabel = state.withMusic ? (state.musicFile ? musicLabel(state.musicFile) : ((th2.musik || {}).judul || '-')) : 'tanpa musik';
+  $('#pcontrols').innerHTML = `
+    <button class="ic" title="kembali ke awal" id="btnHome">⏮</button>
+    <button class="play" id="btnPlay" title="putar storyboard">${state.playing ? '❚❚' : '▶'}</button>
+    <span class="tc"><span id="tcNow">${fmtTC(state.playing ? state.playT : 0)}</span> <em>/ ${fmtTC(total)}</em></span>
+    <span class="sp"></span>
+    <span class="pill">${sch.clips.length} klip · 9:16 · 1080p</span>
+    <span class="pill">30 fps</span>
+    <span class="pill">🔊 ${esc(musLabel)}</span>`;
+  $('#btnPlay').onclick = togglePlay;
+  $('#btnHome').onclick = () => { stopPlay(); state.playT = 0; renderPlayer(); renderTimeline(); };
+}
+function togglePlay() {
+  if (state.playing) { stopPlay(); renderPlayer(); return; }
+  state.preview = null;
+  state.playing = true;
+  const th = theme();
+  if (state.playT >= schedule(th, state.plan).total - 0.02) state.playT = 0;
+  state.playTimer = setInterval(() => {
+    const sch = schedule(theme(), state.plan);
+    state.playT += 0.1;
+    if (state.playT >= sch.total) { state.playT = 0; stopPlay(); renderPlayer(); renderTimeline(); return; }
+    updatePlaybackUI();
+  }, 100);
+  renderPlayer(); renderTimeline(); updatePlaybackUI();
+}
+function stopPlay() { if (state.playTimer) clearInterval(state.playTimer); state.playTimer = null; state.playing = false; }
+function updatePlaybackUI() {
+  const th = theme(); const sch = schedule(th, state.plan);
+  const t = state.playT;
+  const tc = $('#tcNow'); if (tc) tc.textContent = fmtTC(t);
+  const ph = $('#playhead'); if (ph) ph.style.left = pct(t, sch.total) + '%';
+  let i = sch.clips.findIndex(c => t >= c.start && t < c.start + c.dur);
+  if (i < 0) i = sch.clips.length - 1;
+  const phone = $('#phone');
+  if (phone) {
+    const c = sch.clips[i];
+    if (c && c.e) phone.style.background = `url("${thumbUrl(c.e.file)}") center/cover no-repeat, ${GRAD[th.id] || '#333'}`;
+    const capEl = $('#phoneCap'); if (capEl) capEl.textContent = currentCaption(th, i);
+  }
+  document.querySelectorAll('#tlLanes .seg.v').forEach((el, k) => el.classList.toggle('now', k === i));
+}
+
+/* ---------- inspector ---------- */
 function styleOptions(pool, cur, defLabel, withNone) {
   let h = `<option value="">Default tema — ${esc(defLabel || '-')}</option>`;
   if (withNone) h += `<option value="__none__" ${cur === '__none__' ? 'selected' : ''}>Tanpa ${esc(withNone)}</option>`;
   for (const x of (pool || [])) h += `<option value="${esc(x.id)}" ${x.id === cur ? 'selected' : ''}>${esc(x.nama)}</option>`;
   return h;
 }
-
 async function loadStylePools() {
   if (state.stylePools) return;
-  try {
-    const j = await getJSON('/api/style?theme=' + encodeURIComponent(state.themeId));
-    if (j.ok) { state.stylePools = j.pools; state.styleDefault = j['default']; }
-  } catch (e) {}
-  if (state.view === 'studio' && state.step === 3) render();
+  try { const j = await getJSON('/api/style?theme=' + encodeURIComponent(state.themeId)); if (j.ok) { state.stylePools = j.pools; state.styleDefault = j['default']; } } catch (e) {}
+  if (state.themeId) renderInspector();
 }
-
 function stylePayload() {
   const s = state.style; const out = {};
   if (s.transisi) out.transisi = [s.transisi];
@@ -383,317 +510,227 @@ function stylePayload() {
   if (s.sfx === false) out.sfx = false;
   return out;
 }
-
 function randomStyle() {
   const P = state.stylePools; if (!P) return;
   const pick = a => (a && a.length ? a[Math.floor(Math.random() * a.length)].id : '');
-  state.style = {
-    transisi: pick(P.transisi), filter: pick(P.filter),
-    filter_intensity: String(12 + Math.floor(Math.random() * 20)),
+  state.style = { transisi: pick(P.transisi), filter: pick(P.filter), filter_intensity: String(12 + Math.floor(Math.random() * 20)),
     efek_video: pick(P.efek_video), font_judul: pick(P.font), font_line2: pick(P.font),
-    anim_in: pick(P.animasi_masuk), anim_out: pick(P.animasi_keluar), sfx: state.style.sfx
-  };
-  state.preview = null; render();
+    anim_in: pick(P.animasi_masuk), anim_out: pick(P.animasi_keluar), sfx: state.style.sfx };
+  state.preview = null; state.step = 3; renderAll();
 }
-
-function renderStep3() {
-  const th = theme(); const p = state.plan;
-  const m = th.musik || {};
-  const cur = state.musicFile || defaultMusicFile(th);
-  if (!state.stylePools) loadStylePools();
-  const P = state.stylePools || { transisi: [], filter: [], efek_video: [], font: [], animasi_masuk: [], animasi_keluar: [] };
-  const D = state.styleDefault || {};
-  const s = state.style;
-  const defFilter = D.filter && D.filter.nama ? D.filter.nama + (D.filter.intensity ? ' ' + D.filter.intensity + '%' : '') : '-';
-  const defFek = D.efek_video && D.efek_video.nama ? D.efek_video.nama : '-';
-  const defTr = (D.transisi || []).slice(0, 2).join(', ') || '-';
-  const defF1 = (D.font_judul || {}).nama || '-';
-  const defF2 = (D.font_line2 || {}).nama || '-';
-  const defAi = ((D.animasi_teks || {}).in || [])[0] || '-';
-  const defAo = ((D.animasi_teks || {}).out || [])[0] || '-';
-  const styleHtml = !state.stylePools ? '<p class="hint">Memuat opsi gaya…</p>' : `
-    <div class="stylegrid">
-      <div class="field"><label>Transisi</label><select id="stTransisi">${styleOptions(P.transisi, s.transisi, defTr)}</select></div>
-      <div class="field"><label>Filter</label><select id="stFilter">${styleOptions(P.filter, s.filter, defFilter, 'filter')}</select></div>
-      <div class="field"><label>Intensitas filter (%)</label><input type="number" id="stIntensity" min="5" max="100" value="${s.filter_intensity === '' ? '' : esc(String(s.filter_intensity))}" placeholder="${D.filter && D.filter.intensity ? D.filter.intensity : 15}"></div>
-      <div class="field"><label>Efek video</label><select id="stEfek">${styleOptions(P.efek_video, s.efek_video, defFek, 'efek')}</select></div>
-      <div class="field"><label>Font judul</label><select id="stFont1">${styleOptions(P.font, s.font_judul, defF1)}</select></div>
-      <div class="field"><label>Font baris 2</label><select id="stFont2">${styleOptions(P.font, s.font_line2, defF2)}</select></div>
-      <div class="field"><label>Animasi teks masuk</label><select id="stAnimIn">${styleOptions(P.animasi_masuk, s.anim_in, defAi)}</select></div>
-      <div class="field"><label>Animasi teks keluar</label><select id="stAnimOut">${styleOptions(P.animasi_keluar, s.anim_out, defAo)}</select></div>
-    </div>
-    <div class="row" style="align-items:center">
-      <button class="btn dark" id="stRandom" type="button">🎲 Acak gaya — aset CapCut Pro</button>
-      <label class="chk" style="margin:0"><input type="checkbox" id="stSfx" ${s.sfx ? 'checked' : ''}> Pakai SFX tema</label>
-    </div>
-    <p class="hint">Default tema memakai resep preset (transisi bergilir, filter ${esc(defFilter)}, efek ${esc(defFek)}). Pool: ${P.transisi.length} transisi · ${P.filter.length} filter · ${P.efek_video.length} efek · ${P.font.length} font · ${P.animasi_masuk.length}+${P.animasi_keluar.length} animasi teks — semua hasil panen CapCut Pro.</p>`;
-  const ideas = [];
-  if ((th.contoh_teks || []).length >= 2) ideas.push([th.contoh_teks[0], th.contoh_teks[1]]);
-  if ((th.contoh_teks || []).length >= 4) ideas.push([th.contoh_teks[2], th.contoh_teks[3]]);
-  const ideaHtml = ideas.length ? `<div class="row" style="margin-top:6px">${ideas.map((pr, i) => `<button class="btn tiny" data-idea="${i}" type="button">${esc(pr[0])} / ${esc(pr[1])}</button>`).join('')}</div>` : '';
-  const opts = `<option value="">Default tema — ${esc(m.judul || '-')} (${m.bpm || th.bpm || 110} BPM)</option>` +
-    state.musicLib.map(x => `<option value="${esc(x.file)}" ${x.file === cur && state.musicFile ? 'selected' : ''}>${esc(x.name.replace(/^capcut_/, '').replace(/^mixkit_/, 'Mixkit '))}${x.bpm ? ' · ' + x.bpm + ' BPM' : ''}${x.duration ? ' · ' + Math.round(x.duration) + ' dtk' : ''}</option>`).join('');
-  $('#left').innerHTML = `<div class="kicker">Gaya, Teks &amp; Musik</div><h1>Gaya &amp; teks.</h1>
-    <p class="lede">Ganti gaya editing (transisi, filter, efek, font, animasi) dari aset CapCut Pro, edit teks, dan pilih musik.</p>
-    ${styleHtml}
-    <div class="field"><label>Teks baris 1 (judul)</label><input type="text" id="l1" value="${esc(state.line1)}" maxlength="28"></div>
-    <div class="field"><label>Teks baris 2 (sub / script)</label><input type="text" id="l2" value="${esc(state.line2)}" maxlength="28">${ideaHtml}</div>
-    <div class="field"><label>Musik</label><select id="musicSel">${opts}</select></div>
-    <div class="summary-mini">
-      <div><span>Transisi</span><b>${esc(s.transisi ? (P.transisi.find(x => x.id === s.transisi) || {}).nama : defTr)}</b></div>
-      <div><span>Filter · efek</span><b>${esc(s.filter === '__none__' ? 'tanpa filter' : s.filter ? (P.filter.find(x => x.id === s.filter) || {}).nama : defFilter)} · ${esc(s.efek_video === '__none__' ? 'tanpa efek' : s.efek_video ? (P.efek_video.find(x => x.id === s.efek_video) || {}).nama : defFek)}</b></div>
-      <div><span>Musik dipilih</span><b>${esc(state.musicFile ? musicLabel(state.musicFile) : (m.judul || '-'))}</b></div>
-    </div>`;
-  $('#stage').innerHTML = `<div class="phone">${phoneHTML(th)}</div>` + stageInfo(th, `
-      <div><label>Tema</label><b>${esc(th.nama)}</b></div>
-      <div><label>Footage</label><b>${p ? p.ringkasan.slot_terisi + ' / ' + p.ringkasan.slot_dibutuhkan + ' slot' : '-'}</b></div>
-      <div><label>Gaya</label><b>${s.transisi || s.filter || s.efek_video || s.font_judul ? 'kustom (override)' : 'preset tema'}</b></div>
-      <div><label>Beat-sync</label><b>${m.bpm || th.bpm || 110} BPM</b></div>`,
-    `<button class="go" id="next3" ${p ? '' : 'disabled'}>Lanjut ke Buat Project <span>→</span></button>
-     <button class="back" id="back2">← kembali ke footage</button>`);
-  $('#l1').oninput = e => { state.line1 = e.target.value; updateStagePhone(); };
-  $('#l2').oninput = e => { state.line2 = e.target.value; updateStagePhone(); };
-  $('#musicSel').onchange = e => { state.musicFile = e.target.value; state.preview = null; render(); };
-  $('#back2').onclick = () => { state.step = 2; render(); };
-  $('#next3').onclick = () => { state.step = 4; render(); };
-  const bind = (id, key) => { const el = document.getElementById(id); if (el) el.onchange = () => { state.style[key] = el.value; state.preview = null; render(); }; };
-  bind('stTransisi', 'transisi'); bind('stFilter', 'filter'); bind('stIntensity', 'filter_intensity');
-  bind('stEfek', 'efek_video'); bind('stFont1', 'font_judul'); bind('stFont2', 'font_line2');
-  bind('stAnimIn', 'anim_in'); bind('stAnimOut', 'anim_out');
-  const rnd = $('#stRandom'); if (rnd) rnd.onclick = randomStyle;
-  const sfx = $('#stSfx'); if (sfx) sfx.onchange = () => { state.style.sfx = sfx.checked; render(); };
-  document.querySelectorAll('[data-idea]').forEach(b => b.onclick = () => {
-    const pr = ideas[+b.dataset.idea]; if (!pr) return;
-    state.line1 = pr[0]; state.line2 = pr[1]; state.result = null; state.preview = null; render();
-  });
-}
-
-function updateStagePhone() { const th = theme(); const ph = document.querySelector('#stage .phone'); if (ph) ph.innerHTML = phoneHTML(th); }
-
-/* ------------------------------------------------------- step 4 preview --- */
-function stopSb() { if (state.sbTimer) { clearTimeout(state.sbTimer); state.sbTimer = null; } state.sbIdx = -1; }
-
-function sbPlay() {
-  stopSb(); const p = state.plan; if (!p) return;
-  const slots = p.slots; const th = theme();
-  const step = i => {
-    state.sbIdx = i; paintSb(i);
-    if (i + 1 >= slots.length) { state.sbTimer = setTimeout(() => { state.sbIdx = -1; paintSb(-1); }, 600); return; }
-    const dur = (th.slot_detik || 4) * 1000 * ((slots[i].role === 'grid_tile') ? 0.25 : 1);
-    state.sbTimer = setTimeout(() => step(i + 1), Math.max(350, dur));
-  };
-  step(0);
-}
-
-function paintSb(i) {
-  document.querySelectorAll('#sbStrip .f').forEach((el, k) => el.classList.toggle('on', k === i));
-  const ph = document.querySelector('#stage .phone');
-  if (!ph) return;
+function renderInspector() {
   const th = theme();
-  if (i < 0) { ph.innerHTML = phoneHTML(th); return; }
-  const s = state.plan.slots[i];
-  if (s) ph.innerHTML = `<img class="frame" src="${thumbUrl(s.file)}" alt=""><div style="position:absolute"></div>`;
+  $('#insTabs').innerHTML = [['gaya', 'Gaya'], ['teks', 'Teks'], ['output', 'Output']].map(([k, l]) => `<span class="${state.insTab === k ? 'on' : ''}" data-it="${k}">${l}</span>`).join('');
+  document.querySelectorAll('#insTabs span').forEach(el => el.onclick = () => { state.insTab = el.dataset.it; renderInspector(); });
+  const b = $('#insBody');
+  if (state.insTab === 'gaya') {
+    if (!state.stylePools) { loadStylePools(); b.innerHTML = '<p class="hint">Memuat opsi gaya…</p>'; return; }
+    const P = state.stylePools; const D = state.styleDefault || {}; const s = state.style;
+    const defInt = D.filter ? (D.filter.intensity_saran || D.filter.intensity || 15) : 15;
+    const defFilter = D.filter && D.filter.nama ? D.filter.nama + ' ' + defInt + '%' : '-';
+    const defFek = D.efek_video && D.efek_video.nama ? D.efek_video.nama : '-';
+    const defTr = (D.transisi || []).slice(0, 2).join(', ') || '-';
+    const defF1 = (D.font_judul || {}).nama || '-';
+    const defF2 = (D.font_line2 || {}).nama || '-';
+    const defAi = ((D.animasi_teks || {}).in || [])[0] || '-';
+    const defAo = ((D.animasi_teks || {}).out || [])[0] || '-';
+    b.innerHTML = `
+      <div class="ihead"><span>Gaya editing</span><button class="mini2" id="stRandom">🎲 Acak gaya</button></div>
+      <div class="frow field"><label>Transisi</label><select id="stTransisi">${styleOptions(P.transisi, s.transisi, defTr)}</select></div>
+      <div class="frow field"><label>Filter</label><select id="stFilter">${styleOptions(P.filter, s.filter, defFilter, 'filter')}</select></div>
+      <div class="frow field"><label>Intensitas filter (%)</label><input type="number" id="stIntensity" min="5" max="100" value="${s.filter_intensity === '' ? '' : esc(String(s.filter_intensity))}" placeholder="${defInt}"></div>
+      <div class="frow field"><label>Efek video</label><select id="stEfek">${styleOptions(P.efek_video, s.efek_video, defFek, 'efek')}</select></div>
+      <div class="frow field"><label>Font judul</label><select id="stFont1">${styleOptions(P.font, s.font_judul, defF1)}</select></div>
+      <div class="frow field"><label>Font baris 2 / caption</label><select id="stFont2">${styleOptions(P.font, s.font_line2, defF2)}</select></div>
+      <div class="frow field"><label>Animasi teks masuk</label><select id="stAnimIn">${styleOptions(P.animasi_masuk, s.anim_in, defAi)}</select></div>
+      <div class="frow field"><label>Animasi teks keluar</label><select id="stAnimOut">${styleOptions(P.animasi_keluar, s.anim_out, defAo)}</select></div>
+      <label class="chk"><input type="checkbox" id="stSfx" ${s.sfx ? 'checked' : ''}> Pakai SFX tema</label>
+      <p class="hint" style="padding:6px 0 0">Pool: ${P.transisi.length} transisi · ${P.filter.length} filter · ${P.efek_video.length} efek · ${P.font.length} font · ${P.animasi_masuk.length}+${P.animasi_keluar.length} animasi teks (aset CapCut Pro).</p>`;
+    $('#stRandom').onclick = randomStyle;
+    const bind = (id, key) => { const el = document.getElementById(id); if (el) el.onchange = () => { state.style[key] = el.value; state.preview = null; state.step = 3; renderAll(); }; };
+    bind('stTransisi', 'transisi'); bind('stFilter', 'filter'); bind('stIntensity', 'filter_intensity');
+    bind('stEfek', 'efek_video'); bind('stFont1', 'font_judul'); bind('stFont2', 'font_line2');
+    bind('stAnimIn', 'anim_in'); bind('stAnimOut', 'anim_out');
+    $('#stSfx').onchange = e => { state.style.sfx = e.target.checked; renderTimeline(); };
+  } else if (state.insTab === 'teks') {
+    const ideas = [];
+    if ((th.contoh_teks || []).length >= 2) ideas.push([th.contoh_teks[0], th.contoh_teks[1]]);
+    if ((th.contoh_teks || []).length >= 4) ideas.push([th.contoh_teks[2], th.contoh_teks[3]]);
+    b.innerHTML = `
+      <div class="ihead"><span>Teks video &amp; cover</span></div>
+      <div class="frow"><label>Judul (baris 1)</label><input class="inp" id="l1" maxlength="28" value="${esc(state.line1)}"></div>
+      <div class="frow"><label>Sub (baris 2)</label><input class="inp" id="l2" maxlength="28" value="${esc(state.line2)}"></div>
+      ${ideas.length ? `<div class="frow"><label>Ide teks dari preset</label><div class="chips">${ideas.map((pr, i) => `<button class="chip" data-idea="${i}">${esc(pr[0])} / ${esc(pr[1])}</button>`).join('')}</div></div>` : ''}
+      ${isTop10(th) ? `<p class="hint" style="padding-left:0">Preset top10 juga memakai caption per klip: <b>${esc((th.captions || []).slice(0, 2).join(' · '))}${(th.captions || []).length > 2 ? ' …' : ''}</b></p>` : ''}`;
+    $('#l1').oninput = e => { state.line1 = e.target.value; updatePhoneTexts(); };
+    $('#l2').oninput = e => { state.line2 = e.target.value; updatePhoneTexts(); };
+    document.querySelectorAll('[data-idea]').forEach(el => el.onclick = () => { const pr = ideas[+el.dataset.idea]; state.line1 = pr[0]; state.line2 = pr[1]; state.result = null; state.preview = null; renderInspector(); renderPlayer(); });
+  } else {
+    const p = state.plan; const r = state.result; const q = (r && r.qa) || {};
+    b.innerHTML = `
+      <div class="ihead"><span>Ringkasan</span></div>
+      <div class="frow"><label>Tema</label><div class="sel">${esc(th.nama)}</div></div>
+      <div class="frow"><label>Footage</label><div class="sel">${p ? p.ringkasan.slot_terisi + ' / ' + p.ringkasan.slot_dibutuhkan + ' slot · ' + p.theme.ordering : 'belum dianalisis'}</div></div>
+      <div class="frow"><label>Nama draft di CapCut Projects</label><input class="inp" id="name" value="${esc(state.name)}"></div>
+      <label class="chk"><input type="checkbox" id="wm" ${state.withMusic ? 'checked' : ''}> Sertakan musik (${esc(state.withMusic ? (state.musicFile ? musicLabel(state.musicFile) : ((th.musik || {}).judul || '-')) : 'tanpa musik')})</label>
+      <label class="chk"><input type="checkbox" id="cc" ${state.closeCapcut ? 'checked' : ''}> Tutup CapCut otomatis bila berjalan</label>
+      ${state.error ? `<div class="err" style="margin:8px 0 0">${esc(state.error)}</div>` : ''}
+      <div class="row" style="margin:10px 0 0; padding:0"><button class="btn" id="btnPrev2" ${state.previewBusy ? 'disabled' : ''}>🎬 ${state.previewBusy ? 'Merender…' : 'Render preview MP4'}</button><button class="btn cta" id="btnBuild2" ${state.busy || !p ? 'disabled' : ''}>${state.busy ? 'Menulis…' : 'Buat Project di CapCut →'}</button></div>
+      ${r ? `<div class="okcard ${q.ok ? '' : 'bad'}"><b>${q.ok ? '✓ Draft dibuat & lolos QA' : 'QA gagal'}</b><br>
+        ${esc(r.draft)} · ${r.duration} dtk<br>${esc(r.draft_dir)}<br>
+        transisi: ${esc((r.transisi || []).join(', '))} · filter: ${esc(r.filter || '-')} · efek: ${esc(r.efek || '-')}<br>
+        ${q.stats ? `tracks ${q.stats.tracks} · seg ${q.stats.segments} · texts ${q.stats.texts} · audios ${q.stats.audios}` : ''}
+        ${q.ok ? '' : '<br>Masalah: ' + esc((q.problems || []).join('; '))}</div>` : ''}`;
+    $('#name').oninput = e => { state.name = e.target.value; const pr = document.querySelector('#topbar .proj'); if (pr) pr.textContent = state.name.replace(/^CREATOR LAB — /, ''); };
+    $('#wm').onchange = e => { state.withMusic = e.target.checked; state.preview = null; renderInspector(); renderPlayer(); renderTimeline(); };
+    $('#cc').onchange = e => { state.closeCapcut = e.target.checked; };
+    $('#btnPrev2').onclick = doPreview;
+    $('#btnBuild2').onclick = doBuild;
+  }
+}
+function updatePhoneTexts() {
+  const ph = document.querySelector('#phone'); if (!ph) return;
+  const th = theme();
+  const l1 = state.line1 || (th.contoh_teks || [])[0] || '';
+  ph.querySelector('.ttl').textContent = l1;
+  ph.querySelector('.sub').textContent = state.line2 || '';
+  const pr = document.querySelector('#topbar .proj');
 }
 
-function storyboardHTML() {
-  const p = state.plan; if (!p) return '';
-  return `<div class="field" style="margin-top:18px"><label>Pratinjau storyboard</label>
-    <div class="sb" id="sbStrip">${p.slots.map((s, i) => `<div class="f" data-sb="${i}"><img src="${thumbUrl(s.file)}" alt=""><span>${esc(s.role)} · ${(theme().slot_detik || 4)}s</span></div>`).join('')}</div>
-    <div class="row"><button class="btn" id="sbPlay">▶ Putar storyboard</button><button class="btn" id="prevBtn" ${state.previewBusy ? 'disabled' : ''}>${state.previewBusy ? 'Merender pratinjau…' : '🎬 Render pratinjau MP4'}</button></div>
-    ${state.preview ? `<div class="prevbox"><video controls src="${state.preview.url}"></video><div class="hint">Pratinjau ffmpeg (perkiraan — tanpa transisi/filter/efek CapCut). Durasi ${state.preview.preview.duration} dtk · ${state.preview.preview.size_mb} MB.<br>Kalau sudah oke → Buat Project di CapCut.</div></div>` : '<p class="hint">Storyboard cepat (tanpa render) atau render MP4 perkiraan via ffmpeg untuk cek alur, teks, musik sebelum menulis draft.</p>'}
-  </div>`;
+/* ---------- timeline ---------- */
+function filterLabel() {
+  const s = state.style; const D = state.styleDefault || {}; const P = state.stylePools || { filter: [] };
+  if (s.filter === '__none__') return 'Tanpa filter';
+  if (s.filter) { const f = (P.filter || []).find(x => x.id === s.filter); return (f ? f.nama : 'Filter') + ' ' + (s.filter_intensity || (D.filter && (D.filter.intensity_saran || D.filter.intensity)) || 15) + '%'; }
+  const nm = D.filter && D.filter.nama ? D.filter.nama : '-';
+  const it = s.filter_intensity || (D.filter && (D.filter.intensity_saran || D.filter.intensity)) || 15;
+  return nm + ' — ' + it + '%';
+}
+function renderTimeline() {
+  const th = theme(); const sch = schedule(th, state.plan); const total = Math.max(0.1, sch.total);
+  $('#tlBar').innerHTML = `
+    <span class="tool act">Auto-pick ✓</span>
+    <button class="tool" id="tbAnalyze">⚡ ${state.plan ? 'Analisis ulang' : 'Analisis footage'}</button>
+    <button class="tool" id="tbReshuffle" ${state.plan ? '' : 'disabled'}>⟲ Acak ulang (seed ${state.seed + 1})</button>
+    <button class="tool" id="tbPrev" ${state.plan ? '' : 'disabled'}>🎬 Preview MP4</button>
+    <div class="zoom">total ${total.toFixed(1)} dtk · ${sch.clips.length} klip</div>`;
+  $('#tbAnalyze').onclick = () => { if (!state.dir.trim()) { state.leftTab = 'footage'; state.error = 'Folder footage belum diisi.'; renderAll(); return; } doPlan(state.seed, false); };
+  $('#tbReshuffle').onclick = () => doPlan(state.seed + 1, true);
+  $('#tbPrev').onclick = doPreview;
+
+  // labels
+  const hasCaps = (th.captions || []).length > 0;
+  const labels = [];
+  labels.push('<div class="rulerpad"></div>');
+  if (hasCaps) labels.push('<div class="lbl h34">TEKS</div>');
+  labels.push('<div class="lbl h30">JUDUL</div>');
+  labels.push('<div class="lbl h24">FILTER</div>');
+  labels.push('<div class="lbl h30">VIDEO</div>');
+  labels.push('<div class="lbl h30">AUDIO</div>');
+  $('#tlLabels').innerHTML = labels.join('');
+
+  // ruler ticks
+  const stepSec = total <= 15 ? 2 : (total <= 25 ? 3 : 5);
+  let ruler = '';
+  for (let t = 0; t <= total + 0.001; t += stepSec) {
+    const p = pct(t, total);
+    ruler += `<span style="left:${p}%">${fmtTC(t).slice(3, 8)}</span><i style="left:${p}%"></i>`;
+  }
+  const seg = (cls, start, dur, inner, extra = '') => `<div class="seg ${cls}" style="left:${pct(start, total)}%;width:${Math.max(0.4, pct(dur, total))}%" ${extra}>${inner}</div>`;
+  let lanes = `<div class="ruler">${ruler}</div>`;
+  // captions lane
+  if (hasCaps) {
+    let row = '';
+    sch.clips.forEach((c, i) => {
+      const cap = th.captions[i % th.captions.length] || '';
+      if (!cap) return;
+      const s = c.start + 0.25, d = Math.max(0.4, c.dur - 0.5);
+      row += seg('txt', s, d, esc(cap));
+    });
+    lanes += `<div class="lane h34">${row}</div>`;
+  }
+  // judul lane
+  const top = isTop10(th);
+  const l1 = state.line1 || (th.contoh_teks || [])[0] || 'Judul';
+  const l2 = state.line2 || '';
+  let jrow = '';
+  if (top) {
+    jrow += seg('txt hero', 0.25, Math.min(2.6, total - 0.5), esc(l1));
+    if (l2) jrow += seg('txt hero', Math.max(0.25, total - 2.4), Math.max(0.6, 2.2), esc(l2));
+  } else {
+    jrow += seg('txt hero', 0.30, total - 0.60, esc(l1));
+    if (l2) jrow += seg('txt hero', 0.55, total - 0.85, esc(l2));
+  }
+  lanes += `<div class="lane h30">${jrow}</div>`;
+  // filter lane
+  lanes += `<div class="lane h24">${seg('filter', 0, total, '◈ ' + esc(filterLabel()))}</div>`;
+  // video lane
+  let vrow = '';
+  sch.clips.forEach((c, i) => {
+    if (c.e) {
+      vrow += `<div class="seg v" style="left:${pct(c.start, total)}%;width:${Math.max(0.4, pct(c.dur, total))}%;background-image:url('${thumbUrl(c.e.file)}')"><span class="du">${c.dur.toFixed(2)}s</span><span class="nm">${esc(c.e.file)}</span></div>`;
+    } else {
+      vrow += `<div class="seg ghost" style="left:${pct(c.start, total)}%;width:${Math.max(0.4, pct(c.dur, total))}%;background:${SLOT_GRADS[i % SLOT_GRADS.length]}">Slot ${i + 1} · ${esc(c.role)}</div>`;
+    }
+  });
+  lanes += `<div class="lane h30">${vrow}</div>`;
+  // audio lane
+  let arow = '';
+  if (state.withMusic) {
+    let bars = '';
+    for (let i = 0; i < 150; i++) {
+      const h = Math.round(22 + 58 * Math.abs(Math.sin(i * 0.63) * Math.cos(i * 0.21 + 0.4)));
+      bars += `<i style="height:${h}%"></i>`;
+    }
+    const ml = state.musicFile ? musicLabel(state.musicFile) : ((th.musik || {}).judul || 'musik');
+    arow = `<div class="seg audio" style="left:0;width:100%"><div class="wave">${bars}<span>♪ ${esc(ml)}</span></div></div>`;
+  } else {
+    arow = `<div class="seg ghost" style="left:0;width:100%">Tanpa musik</div>`;
+  }
+  lanes += `<div class="lane h30">${arow}</div>`;
+  // playhead
+  lanes += `<div class="playhead" id="playhead" style="left:${pct(state.playing ? state.playT : 0, total)}%"></div>`;
+  $('#tlLanes').innerHTML = lanes;
 }
 
-function bindPreview() {
-  document.querySelectorAll('#sbStrip .f').forEach(el => el.onclick = () => { stopSb(); state.sbIdx = +el.dataset.sb; paintSb(state.sbIdx); });
-  const b = $('#sbPlay'); if (b) b.onclick = sbPlay;
-  const pb = $('#prevBtn'); if (pb) pb.onclick = doPreview;
-}
-
+/* ---------- preview mp4 & build ---------- */
 async function doPreview() {
   if (!state.plan || state.previewBusy) return;
-  stopSb(); state.previewBusy = true; state.error = ''; render();
+  stopPlay();
+  state.previewBusy = true; state.error = ''; state.step = 4; renderAll();
   try {
     const j = await api('/api/preview', { theme: state.themeId, plan: state.plan, line1: state.line1, line2: state.line2,
-      music_file: state.withMusic ? state.musicFile : null });
+      music_file: state.withMusic ? (state.musicFile || null) : null });
     if (j.ok) state.preview = j; else state.error = j.error || 'Gagal render pratinjau';
   } catch (e) { state.error = String(e); }
-  state.previewBusy = false; render();
+  state.previewBusy = false; renderAll();
 }
-
-function renderStep4() {
-  const th = theme(); const p = state.plan;
-  let res = '';
-  if (state.result) {
-    const r = state.result; const q = r.qa || {};
-    res = `<div class="okcard ${q.ok ? '' : 'bad'}"><b>${q.ok ? '✓ Draft berhasil dibuat & lolos QA' : 'QA gagal'}</b><br>
-      Draft: <b>${esc(r.draft)}</b> · ${r.duration} dtk<br>
-      Folder: <code>${esc(r.draft_dir)}</code><br>
-      Cover: <code>${esc(r.cover)}</code><br>
-      Aset: font ${r.font_patched} · transisi ${esc((r.transisi || []).join(', '))} · filter ${esc(r.filter || '-')} · efek ${esc(r.efek || '-')}<br>
-      SFX: ${esc((r.sfx || []).join(', ') || '-')} · animasi: ${esc((r.animasi || []).map(a => a.type + ':' + a.nama).join(', '))}<br>
-      ${q.ok ? '' : 'Masalah: ' + esc((q.problems || []).join('; '))}</div>`;
-  }
-  $('#left').innerHTML = `<div class="kicker">Buat Project</div><h1>Siap ditulis.</h1>
-    <p class="lede">Cek pratinjau dulu, lalu tulis draft ke CapCut → Projects (otomatis sinkron ☁ ke HP). CapCut Desktop harus tertutup saat menulis.</p>
-    <div class="summary-mini">
-      <div><span>Tema</span><b>${esc(th.nama)}</b></div>
-      <div><span>Footage</span><b>${p ? p.ringkasan.slot_terisi + ' klip terpilih' : '-'}</b></div>
-      <div><span>Teks</span><b>${esc(state.line1)}${state.line2 ? ' / ' + esc(state.line2) : ''}</b></div>
-      <div><span>Musik</span><b>${state.withMusic ? esc(state.musicFile ? musicLabel(state.musicFile) : ((th.musik || {}).judul || '-')) : 'tanpa musik'}</b></div>
-    </div>
-    ${storyboardHTML()}
-    <div class="field"><label>Nama draft di CapCut Projects</label><input type="text" id="name" value="${esc(state.name)}"></div>
-    <label class="chk"><input type="checkbox" id="wm" ${state.withMusic ? 'checked' : ''}> Sertakan musik</label>
-    <label class="chk"><input type="checkbox" id="cc" ${state.closeCapcut ? 'checked' : ''}> Tutup CapCut otomatis bila sedang berjalan</label>
-    ${state.error ? `<div class="err">${esc(state.error)}</div>` : ''}
-    <button class="go alt" id="build" ${state.busy ? 'disabled' : ''}>${state.busy ? 'Menulis draft…' : 'Buat Project di CapCut →'}</button>
-    <button class="back" id="back3">← kembali ke teks &amp; musik</button>
-    ${res}`;
-  $('#stage').innerHTML = `<div class="phone">${phoneHTML(th)}</div>` + stageInfo(th, `
-      <div><label>Tema</label><b>${esc(th.nama)}</b></div>
-      <div><label>Durasi</label><b>${(th.slots_total * (th.slot_detik || 4)).toFixed(0)} dtk (perkiraan)</b></div>
-      <div><label>Output</label><b>CapCut Projects + draft_cover</b></div>
-      <div><label>Sinkron</label><b>☁ Auto-sync ON</b></div>`,
-    `<p class="hint">Creator Lab for CapCut menulis draft, cover, dan metadata — kamu tinggal buka CapCut Desktop / HP untuk preview atau export.</p>`);
-  bindPreview();
-  $('#name').oninput = e => { state.name = e.target.value; };
-  $('#wm').onchange = e => { state.withMusic = e.target.checked; state.preview = null; render(); };
-  $('#cc').onchange = e => { state.closeCapcut = e.target.checked; };
-  $('#back3').onclick = () => { state.step = 3; state.error = ''; render(); };
-  $('#build').onclick = doBuild;
-}
-
 async function doBuild() {
-  if (!state.plan) return;
-  stopSb();
-  state.busy = true; state.error = ''; state.result = null; render();
+  if (!state.plan || state.busy) return;
+  stopPlay();
+  state.busy = true; state.error = ''; state.result = null; state.step = 4; state.insTab = 'output'; renderAll();
   try {
     const j = await api('/api/build', { theme: state.themeId, plan: state.plan, name: state.name,
       with_music: state.withMusic, close_capcut: state.closeCapcut, line1: state.line1, line2: state.line2,
       music_file: state.withMusic ? (state.musicFile || null) : null, style: stylePayload() });
     if (j.ok) { state.result = j.result; state.capcut = false; }
-    else if (j.need_close) { state.error = 'CapCut sedang berjalan — centang "Tutup CapCut otomatis" lalu coba lagi.'; }
+    else if (j.need_close) state.error = 'CapCut sedang berjalan — centang "Tutup CapCut otomatis" lalu coba lagi.';
     else state.error = j.error || 'Gagal membuat draft';
   } catch (e) { state.error = String(e); }
-  state.busy = false; render();
+  state.busy = false; renderAll();
 }
 
-/* ------------------------------------------------------------- presets ---- */
-function renderPresets() {
-  const pre = state.presets;
-  if (!pre.length) { $('#left').innerHTML = '<p class="hint">Memuat preset…</p>'; $('#stage').innerHTML = ''; loadPresets(); return; }
-  if (!state.selectedPreset) state.selectedPreset = state.themeId || pre[0].id;
-  const sel = pre.find(x => x.id === state.selectedPreset) || pre[0];
-  $('#main').className = 'wide';
-  $('#left').innerHTML = `<div class="libwrap">
-      <div class="kicker">Preset editing</div>
-      <h1 style="margin-top:2px">8 resep editing siap pakai.</h1>
-      <p class="lede">Tiap preset = font, transisi, filter, efek, animasi teks, SFX, musik, dan pola slot. Klik untuk lihat resepnya, lalu pakai ke Studio.</p>
-      <ul class="themes" id="presetList">${pre.map((t, i) => `<li class="${t.id === sel.id ? 'on' : ''}" data-p="${t.id}">
-        <span class="no">${num(i + 1)}</span><div><b>${esc(t.nama)}</b><small>${t.slots_total} klip · ${t.bpm} BPM · ${esc((t.slots || []).map(s => s.role + '×' + s.count).join(' + '))}</small></div><span class="arr">→</span></li>`).join('')}</ul>
-      <div id="recipeBox"></div>
-    </div>`;
-  $('#stage').innerHTML = '';
-  const rb = document.querySelector('#left');
-  document.querySelectorAll('#presetList li').forEach(li => li.onclick = () => { state.selectedPreset = li.dataset.p; renderPresets(); });
-  const th = theme();
-  const box = document.createElement('div');
-  box.className = 'recipe';
-  box.innerHTML = `<h4>Resep — ${esc(sel.nama)} <span style="text-transform:none;letter-spacing:0;color:#8a8378;font-weight:400">(${esc(sel.showcase || '')})</span></h4>
-    <p class="lede" style="margin-top:0">${esc(sel.vibe || '')}</p>
-    <h4>Font</h4><div class="chips">${(sel.font || []).map(f => `<span class="chip"><b>${esc(f.nama)}</b> · ${esc(f.peran)}</span>`).join('')}</div>
-    <h4>Transisi</h4><div class="chips">${(sel.transisi || []).map(x => `<span class="chip">${esc(x.nama)}</span>`).join('')}</div>
-    <h4>Filter</h4><div class="chips">${(sel.filter || []).map(x => `<span class="chip">${esc(x.nama)} <b>${x.intensity}%</b></span>`).join('')}</div>
-    <h4>Efek video</h4><div class="chips">${(sel.efek_video || []).map(x => `<span class="chip">${esc(x.nama)}</span>`).join('')}</div>
-    <h4>Animasi teks</h4><div class="chips">${Object.entries(sel.animasi_teks || {}).map(([k, v]) => `<span class="chip">${esc(k)}: ${esc((v || []).join(', '))}</span>`).join('')}</div>
-    <h4>SFX</h4><div class="chips">${(sel.sfx || []).map(x => `<span class="chip">${esc(x.nama)}${x.pakai ? ' <i style="color:#8a8378;font-style:normal">· ' + esc(x.pakai) + '</i>' : ''}</span>`).join('')}</div>
-    <h4>Musik &amp; slot</h4><div class="chips"><span class="chip">♪ ${esc((sel.musik || {}).judul || '-')} · ${(sel.musik || {}).bpm || sel.bpm} BPM</span>${(sel.slots || []).map(s => `<span class="chip">${esc(s.role)} × ${s.count}</span>`).join('')}<span class="chip">ordering: ${esc(sel.ordering)}</span></div>
-    <button class="go" id="usePreset" style="max-width:330px">Pakai preset ini di Studio →</button>`;
-  rb.appendChild(box);
-  document.querySelector('#usePreset').onclick = () => {
-    state.themeId = sel.id; state.view = 'studio'; state.step = 1; state.plan = null; state.result = null; state.locks = {}; state.preview = null; state.style = emptyStyle(); state.stylePools = null; state.styleDefault = null;
-    const t = theme(); if (t) { state.line1 = (t.contoh_teks || [])[0] || ''; state.line2 = (t.contoh_teks || [])[1] || ''; state.name = 'CREATOR LAB — ' + t.nama; }
-    render();
-  };
+/* ---------- dispatch ---------- */
+function renderAll() {
+  const app = $('#app'); app.className = 'app' + (state.busy ? ' busy' : '');
+  renderHeader(); renderLib(); renderPlayer(); renderInspector(); renderTimeline();
 }
-
-async function loadPresets() {
-  if (state.presetsLoaded) return;
-  const j = await getJSON('/api/presets');
-  if (j.ok) { state.presets = j.presets || []; state.presetsLoaded = true; }
-  if (state.view === 'presets') render();
-}
-
-/* ------------------------------------------------------------- library ---- */
-async function loadLibrary(tab) {
-  state.libData = null; render();
-  try {
-    let url = '/api/library?tab=' + tab;
-    if (tab === 'assets') url += '&kategori=' + encodeURIComponent(state.libKat) + '&q=' + encodeURIComponent(state.libQ);
-    state.libData = await getJSON(url);
-  } catch (e) { state.libData = { ok: false, error: String(e) }; }
-  if (state.view === 'library') render();
-}
-
-function renderLibrary() {
-  $('#main').className = 'wide';
-  const tab = state.libTab;
-  let body = '';
-  if (!state.libData) body = '<p class="hint">Memuat library…</p>';
-  else if (tab === 'footage') {
-    const groups = {};
-    for (const it of state.libData.items) (groups[it.folder] = groups[it.folder] || []).push(it);
-    body = Object.keys(groups).sort().map(f => `<div class="fgroup">${esc(f)} <small style="font-family:'Segoe UI';font-size:11px;color:#8a8378">· ${groups[f].length} file</small></div>
-      <div class="fgrid">${groups[f].map(it => `<div class="fcard"><img loading="lazy" src="/api/thumb?path=${encodeURIComponent(it.path)}" alt=""><b title="${esc(it.name)}">${esc(it.name)}</b><small>${it.kind} · ${(it.size/1e6).toFixed(1)} MB</small></div>`).join('')}</div>`).join('');
-  } else if (tab === 'music') {
-    body = state.libData.items.map(m => `<div class="mrow"><div><b>${esc(m.name)}</b><small>${m.bpm ? m.bpm + ' BPM · ' : ''}${m.duration ? Math.round(m.duration) + ' dtk · ' : ''}${(m.size/1e6).toFixed(1)} MB</small></div>
-      <audio controls preload="none" src="/api/music/${encodeURIComponent(m.file)}"></audio></div>`).join('');
-  } else {
-    const cats = [['semua', 'Semua'], ...(state.libData.kategori || []).map(c => [c.kategori, c.kategori + ' (' + c.n + ')'])];
-    body = `<div class="chips">${cats.map(([k, l]) => `<button class="chip" data-kat="${esc(k)}" style="cursor:pointer;${state.libKat === k ? 'background:#1c1a17;color:#f7f4ef;border-color:#1c1a17' : ''}">${esc(l)}</button>`).join('')}</div>
-      <div class="scrollbox" style="margin-top:10px"><table class="atable"><thead><tr><th>Kategori</th><th>Nama</th><th>ID</th><th>Durasi</th></tr></thead>
-      <tbody>${(state.libData.items || []).map(it => `<tr><td>${esc(it.kategori)}</td><td>${esc(it.nama)}</td><td class="id">${esc(it.resource_id || '')}</td><td>${it.durasi_detik ? it.durasi_detik + ' dtk' : '-'}</td></tr>`).join('')}</tbody></table></div>`;
-  }
-  $('#left').innerHTML = `<div class="libwrap">
-    <div><div class="kicker">Library</div><h1 style="margin-top:2px">Aset lokal.</h1></div>
-    <div class="libbar"><nav class="tabs" id="libTabs">
-      <button data-tab="footage" class="${tab === 'footage' ? 'on' : ''}">Footage</button>
-      <button data-tab="music" class="${tab === 'music' ? 'on' : ''}">Musik</button>
-      <button data-tab="assets" class="${tab === 'assets' ? 'on' : ''}">Aset CapCut</button></nav>
-      ${tab === 'assets' ? `<input type="text" id="libQ" placeholder="Cari nama aset… (mis. whoosh, dissolve, playfair)" value="${esc(state.libQ)}">` : '<span class="hint" style="margin:0">Semua file dibaca langsung dari PC-mu — tidak ada upload.</span>'}
-    </div>
-    ${body}</div>`;
-  $('#stage').innerHTML = '';
-  document.querySelectorAll('#libTabs button').forEach(b => b.onclick = () => { state.libTab = b.dataset.tab; loadLibrary(state.libTab); });
-  const q = $('#libQ');
-  if (q) {
-    let t = null;
-    q.oninput = e => { state.libQ = e.target.value; clearTimeout(t); t = setTimeout(() => loadLibrary('assets'), 350); };
-  }
-  document.querySelectorAll('[data-kat]').forEach(b => b.onclick = () => { state.libKat = b.dataset.kat; loadLibrary('assets'); });
-}
-
-/* ------------------------------------------------------------- dispatch --- */
-function render() {
-  header();
-  document.querySelector('#main').className = state.busy ? 'busy' : '';
-  if (state.view === 'presets') { renderPresets(); return; }
-  if (state.view === 'library') { renderLibrary(); return; }
-  document.querySelector('#main').className = state.busy ? 'busy' : '';
-  if (!theme()) return;
-  if (state.step === 1) renderStep1();
-  else if (state.step === 2) renderStep2();
-  else if (state.step === 3) renderStep3();
-  else renderStep4();
-}
-
+document.addEventListener('keydown', e => {
+  if (e.code === 'Space' && !/INPUT|TEXTAREA|SELECT/.test((e.target.tagName || ''))) { e.preventDefault(); togglePlay(); }
+});
 (async function init() {
   try {
     const j = await getJSON('/api/state');
-    const ORDER = ['minimal_aesthetic', 'travel_dump', 'dump_2026', 'daily_vlog', 'city_weekend', 'note_to_myself', 'coming_soon', 'recap_credit', 'neon_glitch',
-      'top10_will_be_fine', 'top10_save_the_moment', 'top10_love_miss_you', 'top10_birthday_scroll_frame', 'top10_aesthetic_cinema',
-      'top10_travel_moments_script', 'top10_cute_couple', 'top10_and_with_that_the_season_ends', 'top10_velocity_photo_beat', 'top10_monthly_photo_dump_grid'];
     state.themes = (j.themes || []).sort((a, b) => ORDER.indexOf(a.id) - ORDER.indexOf(b.id));
     state.capcut = !!j.capcut_running;
     state.themeId = state.themes[0] ? state.themes[0].id : null;
@@ -702,14 +739,8 @@ function render() {
     try { const mj = await getJSON('/api/library?tab=music'); state.musicLib = mj.items || []; } catch (e) {}
     if (t) state.musicFile = defaultMusicFile(t);
   } catch (e) { document.body.innerHTML = '<p style="padding:40px">Gagal memuat Creator Lab for CapCut UI: ' + esc(e) + '</p>'; return; }
-  document.querySelectorAll('#navTabs button').forEach(b => b.onclick = () => {
-    state.view = b.dataset.view; stopSb();
-    if (state.view === 'presets') loadPresets();
-    if (state.view === 'library') loadLibrary(state.libTab);
-    render();
-  });
-  $('#brand').onclick = () => { state.view = 'studio'; render(); };
-  render();
+  renderAll();
+  loadStylePools();
 })();
 </script>
 </body>

@@ -35,6 +35,7 @@ if str(ROOT) not in sys.path:
 
 from PIL import Image, ImageOps  # noqa: E402
 
+from creator_lab.core.assign import slot_seconds  # noqa: E402
 from creator_lab.core.build import DB_PATH, build_from_plan, capcut_running, load_theme_assets  # noqa: E402
 from creator_lab.core.plan import build_plan, list_themes  # noqa: E402
 
@@ -62,6 +63,9 @@ def _themes_payload() -> list[dict]:
             "bpm": t.get("bpm_default"), "slot_detik": t.get("slot_detik_default"),
             "slots_total": sum(int(s.get("count", 1)) for s in t.get("slots", [])),
             "slots": [{"role": s["role"], "count": s.get("count", 1)} for s in t.get("slots", [])],
+            "slot_plan": [{"role": s["role"], "count": int(s.get("count", 1)),
+                           "detik": round(float(slot_seconds(s, t)), 3)} for s in t.get("slots", [])],
+            "captions": (a.get("top10") or {}).get("captions", []),
             "contoh_teks": a.get("contoh_teks", []),
             "font": {k: v.get("nama") for k, v in (a.get("font") or {}).items()},
             "transisi": [x["nama"] for x in a.get("transisi", [])][:3],

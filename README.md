@@ -351,6 +351,18 @@ Durasi sudah tampil di kartu Home karena `tm_duration` diisi; cover CapCut dibua
   heuristik 4 slot (judul 0.3 dtk → junction pertama → junction terakhir → penutup); SFX butuh mp3 cache
   hasil panen (`TEMPLA LAB` → `Cache/music/*.mp3`, dipetakan lewat `_sfx_cache_map`).
 
+### T3 — UI lokal (local web): layout EDITOR VIDEO (29 Des 2026)
+
+- `creator_lab/web/index.html` diganti total ke layout **aplikasi editing video** (mockup: `ui-design/samples/editor-dark.html`):
+  top bar (brand + nama project + step 1 Tema / 2 Footage / 3 Gaya & Teks / 4 Buat Project + Preview + Buat Project),
+  **panel kiri** tab Tema (19 preset) · Footage (folder, analisis, slot + Opsi ganti klip + kunci) · Musik (putar & pakai) · Aset (cari aset CapCut),
+  **player tengah** HP 9:16 dengan **storyboard playback** (▶ / Spasi: ganti thumbnail klip + caption + playhead + timecode) atau `<video>` preview MP4,
+  **inspector kanan** tab Gaya (transisi/filter+intensitas/efek/font/animasi/SFX + Acak gaya) · Teks (judul/sub + ide teks) · Output (nama draft, opsi, preview, build + hasil QA),
+  **timeline bawah**: toolbar (Auto-pick ✓, Analisis, Acak ulang, Preview MP4) + ruler + track TEKS (caption) / JUDUL / FILTER / VIDEO (thumbnail klip) / AUDIO (waveform) + playhead.
+- `GET /api/state` kini menyertakan `slot_plan` (detik per slot) & `captions` (top10).
+- Jalankan: **`Creator Lab.bat`** (klik dua kali di Windows; `python -m creator_lab ui`, browser terbuka otomatis di http://127.0.0.1:8765) atau `python -m creator_lab ui`.
+
+### (arsip) T3 awal — layout Split Preview
 ### T3 — UI lokal (local web) 4 langkah — layout Split Preview
 
 - Backend stdlib `http.server`: `creator_lab/web/server.py` — `GET /api/state`, `POST /api/pick-folder` (dialog

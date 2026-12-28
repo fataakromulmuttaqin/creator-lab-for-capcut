@@ -1,0 +1,278 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<title>Creator Lab for CapCut — Editor Layout</title>
+<style>
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  html, body { background: #0b0d11; }
+  body { font-family: "Segoe UI", system-ui, sans-serif; color: #e7eaf0; }
+  .app { width: 1440px; height: 900px; display: flex; flex-direction: column; background: #0f1115; overflow: hidden; }
+  /* ---------------- top bar ---------------- */
+  .topbar { height: 46px; flex: none; display: flex; align-items: center; gap: 14px; padding: 0 14px; background: #12151b; border-bottom: 1px solid #1f242e; }
+  .brand { font-size: 16px; font-weight: 800; letter-spacing: -0.02em; }
+  .brand i { color: #e2572b; font-style: normal; }
+  .proj { font-weight: 500; font-size: 12px; color: #8a93a3; margin-left: 8px; padding-left: 10px; border-left: 1px solid #2a303c; }
+  .steps { display: flex; gap: 4px; margin-left: 22px; }
+  .steps span { font-size: 11px; letter-spacing: .04em; color: #6f7887; padding: 5px 11px; border-radius: 99px; border: 1px solid transparent; }
+  .steps .done { color: #9aa3b2; }
+  .steps .on { color: #0f1115; background: #e2572b; font-weight: 700; }
+  .steps .next { border-color: #2a303c; }
+  .tright { margin-left: auto; display: flex; align-items: center; gap: 10px; }
+  .saved { font-size: 11px; color: #7f8a99; }
+  .saved b { color: #5fd39a; font-weight: 600; }
+  .cap { font-size: 11px; color: #9aa3b2; display: flex; align-items: center; gap: 6px; padding: 5px 10px; border: 1px solid #2a303c; border-radius: 99px; }
+  .cap i { width: 6px; height: 6px; border-radius: 50%; background: #5fd39a; display: inline-block; }
+  .btn { font-size: 11.5px; font-weight: 600; padding: 7px 12px; border-radius: 8px; border: 1px solid #2f3542; color: #dfe4ec; }
+  .btn.cta { background: #e2572b; border-color: #e2572b; color: #fff; padding: 7px 14px; }
+  /* ---------------- middle ---------------- */
+  .mid { flex: 1; min-height: 0; display: flex; }
+  .lib { width: 268px; flex: none; background: #12151b; border-right: 1px solid #1f242e; display: flex; flex-direction: column; }
+  .libtabs { display: flex; gap: 2px; padding: 9px 10px 0; border-bottom: 1px solid #1f242e; }
+  .libtabs span { font-size: 11.5px; padding: 6px 11px 8px; color: #7c8494; border-bottom: 2px solid transparent; }
+  .libtabs .on { color: #fff; border-bottom-color: #e2572b; font-weight: 600; }
+  .search { margin: 9px 10px 4px; padding: 7px 10px; background: #0d1015; border: 1px solid #232833; border-radius: 8px; font-size: 11px; color: #5d6676; }
+  .shead { display: flex; justify-content: space-between; align-items: baseline; padding: 8px 12px 4px; font-size: 10px; letter-spacing: .14em; text-transform: uppercase; color: #6f7887; }
+  .shead small { letter-spacing: 0; text-transform: none; font-size: 10.5px; color: #525b6a; }
+  .tlist { list-style: none; overflow: hidden; padding: 0 6px; }
+  .tlist li { display: flex; align-items: center; gap: 9px; padding: 5px 6px; border-radius: 8px; margin-bottom: 1px; }
+  .tlist li i { width: 44px; height: 28px; border-radius: 5px; flex: none; display: block; }
+  .tlist li b { display: block; font-size: 12px; font-weight: 600; line-height: 1.15; }
+  .tlist li small { display: block; font-size: 10px; color: #6f7887; margin-top: 1px; }
+  .tlist li .tg { margin-left: auto; font-size: 9px; letter-spacing: .06em; color: #c9a0ff; background: #2a2138; padding: 2px 6px; border-radius: 99px; }
+  .tlist li.on { background: #1d222c; outline: 1px solid #3a4354; }
+  .tlist li.on b { color: #fff; }
+  .player { flex: 1; min-width: 0; display: flex; flex-direction: column; background: radial-gradient(120% 90% at 50% 40%, #171b23 0%, #0d1015 70%); }
+  .stage { flex: 1; display: flex; align-items: center; justify-content: center; position: relative; }
+  .steps-float { position: absolute; left: 14px; top: 12px; font-size: 10.5px; color: #5d6676; letter-spacing: .06em; }
+  .phone { width: 236px; height: 420px; border-radius: 26px; border: 1px solid #2c3340; overflow: hidden; position: relative; box-shadow: 0 26px 60px rgba(0,0,0,.55); background: linear-gradient(165deg,#f6d27a 0%,#e0973f 38%,#b05f2b 70%,#4b2a16 100%); }
+  .phone::after { content: ""; position: absolute; inset: 0; background: linear-gradient(180deg, rgba(0,0,0,.12), transparent 30%, transparent 68%, rgba(0,0,0,.45)); }
+  .phone .bld { position: absolute; left: 26px; top: 96px; width: 118px; height: 168px; background: rgba(255,255,255,.16); border-radius: 4px 4px 0 0; box-shadow: 34px 26px 0 -28px rgba(0,0,0,.18); }
+  .phone .win { position: absolute; left: 44px; top: 118px; width: 16px; height: 22px; background: rgba(30,20,10,.5); box-shadow: 0 34px 0 rgba(30,20,10,.5), 34px 0 0 rgba(30,20,10,.5), 34px 34px 0 rgba(30,20,10,.5); }
+  .phone .ttl { position: absolute; left: 0; right: 0; top: 128px; text-align: center; font-family: "Segoe Script", "Brush Script MT", cursive; font-size: 29px; font-weight: 700; color: #fff; text-shadow: 0 3px 14px rgba(0,0,0,.55); z-index: 2; }
+  .phone .sub { position: absolute; left: 18px; right: 18px; top: 196px; text-align: center; font-size: 12px; font-weight: 500; color: #fff; text-shadow: 0 2px 10px rgba(0,0,0,.6); z-index: 2; }
+  .phone .pcap { position: absolute; left: 14px; right: 14px; bottom: 54px; text-align: center; font-size: 12px; font-weight: 600; letter-spacing: .02em; color: #fff; text-shadow: 0 2px 10px rgba(0,0,0,.65); z-index: 2; }
+  .pcontrols { height: 42px; flex: none; display: flex; align-items: center; gap: 12px; padding: 0 16px; border-top: 1px solid #1b2029; background: #10131a; }
+  .ic { width: 24px; height: 24px; border-radius: 6px; display: grid; place-items: center; font-size: 11px; color: #9aa3b2; background: #1a1f29; }
+  .play { width: 28px; height: 28px; border-radius: 50%; background: #e2572b; color: #fff; display: grid; place-items: center; font-size: 11px; }
+  .tc { font-family: Consolas, monospace; font-size: 11.5px; color: #dfe4ec; margin-left: 4px; }
+  .tc em { color: #5d6676; font-style: normal; }
+  .sp { margin-left: auto; }
+  .pill { font-size: 10.5px; color: #8a93a3; border: 1px solid #262c37; border-radius: 99px; padding: 3px 9px; }
+  .inspect { width: 292px; flex: none; background: #12151b; border-left: 1px solid #1f242e; display: flex; flex-direction: column; }
+  .itabs { display: flex; gap: 2px; padding: 9px 10px 0; border-bottom: 1px solid #1f242e; }
+  .itabs span { font-size: 11.5px; padding: 6px 10px 8px; color: #7c8494; border-bottom: 2px solid transparent; }
+  .itabs .on { color: #fff; border-bottom-color: #e2572b; font-weight: 600; }
+  .ibody { padding: 10px 12px; overflow: hidden; }
+  .ihead { display: flex; justify-content: space-between; align-items: center; font-size: 10px; letter-spacing: .14em; text-transform: uppercase; color: #6f7887; margin: 8px 0 6px; }
+  .ihead:first-child { margin-top: 0; }
+  .mini { font-size: 10.5px; font-weight: 600; color: #fff; background: #e2572b; border-radius: 6px; padding: 4px 8px; letter-spacing: 0; text-transform: none; }
+  .frow { margin-bottom: 7px; }
+  .frow label { display: block; font-size: 10px; color: #6f7887; margin-bottom: 3px; letter-spacing: .03em; }
+  .sel { display: flex; align-items: center; justify-content: space-between; font-size: 11.5px; color: #e7eaf0; background: #0d1015; border: 1px solid #232833; border-radius: 7px; padding: 6px 9px; }
+  .sel i { font-style: normal; color: #5d6676; font-size: 9px; }
+  .sel.muted { color: #7c8494; }
+  .sel .val { color: #e2572b; font-weight: 700; font-size: 11px; }
+  .slider { height: 4px; border-radius: 3px; background: #232833; margin-top: 5px; position: relative; }
+  .slider i { position: absolute; left: 0; top: 0; bottom: 0; border-radius: 3px; background: #e2572b; }
+  .slider b { position: absolute; top: -4px; width: 12px; height: 12px; border-radius: 50%; background: #fff; margin-left: -6px; }
+  .chips { display: flex; flex-wrap: wrap; gap: 4px; }
+  .chip { font-size: 10.5px; padding: 4px 8px; border-radius: 99px; border: 1px solid #262c37; color: #9aa3b2; }
+  .chip.on { background: #2b1a12; border-color: #e2572b; color: #ffb593; }
+  .inp { font-size: 12px; color: #e7eaf0; background: #0d1015; border: 1px solid #232833; border-radius: 7px; padding: 7px 9px; }
+  hr { border: 0; border-top: 1px solid #1f242e; margin: 10px 0 8px; }
+  .sum { display: flex; flex-wrap: wrap; gap: 5px; margin-top: 2px; }
+  .sum span { font-size: 10px; color: #8a93a3; background: #1a1f29; border-radius: 99px; padding: 3px 8px; }
+  .note { font-size: 10px; color: #5d6676; line-height: 1.5; margin-top: 8px; }
+  /* ---------------- timeline ---------------- */
+  .tl { height: 296px; flex: none; background: #0d1015; border-top: 1px solid #1f242e; display: flex; flex-direction: column; }
+  .tbar { height: 36px; display: flex; align-items: center; gap: 6px; padding: 0 12px; border-bottom: 1px solid #1a1f29; }
+  .tool { font-size: 11px; color: #9aa3b2; padding: 4px 8px; border-radius: 6px; background: #151922; border: 1px solid #222834; }
+  .tool.act { color: #0f1115; background: #e2572b; border-color: #e2572b; font-weight: 700; }
+  .zoom { margin-left: auto; font-size: 11px; color: #7c8494; display: flex; align-items: center; gap: 8px; }
+  .zoom .bar { width: 90px; height: 3px; background: #232833; border-radius: 2px; position: relative; }
+  .zoom .bar i { position: absolute; left: 0; top: 0; bottom: 0; width: 60%; background: #5d6676; border-radius: 2px; }
+  .zbody { flex: 1; display: flex; min-height: 0; position: relative; }
+  .labels { width: 54px; flex: none; border-right: 1px solid #1a1f29; display: flex; flex-direction: column; }
+  .labels .rulerpad { height: 22px; border-bottom: 1px solid #1a1f29; }
+  .labels .lbl { display: flex; align-items: center; justify-content: center; font-size: 9.5px; color: #6f7887; letter-spacing: .04em; border-bottom: 1px solid #12161d; }
+  .lanes { flex: 1; position: relative; overflow: hidden; }
+  .ruler { height: 22px; position: relative; border-bottom: 1px solid #1a1f29; background: #0d1015; }
+  .ruler span { position: absolute; top: 5px; font-family: Consolas, monospace; font-size: 9.5px; color: #5d6676; transform: translateX(4px); }
+  .ruler i { position: absolute; bottom: 0; width: 1px; height: 6px; background: #2a303c; }
+  .lane { position: relative; border-bottom: 1px solid #12161d; }
+  .h34 { height: 34px; } .h30 { height: 30px; } .h24 { height: 24px; } .h30b { height: 30px; }
+  .seg { position: absolute; top: 4px; bottom: 4px; border-radius: 5px; font-size: 9.5px; color: #fff; display: flex; align-items: center; padding: 0 7px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+  .seg.txt { background: #6b4a1e; border: 1px solid #8a6229; }
+  .seg.txt.hero { background: #7a3418; border-color: #a94a22; }
+  .seg.filter { background: #3c2f6b; border: 1px solid #5645a0; color: #d9d0ff; }
+  .seg.audio { background: #14414b; border: 1px solid #1f5f6d; }
+  .seg.v { padding: 0; border: 1px solid #2a303c; overflow: hidden; }
+  .seg.v .th { position: absolute; inset: 0; }
+  .seg.v .nm { position: absolute; left: 5px; bottom: 3px; font-size: 8.5px; color: #fff; text-shadow: 0 1px 4px rgba(0,0,0,.8); z-index: 1; }
+  .seg.v .du { position: absolute; right: 5px; top: 3px; font-size: 8px; color: rgba(255,255,255,.8); font-family: Consolas, monospace; z-index: 1; }
+  .wave { display: flex; align-items: center; gap: 2px; padding: 0 8px; height: 100%; }
+  .wave i { display: block; width: 3px; border-radius: 1px; background: rgba(140,235,220,.55); }
+  .playhead { position: absolute; top: 0; bottom: 0; width: 1.5px; background: #e2572b; z-index: 5; }
+  .playhead::before { content: ""; position: absolute; top: 0; left: -5px; border-left: 5.5px solid transparent; border-right: 5.5px solid transparent; border-top: 8px solid #e2572b; }
+</style>
+</head>
+<body>
+<div class="app">
+  <!-- TOP BAR -->
+  <header class="topbar">
+    <div class="brand">creator lab<i>.</i><span class="proj">Travel Moments Script</span></div>
+    <div class="steps">
+      <span class="done">✓ 1 Tema</span>
+      <span class="done">✓ 2 Footage</span>
+      <span class="on">3 Gaya &amp; Teks</span>
+      <span class="next">4 Buat Project</span>
+    </div>
+    <div class="tright">
+      <span class="saved"><b>●</b> Tersimpan</span>
+      <span class="cap"><i></i>CapCut tersambung · ☁ ON</span>
+      <span class="btn">▷ Preview</span>
+      <span class="btn cta">Buat Project →</span>
+    </div>
+  </header>
+
+  <!-- MIDDLE -->
+  <div class="mid">
+    <!-- LEFT: library / presets -->
+    <aside class="lib">
+      <div class="libtabs"><span class="on">Tema</span><span>Footage</span><span>Musik</span><span>Aset</span></div>
+      <div class="search">⌕ Cari tema atau aset…</div>
+      <div class="shead">Preset editing <small>19 tema</small></div>
+      <ul class="tlist">
+        <li><i style="background:linear-gradient(160deg,#e8c9a0,#b8764f 58%,#523526)"></i><div><b>Minimal Aesthetic</b><small>4 klip · 125 BPM</small></div></li>
+        <li><i style="background:linear-gradient(160deg,#5bb8d4,#2a7fa8 55%,#1b4a63)"></i><div><b>Travel Dump</b><small>14 klip · 109 BPM</small></div></li>
+        <li><i style="background:linear-gradient(160deg,#ffd166,#f4845f 55%,#ba3f2d)"></i><div><b>2026 DUMP</b><small>14 klip · 109 BPM</small></div></li>
+        <li><i style="background:linear-gradient(160deg,#454b58,#1d212b 60%,#0d0f13)"></i><div><b>Neon Glitch</b><small>8 klip · 109 BPM</small></div></li>
+        <li class="on"><i style="background:linear-gradient(160deg,#f6d27a,#e0973f 45%,#7a4a25)"></i><div><b>Travel Moments Script</b><small>7 foto · 2,85 dtk · top10</small></div><span class="tg">top10</span></li>
+        <li><i style="background:linear-gradient(160deg,#f0d8b8,#cf9060 45%,#7a4c32)"></i><div><b>Will Be Fine</b><small>2 foto · 6 dtk · top10</small></div><span class="tg">top10</span></li>
+        <li><i style="background:linear-gradient(160deg,#ffd166,#f4845f 55%,#ba3f2d)"></i><div><b>Save The Moment</b><small>5 foto · 3 dtk · top10</small></div><span class="tg">top10</span></li>
+        <li><i style="background:linear-gradient(160deg,#9179f2,#4a3aa8 55%,#1c1840)"></i><div><b>Velocity Photo Beat</b><small>8 foto · 1,5 dtk · top10</small></div><span class="tg">top10</span></li>
+        <li><i style="background:linear-gradient(160deg,#dccbbb,#8e7c6c 55%,#3e352e)"></i><div><b>Aesthetic Cinema</b><small>4 foto · 4 dtk · top10</small></div><span class="tg">top10</span></li>
+        <li><i style="background:linear-gradient(160deg,#b3dcc3,#5f9e82 55%,#2b5242)"></i><div><b>Daily Vlog</b><small>9 klip · 100 BPM</small></div></li>
+      </ul>
+      <div class="shead" style="margin-top:6px">Sumber footage <small>7 foto · auto-pick</small></div>
+      <ul class="tlist">
+        <li style="padding:3px 6px"><i style="height:22px;background:linear-gradient(90deg,#f6d27a,#e0973f)"></i><i style="height:22px;background:linear-gradient(90deg,#7fb1d6,#3c6b8c)"></i><i style="height:22px;background:linear-gradient(90deg,#b7d98e,#5e8f4a)"></i><i style="height:22px;background:linear-gradient(90deg,#dba7c9,#8a5480)"></i><i style="height:22px;background:linear-gradient(90deg,#f0b27a,#a45f37)"></i><i style="height:22px;background:linear-gradient(90deg,#9ad1d4,#3d7c82)"></i></li>
+      </ul>
+    </aside>
+
+    <!-- CENTER: preview player -->
+    <section class="player">
+      <div class="stage">
+        <div class="steps-float">PREVIEW · 9:16 · 1080×1920</div>
+        <div class="phone">
+          <div class="bld"></div>
+          <div class="win"></div>
+          <div class="ttl">Travel</div>
+          <div class="sub">collect moments, not things</div>
+          <div class="pcap">old town mornings</div>
+        </div>
+      </div>
+      <div class="pcontrols">
+        <span class="ic">⏮</span>
+        <span class="play">▶</span>
+        <span class="ic">⏭</span>
+        <span class="tc">00:00:04:12 <em>/ 00:00:20:02</em></span>
+        <span class="sp"></span>
+        <span class="pill">9:16 · 1080p</span>
+        <span class="pill">30 fps</span>
+        <span class="pill">🔊 Musik 85%</span>
+      </div>
+    </section>
+
+    <!-- RIGHT: inspector -->
+    <aside class="inspect">
+      <div class="itabs"><span class="on">Gaya</span><span>Teks</span><span>Musik</span><span>Output</span></div>
+      <div class="ibody">
+        <div class="ihead"><span>Gaya editing</span><span class="mini">🎲 Acak gaya</span></div>
+        <div class="frow"><label>Transisi (6 junction, bergilir)</label><div class="sel">Cutout Flip · White Flash · Fold Over <i>▾</i></div></div>
+        <div class="frow"><label>Filter · intensitas</label><div class="sel">Soft Grain <span class="val">60%</span></div><div class="slider"><i style="width:60%"></i><b style="left:60%"></b></div></div>
+        <div class="frow"><label>Efek video</label><div class="sel muted">Tanpa efek <i>▾</i></div></div>
+        <div class="frow"><label>Font judul / sub</label><div class="sel">KaushanScript <i>▾</i></div></div>
+        <div class="frow"><label>Font caption</label><div class="sel">Montserrat <i>▾</i></div></div>
+        <div class="frow"><label>Animasi teks (keyframe native)</label><div class="chips"><span class="chip on">Tilt-in</span><span class="chip">Fade</span><span class="chip">Slide</span><span class="chip">Pop</span></div></div>
+        <div class="frow"><label>Gerak klip</label><div class="chips"><span class="chip on">Pan X ±.05 + zoom 1.12</span><span class="chip">Ken Burns</span><span class="chip">Statis</span></div></div>
+        <hr>
+        <div class="ihead"><span>Judul</span></div>
+        <div class="inp" style="margin-bottom:6px">Travel</div>
+        <div class="ihead"><span>Sub</span></div>
+        <div class="inp">collect moments, not things</div>
+        <div class="ihead" style="margin-top:10px"><span>Ringkasan</span></div>
+        <div class="sum"><span>7 foto · 20,1 dtk</span><span>7 slot auto-pick</span><span>musik travel folk</span><span>QA siap</span></div>
+      </div>
+    </aside>
+  </div>
+
+  <!-- TIMELINE -->
+  <footer class="tl">
+    <div class="tbar">
+      <span class="tool">✂ Split</span><span class="tool">↶</span><span class="tool">↷</span>
+      <span class="tool">🔒 Kunci</span><span class="tool act">Auto-pick ✓</span><span class="tool">⟲ Acak ulang</span>
+      <span class="tool">🎬 Preview MP4</span>
+      <div class="zoom">− <div class="bar"><i></i></div> +</div>
+    </div>
+    <div class="zbody">
+      <div class="labels">
+        <div class="rulerpad"></div>
+        <div class="lbl h34">TEKS</div>
+        <div class="lbl h30">JUDUL</div>
+        <div class="lbl h24">FILTER</div>
+        <div class="lbl h30b">VIDEO</div>
+        <div class="lbl h30b">AUDIO</div>
+      </div>
+      <div class="lanes">
+        <div class="ruler">
+          <span style="left:0">00:00</span><span style="left:182">00:03</span><span style="left:365">00:06</span>
+          <span style="left:547">00:09</span><span style="left:730">00:11</span><span style="left:912">00:14</span>
+          <span style="left:1094">00:17</span><span style="left:1276">00:20</span>
+        </div>
+        <!-- captions -->
+        <div class="lane h34">
+          <div class="seg txt" style="left:16px;width:150px">old town mornings</div>
+          <div class="seg txt" style="left:198px;width:150px">narrow streets</div>
+          <div class="seg txt" style="left:381px;width:150px">canal days</div>
+          <div class="seg txt" style="left:563px;width:150px">city views</div>
+          <div class="seg txt" style="left:745px;width:150px">colorful corners</div>
+          <div class="seg txt" style="left:928px;width:150px">tram rides</div>
+          <div class="seg txt" style="left:1110px;width:150px">golden hour</div>
+        </div>
+        <!-- judul + sub -->
+        <div class="lane h30">
+          <div class="seg txt hero" style="left:16px;width:166px">Travel</div>
+          <div class="seg txt hero" style="left:1126px;width:150px">collect moments, not things</div>
+        </div>
+        <!-- filter -->
+        <div class="lane h24">
+          <div class="seg filter" style="left:0;width:1284px">◈ Soft Grain — 60%</div>
+        </div>
+        <!-- video clips -->
+        <div class="lane h30b">
+          <div class="seg v" style="left:0;width:182px"><div class="th" style="background:linear-gradient(120deg,#f6d27a,#e0973f 60%,#7a4a25)"></div><span class="nm">slot-05 photo</span><span class="du">2.85s</span></div>
+          <div class="seg v" style="left:183px;width:182px"><div class="th" style="background:linear-gradient(120deg,#9fc7e8,#4f7fa8 60%,#27455e)"></div><span class="nm">slot-06 photo</span><span class="du">2.85s</span></div>
+          <div class="seg v" style="left:366px;width:182px"><div class="th" style="background:linear-gradient(120deg,#cfe3a8,#7ba85c 60%,#3d5c2c)"></div><span class="nm">slot-07 photo</span><span class="du">2.85s</span></div>
+          <div class="seg v" style="left:549px;width:182px"><div class="th" style="background:linear-gradient(120deg,#f3b3c7,#b05a7d 60%,#5e2a40)"></div><span class="nm">slot-04 photo</span><span class="du">2.85s</span></div>
+          <div class="seg v" style="left:732px;width:182px"><div class="th" style="background:linear-gradient(120deg,#f5c48c,#c97a3f 60%,#6e3c1a)"></div><span class="nm">slot-01 photo</span><span class="du">2.85s</span></div>
+          <div class="seg v" style="left:915px;width:182px"><div class="th" style="background:linear-gradient(120deg,#a9dfe0,#55959b 60%,#235257)"></div><span class="nm">slot-02 photo</span><span class="du">2.85s</span></div>
+          <div class="seg v" style="left:1098px;width:182px"><div class="th" style="background:linear-gradient(120deg,#d9c7a0,#8a7a52 60%,#4a3f26)"></div><span class="nm">slot-03 photo</span><span class="du">2.85s</span></div>
+        </div>
+        <!-- audio -->
+        <div class="lane h30b">
+          <div class="seg audio" style="left:0;width:1284px">
+            <div class="wave">
+              <i style="height:40%"></i><i style="height:70%"></i><i style="height:55%"></i><i style="height:85%"></i><i style="height:45%"></i><i style="height:65%"></i><i style="height:90%"></i><i style="height:50%"></i><i style="height:75%"></i><i style="height:38%"></i><i style="height:62%"></i><i style="height:88%"></i><i style="height:52%"></i><i style="height:70%"></i><i style="height:44%"></i><i style="height:80%"></i><i style="height:58%"></i><i style="height:36%"></i><i style="height:72%"></i><i style="height:64%"></i><i style="height:48%"></i><i style="height:84%"></i><i style="height:56%"></i><i style="height:68%"></i><i style="height:42%"></i><i style="height:76%"></i><i style="height:60%"></i><i style="height:50%"></i><i style="height:86%"></i><i style="height:54%"></i><i style="height:66%"></i><i style="height:40%"></i><i style="height:78%"></i><i style="height:58%"></i><i style="height:46%"></i><i style="height:82%"></i><i style="height:52%"></i><i style="height:70%"></i><i style="height:44%"></i><i style="height:74%"></i><i style="height:62%"></i><i style="height:38%"></i><i style="height:88%"></i><i style="height:50%"></i><i style="height:66%"></i><i style="height:56%"></i><i style="height:80%"></i><i style="height:42%"></i><i style="height:72%"></i><i style="height:60%"></i><i style="height:48%"></i><i style="height:84%"></i><i style="height:54%"></i><i style="height:68%"></i><i style="height:40%"></i><i style="height:76%"></i><i style="height:58%"></i><i style="height:46%"></i><i style="height:82%"></i><i style="height:52%"></i><i style="height:64%"></i><i style="height:74%"></i><i style="height:50%"></i><i style="height:86%"></i><i style="height:56%"></i><i style="height:44%"></i><i style="height:78%"></i><i style="height:60%"></i>
+            </div>
+            <span style="position:absolute;left:10px;top:2px;font-size:9px;color:#bfeee6">♪ travel folk · 109 BPM · beat-sync</span>
+          </div>
+        </div>
+        <div class="playhead" style="left:296px"></div>
+      </div>
+    </div>
+  </footer>
+</div>
+</body>
+</html>
