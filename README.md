@@ -380,9 +380,9 @@ Durasi sudah tampil di kartu Home karena `tm_duration` diisi; cover CapCut dibua
   Aset CapCut (335 item `katalog_live`, filter kategori + cari) (`GET /api/library`, `/api/thumb`, `/api/music`).
 - **Gaya editing (override penuh)** — langkah 3: pilih Transisi (45), Filter (43) + intensitas, Efek video (53),
   Font judul & baris 2 (42), Animasi teks masuk/keluar (27+27) — semua dari pool hasil panen CapCut Pro
-  (\GET /api/style\); tombol **Acak gaya — aset CapCut Pro** memilih acak dari seluruh pool; SFX bisa
-  dimatikan; chip ide teks dari contoh tema. Override diteruskan ke \/api/build\ → \uild_from_plan(style=…)\.
-  Screenshot: \docs/screenshots/ui-9-gaya-edit.png\.
+  (`GET /api/style`); tombol **Acak gaya — aset CapCut Pro** memilih acak dari seluruh pool; SFX bisa
+  dimatikan; chip ide teks dari contoh tema. Override diteruskan ke `/api/build` → `build_from_plan(style=…)`.
+  Screenshot: `docs/screenshots/ui-9-gaya-edit.png`.
 - **Override auto-pick** (langkah 2): tiap slot menampilkan kandidat alternatif top-5 + skor → tombol
   "Pakai ini"; tombol 🔒 untuk mengunci slot dari "Acak ulang (seed+1)". Plan JSON kini memuat `alternatif[]`
   per slot (`assign(alt_n=5)`).
