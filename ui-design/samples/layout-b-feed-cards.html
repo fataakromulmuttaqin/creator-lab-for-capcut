@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<title>Creator Lab for CapCut — Layout B · Feed Cards</title>
+<style>
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body { font-family: "Segoe UI", system-ui, sans-serif; background: #0a0b0e; color: #f3f2ec; height: 900px; overflow: hidden; }
+  header { height: 74px; display: flex; align-items: center; padding: 0 40px; gap: 28px; }
+  .brand { font-weight: 800; font-size: 17px; letter-spacing: .22em; }
+  .brand i { font-style: normal; color: #d4f24e; }
+  .steps { display: flex; align-items: center; gap: 10px; font-size: 11px; letter-spacing: .16em; text-transform: uppercase; color: #6d7380; }
+  .steps b { color: #f3f2ec; }
+  .steps .sep { color: #333845; }
+  .cap { margin-left: auto; font-size: 11.5px; color: #9aa0ad; display: flex; align-items: center; gap: 8px; }
+  .cap i { width: 7px; height: 7px; border-radius: 50%; background: #d4f24e; display: inline-block; }
+  .reel { height: 590px; display: flex; align-items: center; justify-content: center; gap: 22px; padding: 0 0; }
+  .card { flex: none; width: 292px; height: 520px; border-radius: 26px; position: relative; overflow: hidden; opacity: .34; transform: scale(.94); }
+  .card::after { content: ""; position: absolute; inset: 0; background: linear-gradient(180deg, rgba(0,0,0,.05) 35%, rgba(0,0,0,.7) 100%); }
+  .card .t { position: absolute; left: 22px; right: 22px; bottom: 54px; font-family: Georgia, "Times New Roman", serif; font-size: 30px; line-height: 1.06; z-index: 1; text-shadow: 0 3px 18px rgba(0,0,0,.45); }
+  .card .m { position: absolute; left: 22px; bottom: 22px; font-size: 11px; letter-spacing: .1em; text-transform: uppercase; color: rgba(255,255,255,.72); z-index: 1; }
+  .card.main { width: 326px; height: 580px; opacity: 1; transform: none; box-shadow: 0 40px 90px rgba(0,0,0,.6); }
+  .card.main::before { content: ""; position: absolute; inset: 0; border-radius: 26px; border: 1.5px solid rgba(255,255,255,.85); z-index: 2; pointer-events: none; }
+  .card.main .t { font-size: 42px; bottom: 70px; }
+  .card.main .m { bottom: 30px; color: #d4f24e; }
+  .tag { position: absolute; top: 22px; left: 22px; z-index: 2; background: #d4f24e; color: #0a0b0e; font-weight: 800; font-size: 10px; letter-spacing: .14em; text-transform: uppercase; padding: 5px 10px; border-radius: 99px; }
+  .dots { display: flex; justify-content: center; gap: 6px; margin-top: -6px; }
+  .dots span { width: 6px; height: 6px; border-radius: 50%; background: #2a2e38; }
+  .dots span.on { background: #d4f24e; width: 18px; border-radius: 3px; }
+  .bar { max-width: 1120px; margin: 16px auto 0; display: flex; align-items: center; gap: 26px; border-top: 1px solid #1b1e26; padding-top: 20px; }
+  .bar h2 { font-family: Georgia, serif; font-weight: 400; font-size: 34px; letter-spacing: -0.01em; }
+  .bar .meta { display: flex; gap: 8px; margin-top: 4px; }
+  .bar .meta span { font-size: 11px; color: #9aa0ad; border: 1px solid #262b36; border-radius: 99px; padding: 3px 10px; }
+  .bar .go { margin-left: auto; background: #d4f24e; color: #0a0b0e; font-weight: 800; padding: 15px 24px; border-radius: 14px; font-size: 14px; }
+  .bar .note { font-size: 11px; color: #6d7380; margin-top: 8px; text-align: right; }
+  .right { margin-left: auto; text-align: right; }
+</style>
+</head>
+<body>
+  <header>
+    <div class="brand">CREATOR LAB<i>.</i></div>
+    <div class="steps"><b>1 Tema</b><span class="sep">—</span><span>2 Footage</span><span class="sep">—</span><span>3 Teks &amp; Musik</span><span class="sep">—</span><span>4 Buat Project</span></div>
+    <div class="cap"><i></i>CapCut tersambung · Auto-sync ☁ ON</div>
+  </header>
+
+  <div class="reel">
+    <div class="card" style="background:linear-gradient(165deg,#4e9dbc,#1f5f80 55%,#0f2c3e)"><div class="t">TRAVEL DUMP</div><div class="m">24 dtk · 14 klip</div></div>
+    <div class="card" style="background:linear-gradient(165deg,#6f5cd6,#37288a 55%,#120e33)"><div class="t">CITY WEEKEND</div><div class="m">24 dtk · 4 klip</div></div>
+    <div class="card main" style="background:linear-gradient(165deg,#f0d3ad,#c9885a 48%,#7a4a30 80%,#3a2315)">
+      <div class="tag">Dipilih</div>
+      <div class="t">save the<br>moment</div>
+      <div class="m">Minimal Aesthetic · 15 dtk · 125 BPM</div>
+    </div>
+    <div class="card" style="background:linear-gradient(165deg,#f6c56a,#ea7f4f 55%,#b03324)"><div class="t">2026 DUMP</div><div class="m">24 dtk · 14 klip</div></div>
+    <div class="card" style="background:linear-gradient(165deg,#a7d5b8,#5f9e81 55%,#2d5546)"><div class="t">my day</div><div class="m">20 dtk · 9 klip</div></div>
+  </div>
+  <div class="dots"><span></span><span></span><span class="on"></span><span></span><span></span><span></span><span></span><span></span></div>
+
+  <div class="bar">
+    <div>
+      <h2>Minimal Aesthetic</h2>
+      <div class="meta"><span>4 slot klip</span><span>9:16 · 1080p</span><span>Playfair Bold + Pacifico</span><span>Latte Flash 20%</span></div>
+    </div>
+    <div class="right">
+      <div class="go">Pakai tema ini →</div>
+      <div class="note">Draft ditulis ke CapCut Projects — CapCut harus tertutup.</div>
+    </div>
+  </div>
+</body>
+</html>

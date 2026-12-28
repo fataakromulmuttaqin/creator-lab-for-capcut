@@ -1,0 +1,25 @@
+{
+  "pattern_key": "d_birthday_cute",
+  "pattern": "Birthday Aesthetic Domestik",
+  "market": "domestic",
+  "draft_name": "D-C Birthday Cute (demo)",
+  "draft_folder": "C:\\Users\\asus_\\AppData\\Local\\CapCut\\User Data\\Projects\\com.lveditor.draft\\D-C Birthday Cute (demo)",
+  "template_title": "SELAMAT ULANG TAHUN",
+  "caption": "Creator Lab for CapCutte ulang tahun aesthetic versi Indonesia, tinggal ganti foto dan nama.",
+  "hashtags": [
+    "#ulangtahun",
+    "#birthday",
+    "#aesthetic",
+    "#capcuttemplate",
+    "#fyp"
+  ],
+  "duration_seconds": 16.0,
+  "slots": 5,
+  "files": [
+    "cover.jpg",
+    "draft_content.json",
+    "draft_meta_info.json",
+    "metadata.json",
+    "README.md"
+  ]
+}

@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<title>Creator Lab for CapCut — Layout C · Bento Command</title>
+<style>
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body { font-family: "Segoe UI", system-ui, sans-serif; background: #eceff4; color: #0e141b; height: 900px; overflow: hidden; padding: 26px 0 0; }
+  .top { display: flex; flex-direction: column; align-items: center; gap: 10px; }
+  .cmd { width: 640px; height: 56px; background: #fff; border-radius: 999px; box-shadow: 0 10px 30px rgba(20,40,80,.12), 0 1px 0 rgba(20,40,80,.06); display: flex; align-items: center; gap: 12px; padding: 0 10px 0 20px; }
+  .cmd .ic { font-size: 16px; color: #7d8794; }
+  .cmd .ph { flex: 1; font-size: 16px; color: #7d8794; }
+  .cmd kbd { font-family: Consolas, monospace; font-size: 11px; color: #47525f; background: #eef1f5; border: 1px solid #dce1e8; border-radius: 6px; padding: 3px 7px; }
+  .hints { display: flex; gap: 8px; font-size: 11.5px; color: #6b7583; align-items: center; }
+  .hints span { background: #e2e7ee; padding: 4px 11px; border-radius: 999px; }
+  .hints b { font-weight: 600; color: #47525f; }
+  .bento { max-width: 1320px; margin: 22px auto 0; display: grid; grid-template-columns: repeat(6, 1fr); grid-auto-rows: 238px; gap: 14px; padding: 0 24px; }
+  .tile { border-radius: 22px; padding: 18px; position: relative; overflow: hidden; color: #fff; display: flex; flex-direction: column; justify-content: flex-end; }
+  .tile::after { content: ""; position: absolute; inset: 0; background: linear-gradient(180deg, transparent 38%, rgba(0,0,0,.42)); }
+  .tile > * { position: relative; z-index: 1; }
+  .tile .ratio { position: absolute; top: 16px; right: 16px; font-size: 10px; letter-spacing: .1em; padding: 4px 8px; border-radius: 7px; background: rgba(10,14,20,.32); color: rgba(255,255,255,.86); font-family: Consolas, monospace; }
+  .tile h3 { font-size: 17px; font-weight: 700; letter-spacing: -0.01em; }
+  .tile p { font-size: 11px; color: rgba(255,255,255,.78); margin-top: 3px; }
+  .big { grid-column: span 2; grid-row: span 2; padding: 24px; }
+  .big .label { position: absolute; left: 24px; top: 24px; background: #2f5bff; color: #fff; font-size: 10px; letter-spacing: .14em; text-transform: uppercase; font-weight: 800; padding: 5px 10px; border-radius: 99px; }
+  .big h2 { font-family: Georgia, "Times New Roman", serif; font-weight: 400; font-size: 40px; line-height: 1.04; letter-spacing: -0.02em; }
+  .big .specs { display: flex; gap: 6px; flex-wrap: wrap; margin-top: 12px; }
+  .big .specs span { font-size: 11px; background: rgba(255,255,255,.16); border: 1px solid rgba(255,255,255,.28); padding: 4px 10px; border-radius: 999px; }
+  .big .cta { margin-top: 16px; display: inline-flex; align-items: center; gap: 10px; align-self: flex-start; background: #fff; color: #0e141b; font-weight: 700; font-size: 13.5px; padding: 11px 16px; border-radius: 12px; }
+  .big .foot { font-size: 11px; color: rgba(255,255,255,.75); margin-top: 10px; line-height: 1.5; }
+  .w2 { grid-column: span 2; }
+  .s1 { grid-column: span 1; }
+</style>
+</head>
+<body>
+  <div class="top">
+    <div class="cmd"><span class="ic">⌕</span><span class="ph">Cari tema — “travel dump”, “quote estetik”, “recap 2026”…</span><kbd>⌘ K</kbd></div>
+    <div class="hints"><b>Coba:</b> <span>minimal</span><span>travel dump</span><span>coming soon</span><span>note to myself</span></div>
+  </div>
+
+  <div class="bento">
+    <div class="tile big" style="background:linear-gradient(160deg,#f1d5b0 0%,#c98a5a 45%,#7a4a30 78%,#3a2315)">
+      <span class="label">Dipilih</span>
+      <h2>save the<br>moment</h2>
+      <div class="specs"><span>15 dtk</span><span>4 klip</span><span>125 BPM</span><span>9:16 · 1080p</span><span>Playfair · Pacifico</span></div>
+      <div class="cta">Pakai tema ini →</div>
+      <p class="foot">Minimal Aesthetic · draft ditulis ke CapCut Projects lalu tersinkron ☁ ke HP.</p>
+    </div>
+
+    <div class="tile w2" style="background:linear-gradient(160deg,#6cc0db,#2a7fa8 55%,#133c53)"><span class="ratio">9:16</span><h3>Travel Dump</h3><p>24 dtk · 14 klip · 109 BPM</p></div>
+    <div class="tile w2" style="background:linear-gradient(160deg,#ffd166,#f4845f 55%,#ba3f2d)"><span class="ratio">9:16</span><h3>2026 DUMP</h3><p>24 dtk · 14 klip · 109 BPM</p></div>
+    <div class="tile s1" style="background:linear-gradient(160deg,#b3dcc3,#5f9e82 55%,#2b5242)"><span class="ratio">9:16</span><h3>Daily Vlog</h3><p>20 dtk · 9 klip</p></div>
+    <div class="tile s1" style="background:linear-gradient(160deg,#9179f2,#4a3aa8 55%,#1c1840)"><span class="ratio">9:16</span><h3>City Weekend</h3><p>24 dtk · 4 klip</p></div>
+
+    <div class="tile s1" style="background:linear-gradient(160deg,#dccbbb,#8e7c6c 55%,#3e352e)"><span class="ratio">9:16</span><h3>Note to Myself</h3><p>15 dtk · 4 klip</p></div>
+    <div class="tile s1" style="background:linear-gradient(160deg,#454b58,#1d212b 60%,#0d0f13)"><span class="ratio">9:16</span><h3>Coming Soon</h3><p>18 dtk · 4 klip</p></div>
+    <div class="tile w2" style="background:linear-gradient(160deg,#f2d7b6,#c98d5e 55%,#6b4226)"><span class="ratio">9:16</span><h3>Recap Kredit Film</h3><p>37 dtk · 4 klip · 109 BPM</p></div>
+  </div>
+</body>
+</html>

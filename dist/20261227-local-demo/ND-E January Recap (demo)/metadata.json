@@ -1,0 +1,25 @@
+{
+  "pattern_key": "nd_recap",
+  "pattern": "Birthday / Recap Aesthetic — Monthly Recap",
+  "market": "non_domestic",
+  "draft_name": "ND-E January Recap (demo)",
+  "draft_folder": "C:\\Users\\asus_\\AppData\\Local\\CapCut\\User Data\\Projects\\com.lveditor.draft\\ND-E January Recap (demo)",
+  "template_title": "JANUARY RECAP",
+  "caption": "Monthly recap template — swap the month and your favourite moments.",
+  "hashtags": [
+    "#recap",
+    "#monthlyrecap",
+    "#january",
+    "#aesthetic",
+    "#memories"
+  ],
+  "duration_seconds": 24.0,
+  "slots": 10,
+  "files": [
+    "cover.jpg",
+    "draft_content.json",
+    "draft_meta_info.json",
+    "metadata.json",
+    "README.md"
+  ]
+}

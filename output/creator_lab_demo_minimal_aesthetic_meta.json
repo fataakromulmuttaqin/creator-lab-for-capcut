@@ -1,0 +1,101 @@
+{
+  "draft": "CREATOR LAB DEMO Minimal Aesthetic",
+  "theme": "minimal_aesthetic",
+  "dibuat": "2026-12-28T16:30:00",
+  "duration": 15.333,
+  "draft_dir": "C:\\Users\\asus_\\AppData\\Local\\CapCut\\User Data\\Projects\\com.lveditor.draft\\CREATOR LAB DEMO Minimal Aesthetic",
+  "cover": "C:\\Project Fata\\Capcut Creator\\output\\creator_lab_demo_minimal_aesthetic_cover.jpg",
+  "music": "capcut_cafe_aesthetic_7369849943040657409.mp3",
+  "assets_used": {
+    "font_judul": "PlayfairDisplay_Bold",
+    "font_line2": "Pacifico_Regular",
+    "transisi": [
+      "Dissolve",
+      "Grainy Dissolve",
+      "Dot Blur Wipe"
+    ],
+    "filter": "Latte Flash",
+    "efek_video": "Grain",
+    "sfx": [
+      {
+        "nama": "Camera shutter sound (analog)(808890)",
+        "pada": 0.3
+      },
+      {
+        "nama": "Flip the paper",
+        "pada": 3.83
+      },
+      {
+        "nama": "Paper page turn sound 1 scene change swipe",
+        "pada": 11.5
+      }
+    ],
+    "animasi_teks": [
+      {
+        "type": "in",
+        "nama": "Fade-In Reveal",
+        "id": "7594977265352576272"
+      },
+      {
+        "type": "out",
+        "nama": "Slow Fade-Out",
+        "id": "7648936724243991828"
+      },
+      {
+        "type": "in",
+        "nama": "Fade-In Reveal",
+        "id": "7594977265352576272"
+      },
+      {
+        "type": "out",
+        "nama": "Slow Fade-Out",
+        "id": "7648936724243991828"
+      }
+    ]
+  },
+  "jadwal": [
+    {
+      "urutan": 1,
+      "role": "fullscreen",
+      "file": "slot_05.mp4",
+      "mulai": 0.0,
+      "durasi": 3.83
+    },
+    {
+      "urutan": 2,
+      "role": "fullscreen",
+      "file": "slot_07.mp4",
+      "mulai": 3.83,
+      "durasi": 3.83
+    },
+    {
+      "urutan": 3,
+      "role": "fullscreen",
+      "file": "slot_01.mp4",
+      "mulai": 7.67,
+      "durasi": 3.83
+    },
+    {
+      "urutan": 4,
+      "role": "fullscreen",
+      "file": "slot_06.mp4",
+      "mulai": 11.5,
+      "durasi": 3.83
+    }
+  ],
+  "qa": {
+    "ok": true,
+    "problems": [],
+    "stats": {
+      "duration": 15.33,
+      "tracks": 7,
+      "segments": 12,
+      "transitions": 3,
+      "filters": 1,
+      "video_effects": 1,
+      "texts": 2,
+      "audios": 4,
+      "animations": 4
+    }
+  }
+}

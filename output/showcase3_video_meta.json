@@ -1,0 +1,40 @@
+{
+  "draft": "ND-H Note to Myself 2027 (SHOWCASE 3)",
+  "duration": 15.28,
+  "split": 7.64,
+  "music": "Cinematic Piano - Aliaksei Yukhnevich (CapCut library, music_id 7448932770816509962)",
+  "bpm": 109.1,
+  "clips": [
+    "slot_08 sunset drive 14.0-21.64",
+    "slot_05 arch sunset 1.5-9.14"
+  ],
+  "transition": "Dissolve @7.64",
+  "effect": "Grain",
+  "filter": "冷蓝 14%",
+  "typography": [
+    "渐显",
+    "向上弹入",
+    "放大",
+    "向上滑动"
+  ],
+  "fonts": [
+    "Montserrat-Bold",
+    "Anton",
+    "Pacifico (unused)"
+  ],
+  "export": {
+    "file": "output/NOTE_TO_MYSELF_2027_SHOWCASE3.mp4",
+    "source": "C:\\Users\\asus_\\AppData\\Local\\CapCut\\Videos\\ND-H Note to Myself 2027 (SHOWCASE 3).mp4",
+    "resolution": "1080x1920",
+    "fps": 30,
+    "codec": "H.264 + AAC 44.1kHz stereo",
+    "duration_sec": 15.302,
+    "size_bytes": 17959126,
+    "bitrate_bps": 9389000,
+    "mean_volume_db": -17.1,
+    "max_volume_db": -2.3,
+    "watermark": "none (checked pojok kiri bawah + 2 dtk terakhir)",
+    "qa_sheet": "evidence/25_showcase3_qa.jpg",
+    "frames_sheet": "evidence/26_showcase3_frames.jpg"
+  }
+}

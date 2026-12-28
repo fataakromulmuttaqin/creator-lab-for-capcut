@@ -1,0 +1,16 @@
+{
+  "strobe_beats": [
+    8.73,
+    9.28,
+    9.82,
+    10.36,
+    10.91
+  ],
+  "strobe_files": [
+    "strobe_2.png",
+    "strobe_20.png",
+    "strobe_202.png",
+    "strobe_2026.png"
+  ],
+  "shade": "shade_right.png"
+}

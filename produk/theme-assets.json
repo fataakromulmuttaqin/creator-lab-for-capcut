@@ -1,0 +1,1500 @@
+{
+  "versi": 1,
+  "dibuat": "2026-12-28",
+  "sumber": "aset.db — katalog_live (335 item panen UI CapCut Pro) + aset (status_uji=jalan)",
+  "catatan_id": "id = resource_id/effect_id CapCut; transisi durasi default 2 dtk (saran pattern 0.4-0.6 dtk); filter intensity_saran 0-100; efek params_default dari adjust_params",
+  "musik": {
+    "cafe": {
+      "judul": "Aesthetic Music for Café",
+      "music_id": "7369849943040657409",
+      "bpm": 125
+    },
+    "vlog": {
+      "judul": "Happy Daily Vlog Traveling Folk Indie Acoustic Inspiring (ActualVibe)",
+      "music_id": "7377879412664240140",
+      "bpm": 109.1
+    },
+    "piano": {
+      "judul": "Cinematic Piano (Aliaksei Yukhnevich)",
+      "music_id": "7448932770816509962",
+      "bpm": 109.1
+    }
+  },
+  "tema": {
+    "minimal_aesthetic": {
+      "nama": "Minimal Aesthetic",
+      "showcase": "ND-K Save The Moment",
+      "vibe": "tenang, elegan, serif+script, 4 klip, dissolve lembut, hangat",
+      "contoh_teks": [
+        "save the",
+        "moment",
+        "the little things",
+        "are everything."
+      ],
+      "musik_saran": {
+        "judul": "Aesthetic Music for Café",
+        "music_id": "7369849943040657409",
+        "bpm": 125
+      },
+      "font": {
+        "judul": {
+          "nama": "PlayfairDisplay_Bold",
+          "id": "7314592810684912130",
+          "file": "PlayfairDisplay-Bold",
+          "sumber": "vectcutapi-capcut"
+        },
+        "script": {
+          "nama": "Pacifico_Regular",
+          "id": "7312374088477970945",
+          "file": "Pacifico-Regular",
+          "sumber": "vectcutapi-capcut"
+        },
+        "body": {
+          "nama": "Montserrat",
+          "id": "7415664293070343429",
+          "file": "Montserrat",
+          "sumber": "pycapcut-0.0.4"
+        }
+      },
+      "transisi": [
+        {
+          "nama": "Dissolve",
+          "id": "6724846004274729480",
+          "sumber": "vectcutapi-capcut",
+          "durasi_detik": 0.466666
+        },
+        {
+          "nama": "Grainy Dissolve",
+          "id": "7699342011895270657",
+          "sumber": "katalog_live",
+          "durasi_detik": 2.0
+        },
+        {
+          "nama": "Dot Blur Wipe",
+          "id": "7720122365060877569",
+          "sumber": "katalog_live",
+          "durasi_detik": 2.0
+        }
+      ],
+      "filter": [
+        {
+          "nama": "Latte Flash",
+          "id": "7672676760198106376",
+          "sumber": "katalog_live",
+          "intensity_saran": 20
+        },
+        {
+          "nama": "Soft Blush",
+          "id": "7675252457475296530",
+          "sumber": "katalog_live",
+          "intensity_saran": 15
+        }
+      ],
+      "efek_video": [
+        {
+          "nama": "Grain",
+          "id": "6732693826135134734",
+          "sumber": "vectcutapi-capcut"
+        },
+        {
+          "nama": "Bottom Fade",
+          "id": "7702726979526593800",
+          "sumber": "katalog_live",
+          "params_default": {
+            "effects_adjust_speed": 0.5
+          }
+        }
+      ],
+      "animasi_teks": {
+        "in": [
+          {
+            "nama": "Fade-In Reveal",
+            "id": "7594977265352576272",
+            "sumber": "katalog_live",
+            "durasi_detik": 0.5
+          }
+        ],
+        "out": [
+          {
+            "nama": "Slow Fade-Out",
+            "id": "7648936724243991828",
+            "sumber": "katalog_live",
+            "durasi_detik": 0.5
+          }
+        ],
+        "loop": []
+      },
+      "sfx": [
+        {
+          "nama": "Camera shutter sound (analog)(808890)",
+          "id": "6839356087691380737",
+          "sumber": "katalog_live",
+          "durasi_detik": 0.867,
+          "pakai": "per foto masuk"
+        },
+        {
+          "nama": "Flip the paper",
+          "id": "7385620926421895222",
+          "sumber": "katalog_live",
+          "durasi_detik": 3.733,
+          "pakai": "reveal judul"
+        },
+        {
+          "nama": "Paper page turn sound 1 scene change swipe",
+          "id": "6817155807902173185",
+          "sumber": "katalog_live",
+          "durasi_detik": 1.367,
+          "pakai": "ganti slide"
+        }
+      ]
+    },
+    "travel_dump": {
+      "nama": "Travel Dump",
+      "showcase": "ND-G Travel Dump 2026",
+      "vibe": "cerah, energik, grid foto + band judul, beat-sync 109 BPM",
+      "contoh_teks": [
+        "TRAVEL DUMP",
+        "2026",
+        "summer escape"
+      ],
+      "musik_saran": {
+        "judul": "Happy Daily Vlog Traveling Folk Indie Acoustic Inspiring (ActualVibe)",
+        "music_id": "7377879412664240140",
+        "bpm": 109.1
+      },
+      "font": {
+        "judul": {
+          "nama": "BebasNeue",
+          "id": "7202157258367570434",
+          "file": "BebasNeue",
+          "sumber": "katalog_live"
+        },
+        "subjudul": {
+          "nama": "Montserrat",
+          "id": "7415664293070343429",
+          "file": "Montserrat",
+          "sumber": "pycapcut-0.0.4"
+        },
+        "aksen": {
+          "nama": "Poppins_Bold",
+          "id": "7312373689708712449",
+          "file": "Poppins-Bold",
+          "sumber": "pycapcut-0.0.4"
+        }
+      },
+      "transisi": [
+        {
+          "nama": "Woosh",
+          "id": "6724239584663704071",
+          "sumber": "vectcutapi-capcut",
+          "durasi_detik": 0.466666
+        },
+        {
+          "nama": "Vertical Unfold",
+          "id": "7693560997805673736",
+          "sumber": "katalog_live",
+          "durasi_detik": 2.0
+        },
+        {
+          "nama": "Photo Frame Fan",
+          "id": "7706734649715821844",
+          "sumber": "katalog_live",
+          "durasi_detik": 2.0
+        },
+        {
+          "nama": "Strip Steps",
+          "id": "7699800061051555092",
+          "sumber": "katalog_live",
+          "durasi_detik": 2.0
+        },
+        {
+          "nama": "Panel Wipe",
+          "id": "7716376960380783880",
+          "sumber": "katalog_live",
+          "durasi_detik": 2.0
+        }
+      ],
+      "filter": [
+        {
+          "nama": "Warm Teal",
+          "id": "7719433736541981970",
+          "sumber": "katalog_live",
+          "intensity_saran": 15
+        },
+        {
+          "nama": "Sunny Breeze",
+          "id": "7665562586938658068",
+          "sumber": "katalog_live",
+          "intensity_saran": 15
+        },
+        {
+          "nama": "Orange Breeze",
+          "id": "7668215016398671112",
+          "sumber": "katalog_live",
+          "intensity_saran": 12
+        }
+      ],
+      "efek_video": [
+        {
+          "nama": "Light_leak",
+          "id": "6810944598874001934",
+          "sumber": "vectcutapi-capcut"
+        },
+        {
+          "nama": "Leak_1",
+          "id": "6815093106841489934",
+          "sumber": "vectcutapi-capcut"
+        },
+        {
+          "nama": "Gold_Sparkles",
+          "id": "7042582968312795650",
+          "sumber": "vectcutapi-capcut"
+        },
+        {
+          "nama": "Film_Frame",
+          "id": "7008413768564609538",
+          "sumber": "vectcutapi-capcut"
+        }
+      ],
+      "animasi_teks": {
+        "in": [
+          {
+            "nama": "Fade-In Reveal",
+            "id": "7594977265352576272",
+            "sumber": "katalog_live",
+            "durasi_detik": 0.5
+          },
+          {
+            "nama": "Rolling Slots",
+            "id": "7684145802222210312",
+            "sumber": "katalog_live",
+            "durasi_detik": 0.5
+          },
+          {
+            "nama": "Shiny Dust-I",
+            "id": "7693582894387744021",
+            "sumber": "katalog_live",
+            "durasi_detik": 0.5
+          }
+        ],
+        "out": [
+          {
+            "nama": "Slow Fade-Out",
+            "id": "7648936724243991828",
+            "sumber": "katalog_live",
+            "durasi_detik": 0.5
+          },
+          {
+            "nama": "Light Erase",
+            "id": "7702393174756527381",
+            "sumber": "katalog_live",
+            "durasi_detik": 0.5
+          }
+        ],
+        "loop": [
+          {
+            "nama": "Glow Wobble",
+            "id": "7715925450731621633",
+            "sumber": "katalog_live",
+            "durasi_detik": 0.5
+          }
+        ]
+      },
+      "sfx": [
+        {
+          "nama": "swish_whoosh (large)(794558)",
+          "id": "6940659030947792897",
+          "sumber": "katalog_live",
+          "durasi_detik": 0.8,
+          "pakai": "transisi"
+        },
+        {
+          "nama": "click (camera shutter sound single)(930981)",
+          "id": "6906958260398475265",
+          "sumber": "katalog_live",
+          "durasi_detik": 0.367,
+          "pakai": "foto masuk"
+        },
+        {
+          "nama": "Scene Transition",
+          "id": "7428294558776018956",
+          "sumber": "katalog_live",
+          "durasi_detik": 0.767,
+          "pakai": "beat drop"
+        },
+        {
+          "nama": "Sparkle and simple scene change",
+          "id": "6817133816939808770",
+          "sumber": "katalog_live",
+          "durasi_detik": 1.3,
+          "pakai": "judul muncul"
+        }
+      ]
+    },
+    "dump_2026": {
+      "nama": "2026 DUMP",
+      "showcase": "ND-I 2026 DUMP",
+      "vibe": "dump kenangan 2026, grid tile & flip cepat, cerah jenuh",
+      "contoh_teks": [
+        "2026 DUMP",
+        "my year in moments"
+      ],
+      "musik_saran": {
+        "judul": "Happy Daily Vlog Traveling Folk Indie Acoustic Inspiring (ActualVibe)",
+        "music_id": "7377879412664240140",
+        "bpm": 109.1
+      },
+      "font": {
+        "judul": {
+          "nama": "Anton",
+          "id": "6807743423336944142",
+          "file": "Anton",
+          "sumber": "pycapcut-0.0.4"
+        },
+        "subjudul": {
+          "nama": "Montserrat",
+          "id": "7415664293070343429",
+          "file": "Montserrat",
+          "sumber": "pycapcut-0.0.4"
+        },
+        "aksen": {
+          "nama": "Inter-SB",
+          "id": "7533523458274151681",
+          "file": "Inter-SB",
+          "sumber": "katalog_live"
+        }
+      },
+      "transisi": [
+        {
+          "nama": "Grid Build",
+          "id": "7719867328535776532",
+          "sumber": "katalog_live",
+          "durasi_detik": 2.0
+        },
+        {
+          "nama": "Tile Cover",
+          "id": "7677769641854291216",
+          "sumber": "katalog_live",
+          "durasi_detik": 2.0
+        },
+        {
+          "nama": "Sequence Flip",
+          "id": "7675573627475135765",
+          "sumber": "katalog_live",
+          "durasi_detik": 2.0
+        },
+        {
+          "nama": "Photo Stack",
+          "id": "7688183756070391058",
+          "sumber": "katalog_live",
+          "durasi_detik": 2.0
+        },
+        {
+          "nama": "Strip Click",
+          "id": "7686702714457246997",
+          "sumber": "katalog_live",
+          "durasi_detik": 2.0
+        }
+      ],
+      "filter": [
+        {
+          "nama": "Fruity Summer",
+          "id": "7714502545263070485",
+          "sumber": "katalog_live",
+          "intensity_saran": 15
+        },
+        {
+          "nama": "Vivid Flash",
+          "id": "7675250851119631634",
+          "sumber": "katalog_live",
+          "intensity_saran": 12
+        },
+        {
+          "nama": "Sparkling Sea",
+          "id": "7701535632924921109",
+          "sumber": "katalog_live",
+          "intensity_saran": 15
+        }
+      ],
+      "efek_video": [
+        {
+          "nama": "Light_leak",
+          "id": "6810944598874001934",
+          "sumber": "vectcutapi-capcut"
+        },
+        {
+          "nama": "Bottom Fade",
+          "id": "7702726979526593800",
+          "sumber": "katalog_live",
+          "params_default": {
+            "effects_adjust_speed": 0.5
+          }
+        },
+        {
+          "nama": "Leak_1",
+          "id": "6815093106841489934",
+          "sumber": "vectcutapi-capcut"
+        }
+      ],
+      "animasi_teks": {
+        "in": [
+          {
+            "nama": "Typewriter",
+            "id": "7210980292243231233",
+            "sumber": "katalog_live",
+            "durasi_detik": 0.5
+          },
+          {
+            "nama": "Rolling Slots",
+            "id": "7684145802222210312",
+            "sumber": "katalog_live",
+            "durasi_detik": 0.5
+          },
+          {
+            "nama": "Jelly Bubbles",
+            "id": "7661076669528034568",
+            "sumber": "katalog_live",
+            "durasi_detik": 0.5
+          }
+        ],
+        "out": [
+          {
+            "nama": "Zoom In 2",
+            "id": "7054480833201050114",
+            "sumber": "katalog_live",
+            "durasi_detik": 0.5
+          },
+          {
+            "nama": "Slow Fade-Out",
+            "id": "7648936724243991828",
+            "sumber": "katalog_live",
+            "durasi_detik": 0.5
+          }
+        ],
+        "loop": [
+          {
+            "nama": "Bounce Drift",
+            "id": "7677784581403151636",
+            "sumber": "katalog_live",
+            "durasi_detik": 0.5
+          }
+        ]
+      },
+      "sfx": [
+        {
+          "nama": "click (camera shutter sound single)(930981)",
+          "id": "6906958260398475265",
+          "sumber": "katalog_live",
+          "durasi_detik": 0.367,
+          "pakai": "foto masuk"
+        },
+        {
+          "nama": "swish_whoosh (large)(794558)",
+          "id": "6940659030947792897",
+          "sumber": "katalog_live",
+          "durasi_detik": 0.8,
+          "pakai": "transisi"
+        },
+        {
+          "nama": "Pop (lower) telop sound etc",
+          "id": "6817442514526537730",
+          "sumber": "katalog_live",
+          "durasi_detik": 0.167,
+          "pakai": "teks pop"
+        },
+        {
+          "nama": "Transition I7",
+          "id": "7380064554078177321",
+          "sumber": "katalog_live",
+          "durasi_detik": 1.033,
+          "pakai": "ganti blok"
+        }
+      ]
+    },
+    "daily_vlog": {
+      "nama": "Daily Vlog",
+      "showcase": "ND-A Daily Vlog",
+      "vibe": "hangat & personal, caption pukul, ritme santai",
+      "contoh_teks": [
+        "my day",
+        "10:24 AM",
+        "little moments"
+      ],
+      "musik_saran": {
+        "judul": "Happy Daily Vlog Traveling Folk Indie Acoustic Inspiring (ActualVibe)",
+        "music_id": "7377879412664240140",
+        "bpm": 109.1
+      },
+      "font": {
+        "judul": {
+          "nama": "Poppins_Bold",
+          "id": "7312373689708712449",
+          "file": "Poppins-Bold",
+          "sumber": "pycapcut-0.0.4"
+        },
+        "body": {
+          "nama": "OpenSans",
+          "id": "7148700152578970113",
+          "file": "OpenSans2",
+          "sumber": "katalog_live"
+        },
+        "aksen": {
+          "nama": "KaushanScript",
+          "id": "7148699344294646274",
+          "file": "KaushanScript",
+          "sumber": "pycapcut-0.0.4"
+        }
+      },
+      "transisi": [
+        {
+          "nama": "Left",
+          "id": "6726711499676455435",
+          "sumber": "katalog_live",
+          "durasi_detik": 2.0
+        },
+        {
+          "nama": "Wide Stretch",
+          "id": "7706917435164593460",
+          "sumber": "katalog_live",
+          "durasi_detik": 2.0
+        },
+        {
+          "nama": "Corner Wipe",
+          "id": "7674395508130974984",
+          "sumber": "katalog_live",
+          "durasi_detik": 2.0
+        },
+        {
+          "nama": "Digital Tear",
+          "id": "7703138504833781013",
+          "sumber": "katalog_live",
+          "durasi_detik": 2.0
+        },
+        {
+          "nama": "Photo Card Spin",
+          "id": "7711088053606960390",
+          "sumber": "katalog_live",
+          "durasi_detik": 2.0
+        }
+      ],
+      "filter": [
+        {
+          "nama": "Lazy Weekend",
+          "id": "7675936124275150098",
+          "sumber": "katalog_live",
+          "intensity_saran": 15
+        },
+        {
+          "nama": "Coast Faded",
+          "id": "7665563357004746004",
+          "sumber": "katalog_live",
+          "intensity_saran": 15
+        },
+        {
+          "nama": "Weekend Pop",
+          "id": "7675965522030251271",
+          "sumber": "katalog_live",
+          "intensity_saran": 12
+        }
+      ],
+      "efek_video": [
+        {
+          "nama": "Screen Fall",
+          "id": "7704967208127958279",
+          "sumber": "katalog_live",
+          "params_default": {
+            "effects_adjust_intensity": 1.0
+          }
+        },
+        {
+          "nama": "Light_leak",
+          "id": "6810944598874001934",
+          "sumber": "vectcutapi-capcut"
+        },
+        {
+          "nama": "Film_Frame",
+          "id": "7008413768564609538",
+          "sumber": "vectcutapi-capcut"
+        },
+        {
+          "nama": "Breathing Focus Frame",
+          "id": "7717195359851695367",
+          "sumber": "katalog_live",
+          "params_default": {
+            "effects_adjust_speed": 0.33
+          }
+        }
+      ],
+      "animasi_teks": {
+        "in": [
+          {
+            "nama": "Typewriter",
+            "id": "7210980292243231233",
+            "sumber": "katalog_live",
+            "durasi_detik": 0.5
+          },
+          {
+            "nama": "Text Reveal",
+            "id": "7594788476646640897",
+            "sumber": "katalog_live",
+            "durasi_detik": 0.5
+          }
+        ],
+        "out": [
+          {
+            "nama": "Light Erase",
+            "id": "7702393174756527381",
+            "sumber": "katalog_live",
+            "durasi_detik": 0.5
+          },
+          {
+            "nama": "Shiny Shell",
+            "id": "7666398076315176210",
+            "sumber": "katalog_live",
+            "durasi_detik": 0.5
+          }
+        ],
+        "loop": [
+          {
+            "nama": "Wavy Shadow",
+            "id": "7675480734366223624",
+            "sumber": "katalog_live",
+            "durasi_detik": 0.5
+          }
+        ]
+      },
+      "sfx": [
+        {
+          "nama": "Notification ringtone 15",
+          "id": "7380053622426568723",
+          "sumber": "katalog_live",
+          "durasi_detik": 0.867,
+          "pakai": "notifikasi/jam"
+        },
+        {
+          "nama": "Click, click sound",
+          "id": "6817671638738274306",
+          "sumber": "katalog_live",
+          "durasi_detik": 0.3,
+          "pakai": "cut kecil"
+        },
+        {
+          "nama": "Scene Transition 2",
+          "id": "7428294573762037814",
+          "sumber": "katalog_live",
+          "durasi_detik": 0.767,
+          "pakai": "ganti scene"
+        },
+        {
+          "nama": "Typing Sound",
+          "id": "7428290880958990390",
+          "sumber": "katalog_live",
+          "durasi_detik": 5.9,
+          "pakai": "teks ngetik"
+        }
+      ]
+    },
+    "city_weekend": {
+      "nama": "City Weekend",
+      "showcase": "ND-J City Weekend",
+      "vibe": "urban, neon, cepat — split/zoom-through/PIP, beat 109 BPM",
+      "contoh_teks": [
+        "CITY WEEKEND",
+        "city lights",
+        "saturday night"
+      ],
+      "musik_saran": {
+        "judul": "Happy Daily Vlog Traveling Folk Indie Acoustic Inspiring (ActualVibe)",
+        "music_id": "7377879412664240140",
+        "bpm": 109.1
+      },
+      "font": {
+        "judul": {
+          "nama": "BebasNeue",
+          "id": "7202157258367570434",
+          "file": "BebasNeue",
+          "sumber": "katalog_live"
+        },
+        "aksen": {
+          "nama": "Anton",
+          "id": "6807743423336944142",
+          "file": "Anton",
+          "sumber": "pycapcut-0.0.4"
+        },
+        "body": {
+          "nama": "Inter-SB",
+          "id": "7533523458274151681",
+          "file": "Inter-SB",
+          "sumber": "katalog_live"
+        }
+      },
+      "transisi": [
+        {
+          "nama": "Zoom Strike",
+          "id": "7676858401627852039",
+          "sumber": "katalog_live",
+          "durasi_detik": 2.0
+        },
+        {
+          "nama": "Rave Rays",
+          "id": "7665091234733624596",
+          "sumber": "katalog_live",
+          "durasi_detik": 2.0
+        },
+        {
+          "nama": "Clockwipe Warp",
+          "id": "7689807450525994258",
+          "sumber": "katalog_live",
+          "durasi_detik": 2.0
+        },
+        {
+          "nama": "Smear Sweep",
+          "id": "7710077218478705927",
+          "sumber": "katalog_live",
+          "durasi_detik": 2.0
+        },
+        {
+          "nama": "Fisheye Sweep",
+          "id": "7711001833178696978",
+          "sumber": "katalog_live",
+          "durasi_detik": 2.0
+        }
+      ],
+      "filter": [
+        {
+          "nama": "Y2K Babe",
+          "id": "7668224391540428052",
+          "sumber": "katalog_live",
+          "intensity_saran": 15
+        },
+        {
+          "nama": "Cold Sky",
+          "id": "7708670010163531009",
+          "sumber": "katalog_live",
+          "intensity_saran": 15
+        },
+        {
+          "nama": "Bold Beach",
+          "id": "7701538542446562612",
+          "sumber": "katalog_live",
+          "intensity_saran": 12
+        }
+      ],
+      "efek_video": [
+        {
+          "nama": "RGB Aura Pulse",
+          "id": "7716788583679511826",
+          "sumber": "katalog_live",
+          "params_default": {
+            "effects_adjust_speed": 1.0
+          }
+        },
+        {
+          "nama": "Neon Line Drop",
+          "id": "7708934662374182151",
+          "sumber": "katalog_live",
+          "params_default": {
+            "effects_adjust_speed": 0.5
+          }
+        },
+        {
+          "nama": "Color Galaxy",
+          "id": "7698456524129193223",
+          "sumber": "katalog_live",
+          "params_default": {
+            "effects_adjust_speed": 0.5
+          }
+        },
+        {
+          "nama": "Phantom Drive",
+          "id": "7675883876891397396",
+          "sumber": "katalog_live",
+          "params_default": {
+            "effects_adjust_speed": 0.5
+          }
+        }
+      ],
+      "animasi_teks": {
+        "in": [
+          {
+            "nama": "Signal Tear",
+            "id": "7696776482563149076",
+            "sumber": "katalog_live",
+            "durasi_detik": 0.5
+          },
+          {
+            "nama": "Pixel Crash",
+            "id": "7698667656043400469",
+            "sumber": "katalog_live",
+            "durasi_detik": 0.5
+          },
+          {
+            "nama": "Static Rub",
+            "id": "7698652784765193492",
+            "sumber": "katalog_live",
+            "durasi_detik": 0.5
+          }
+        ],
+        "out": [
+          {
+            "nama": "Wrong Neon-O",
+            "id": "7677283468845255957",
+            "sumber": "katalog_live",
+            "durasi_detik": 0.5
+          },
+          {
+            "nama": "RGB Text Shrink",
+            "id": "7717631389687909650",
+            "sumber": "katalog_live",
+            "durasi_detik": 0.5
+          }
+        ],
+        "loop": [
+          {
+            "nama": "Aqua Glitch",
+            "id": "7706589975629827334",
+            "sumber": "katalog_live",
+            "durasi_detik": 0.5
+          },
+          {
+            "nama": "Electric Jitter",
+            "id": "7706596974153207047",
+            "sumber": "katalog_live",
+            "durasi_detik": 0.5
+          }
+        ]
+      },
+      "sfx": [
+        {
+          "nama": "swish_whoosh (large)(794558)",
+          "id": "6940659030947792897",
+          "sumber": "katalog_live",
+          "durasi_detik": 0.8,
+          "pakai": "whip/transisi"
+        },
+        {
+          "nama": "Glitch sound that matches the sound logo(1124041)",
+          "id": "7021300962560051202",
+          "sumber": "katalog_live",
+          "durasi_detik": 0.833,
+          "pakai": "glitch teks"
+        },
+        {
+          "nama": "Boom: Distorted Bass Drop(1104183)",
+          "id": "7021300767726241794",
+          "sumber": "katalog_live",
+          "durasi_detik": 3.0,
+          "pakai": "drop/impact"
+        },
+        {
+          "nama": "Whoosh movie 6(1503715)",
+          "id": "7314368921511315457",
+          "sumber": "katalog_live",
+          "durasi_detik": 2.4,
+          "pakai": "zoom-through"
+        }
+      ]
+    },
+    "note_to_myself": {
+      "nama": "Note to Myself",
+      "showcase": "ND-H Note to Myself 2027",
+      "vibe": "reflektif, kinetic typography, serif + script, 15 dtk",
+      "contoh_teks": [
+        "note to myself",
+        "2027",
+        "be kind to yourself"
+      ],
+      "musik_saran": {
+        "judul": "Cinematic Piano (Aliaksei Yukhnevich)",
+        "music_id": "7448932770816509962",
+        "bpm": 109.1
+      },
+      "font": {
+        "judul": {
+          "nama": "Playfair Display",
+          "id": "7202530229263274497",
+          "file": "Playfair Display-Regular",
+          "sumber": "katalog_live"
+        },
+        "script": {
+          "nama": "KaushanScript",
+          "id": "7148699344294646274",
+          "file": "KaushanScript",
+          "sumber": "pycapcut-0.0.4"
+        },
+        "body": {
+          "nama": "Montserrat",
+          "id": "7415664293070343429",
+          "file": "Montserrat",
+          "sumber": "pycapcut-0.0.4"
+        }
+      },
+      "transisi": [
+        {
+          "nama": "Dissolve",
+          "id": "6724846004274729480",
+          "sumber": "vectcutapi-capcut",
+          "durasi_detik": 0.466666
+        },
+        {
+          "nama": "Grainy Dissolve",
+          "id": "7699342011895270657",
+          "sumber": "katalog_live",
+          "durasi_detik": 2.0
+        },
+        {
+          "nama": "Water Wobble",
+          "id": "7708194988110122247",
+          "sumber": "katalog_live",
+          "durasi_detik": 2.0
+        }
+      ],
+      "filter": [
+        {
+          "nama": "Tinsel Memory",
+          "id": "7711248318537452801",
+          "sumber": "katalog_live",
+          "intensity_saran": 15
+        },
+        {
+          "nama": "Golden Teal",
+          "id": "7719440349969534228",
+          "sumber": "katalog_live",
+          "intensity_saran": 15
+        },
+        {
+          "nama": "Muted Blues",
+          "id": "7701530435205074228",
+          "sumber": "katalog_live",
+          "intensity_saran": 12
+        }
+      ],
+      "efek_video": [
+        {
+          "nama": "Grain",
+          "id": "6732693826135134734",
+          "sumber": "vectcutapi-capcut"
+        },
+        {
+          "nama": "Prism Flare",
+          "id": "7709726982086413586",
+          "sumber": "katalog_live",
+          "params_default": {
+            "effects_adjust_filter": 0.5
+          }
+        },
+        {
+          "nama": "Blossom Glow",
+          "id": "7669351551282220309",
+          "sumber": "katalog_live",
+          "params_default": {
+            "effects_adjust_speed": 0.33333333333333
+          }
+        }
+      ],
+      "animasi_teks": {
+        "in": [
+          {
+            "nama": "Shiny Dust-I",
+            "id": "7693582894387744021",
+            "sumber": "katalog_live",
+            "durasi_detik": 0.5
+          },
+          {
+            "nama": "Shiny Type-I",
+            "id": "7701628362367733013",
+            "sumber": "katalog_live",
+            "durasi_detik": 0.5
+          },
+          {
+            "nama": "Chalk Jelly",
+            "id": "7664536297440038152",
+            "sumber": "katalog_live",
+            "durasi_detik": 0.5
+          },
+          {
+            "nama": "Script Sway-I",
+            "id": "7688705379999436084",
+            "sumber": "katalog_live",
+            "durasi_detik": 0.5
+          }
+        ],
+        "out": [
+          {
+            "nama": "Slow Fade-Out",
+            "id": "7648936724243991828",
+            "sumber": "katalog_live",
+            "durasi_detik": 0.5
+          },
+          {
+            "nama": "Glitter Wipe",
+            "id": "7719725656145399092",
+            "sumber": "katalog_live",
+            "durasi_detik": 0.5
+          },
+          {
+            "nama": "Gold Spark Rise",
+            "id": "7715977385346092340",
+            "sumber": "katalog_live",
+            "durasi_detik": 0.5
+          }
+        ],
+        "loop": [
+          {
+            "nama": "Star Twinkle",
+            "id": "7717559270031510790",
+            "sumber": "katalog_live",
+            "durasi_detik": 0.5
+          },
+          {
+            "nama": "Wavy Glow",
+            "id": "7709762524073331988",
+            "sumber": "katalog_live",
+            "durasi_detik": 0.5
+          }
+        ]
+      },
+      "sfx": [
+        {
+          "nama": "Sparkle Sound Short 2",
+          "id": "7428292740519233590",
+          "sumber": "katalog_live",
+          "durasi_detik": 1.0,
+          "pakai": "teks berkilau"
+        },
+        {
+          "nama": "Pop (lower) telop sound etc",
+          "id": "6817442514526537730",
+          "sumber": "katalog_live",
+          "durasi_detik": 0.167,
+          "pakai": "kata muncul"
+        },
+        {
+          "nama": "Flip the paper",
+          "id": "7385620926421895222",
+          "sumber": "katalog_live",
+          "durasi_detik": 3.733,
+          "pakai": "ganti kalimat"
+        },
+        {
+          "nama": "Sparkle wind chime sound(23326)",
+          "id": "6839366013675374594",
+          "sumber": "katalog_live",
+          "durasi_detik": 5.1,
+          "pakai": "penutup"
+        }
+      ]
+    },
+    "coming_soon": {
+      "nama": "Coming Soon",
+      "showcase": "ND-C Coming Soon",
+      "vibe": "teaser dramatis, flash & glitch, countdown",
+      "contoh_teks": [
+        "COMING SOON",
+        "READY?",
+        "01.01.2027"
+      ],
+      "musik_saran": {
+        "judul": "Cinematic Piano (Aliaksei Yukhnevich)",
+        "music_id": "7448932770816509962",
+        "bpm": 109.1
+      },
+      "font": {
+        "judul": {
+          "nama": "Anton",
+          "id": "6807743423336944142",
+          "file": "Anton",
+          "sumber": "pycapcut-0.0.4"
+        },
+        "body": {
+          "nama": "Montserrat",
+          "id": "7415664293070343429",
+          "file": "Montserrat",
+          "sumber": "pycapcut-0.0.4"
+        },
+        "aksen": {
+          "nama": "BebasNeue",
+          "id": "7202157258367570434",
+          "file": "BebasNeue",
+          "sumber": "katalog_live"
+        }
+      },
+      "transisi": [
+        {
+          "nama": "White_Flash",
+          "id": "6724845376098013708",
+          "sumber": "vectcutapi-capcut",
+          "durasi_detik": 0.466666
+        },
+        {
+          "nama": "Zoom Strike",
+          "id": "7676858401627852039",
+          "sumber": "katalog_live",
+          "durasi_detik": 2.0
+        },
+        {
+          "nama": "Digital Tear",
+          "id": "7703138504833781013",
+          "sumber": "katalog_live",
+          "durasi_detik": 2.0
+        },
+        {
+          "nama": "Color_Glitch",
+          "id": "6724239785205961228",
+          "sumber": "vectcutapi-capcut",
+          "durasi_detik": 0.466666
+        },
+        {
+          "nama": "Black_Fade",
+          "id": "6724239388189921806",
+          "sumber": "vectcutapi-capcut",
+          "durasi_detik": 0.466666
+        }
+      ],
+      "filter": [
+        {
+          "nama": "Mono Glitch",
+          "id": "7674873598535798037",
+          "sumber": "katalog_live",
+          "intensity_saran": 40
+        },
+        {
+          "nama": "BW Misalign",
+          "id": "7715300692965002504",
+          "sumber": "katalog_live",
+          "intensity_saran": 30
+        },
+        {
+          "nama": "Dark Forest",
+          "id": "7710198990402358536",
+          "sumber": "katalog_live",
+          "intensity_saran": 20
+        }
+      ],
+      "efek_video": [
+        {
+          "nama": "Pale Static",
+          "id": "7678630531067563285",
+          "sumber": "katalog_live",
+          "params_default": {
+            "effects_adjust_speed": 0.5
+          }
+        },
+        {
+          "nama": "Analog Fever",
+          "id": "7677549080112794900",
+          "sumber": "katalog_live",
+          "params_default": {
+            "effects_adjust_speed": 0.5
+          }
+        },
+        {
+          "nama": "Stutter Strips",
+          "id": "7691180216101653812",
+          "sumber": "katalog_live",
+          "params_default": {
+            "effects_adjust_speed": 0.5
+          }
+        },
+        {
+          "nama": "Scan Loop",
+          "id": "7688261885761735957",
+          "sumber": "katalog_live",
+          "params_default": {
+            "effects_adjust_speed": 0.5
+          }
+        }
+      ],
+      "animasi_teks": {
+        "in": [
+          {
+            "nama": "Projection 2",
+            "id": "7641260445180939541",
+            "sumber": "katalog_live",
+            "durasi_detik": 0.5
+          },
+          {
+            "nama": "3D Space",
+            "id": "7698670163348049159",
+            "sumber": "katalog_live",
+            "durasi_detik": 0.5
+          },
+          {
+            "nama": "Barred Sign",
+            "id": "7698669607850134805",
+            "sumber": "katalog_live",
+            "durasi_detik": 0.5
+          },
+          {
+            "nama": "Approved In 2",
+            "id": "7677290220085071125",
+            "sumber": "katalog_live",
+            "durasi_detik": 0.5
+          }
+        ],
+        "out": [
+          {
+            "nama": "Echo Zoom",
+            "id": "7683786881879870733",
+            "sumber": "katalog_live",
+            "durasi_detik": 0.5
+          },
+          {
+            "nama": "Zoom In 2",
+            "id": "7054480833201050114",
+            "sumber": "katalog_live",
+            "durasi_detik": 0.5
+          },
+          {
+            "nama": "Neon Spin Out",
+            "id": "7715439945569045768",
+            "sumber": "katalog_live",
+            "durasi_detik": 0.5
+          }
+        ],
+        "loop": [
+          {
+            "nama": "Danger Warning",
+            "id": "7667131586172833044",
+            "sumber": "katalog_live",
+            "durasi_detik": 0.5
+          },
+          {
+            "nama": "Shade Flash",
+            "id": "7663319594718825735",
+            "sumber": "katalog_live",
+            "durasi_detik": 0.5
+          },
+          {
+            "nama": "RGB Text Shift",
+            "id": "7716468733018918150",
+            "sumber": "katalog_live",
+            "durasi_detik": 0.5
+          }
+        ]
+      },
+      "sfx": [
+        {
+          "nama": "riser cinematic looming(1470984)",
+          "id": "7267991355162232833",
+          "sumber": "katalog_live",
+          "durasi_detik": 6.4,
+          "pakai": "build-up"
+        },
+        {
+          "nama": "Boom! (giant impact sound A)(1006765)",
+          "id": "6954125686470608897",
+          "sumber": "katalog_live",
+          "durasi_detik": 11.133,
+          "pakai": "drop"
+        },
+        {
+          "nama": "Glitch sound that matches the sound logo(1192372)",
+          "id": "7065360142346225665",
+          "sumber": "katalog_live",
+          "durasi_detik": 0.633,
+          "pakai": "teks glitch"
+        },
+        {
+          "nama": "Riser A3",
+          "id": "7380068115813877799",
+          "sumber": "katalog_live",
+          "durasi_detik": 21.6,
+          "pakai": "pre-drop"
+        }
+      ]
+    },
+    "recap_credit": {
+      "nama": "Recap Kredit Film",
+      "showcase": "ND-F Recap 2026 (SHOWCASE)",
+      "vibe": "film credits bergulir, 1 foto band + kredit, hangat & sinematik",
+      "contoh_teks": [
+        "RECAP 2026",
+        "a year in frames",
+        "credit roll"
+      ],
+      "musik_saran": {
+        "judul": "Cinematic Piano (Aliaksei Yukhnevich)",
+        "music_id": "7448932770816509962",
+        "bpm": 109.1
+      },
+      "font": {
+        "judul": {
+          "nama": "PlayfairDisplay_Bold",
+          "id": "7314592810684912130",
+          "file": "PlayfairDisplay-Bold",
+          "sumber": "vectcutapi-capcut"
+        },
+        "subjudul": {
+          "nama": "Montserrat",
+          "id": "7415664293070343429",
+          "file": "Montserrat",
+          "sumber": "pycapcut-0.0.4"
+        },
+        "aksen": {
+          "nama": "BebasNeue",
+          "id": "7202157258367570434",
+          "file": "BebasNeue",
+          "sumber": "katalog_live"
+        }
+      },
+      "transisi": [
+        {
+          "nama": "Light_Beam",
+          "id": "6983988935890309634",
+          "sumber": "vectcutapi-capcut",
+          "durasi_detik": 0.466666
+        },
+        {
+          "nama": "White_Flash",
+          "id": "6724845376098013708",
+          "sumber": "vectcutapi-capcut",
+          "durasi_detik": 0.466666
+        },
+        {
+          "nama": "Frost Merge",
+          "id": "7678970104549297428",
+          "sumber": "katalog_live",
+          "durasi_detik": 2.0
+        },
+        {
+          "nama": "Vintage Warp",
+          "id": "7703413225743797524",
+          "sumber": "katalog_live",
+          "durasi_detik": 2.0
+        }
+      ],
+      "filter": [
+        {
+          "nama": "Golden Teal",
+          "id": "7719440349969534228",
+          "sumber": "katalog_live",
+          "intensity_saran": 15
+        },
+        {
+          "nama": "Old School Day",
+          "id": "7722311647804689716",
+          "sumber": "katalog_live",
+          "intensity_saran": 15
+        },
+        {
+          "nama": "Portra 800 Cool",
+          "id": "7703851838465985800",
+          "sumber": "katalog_live",
+          "intensity_saran": 15
+        },
+        {
+          "nama": "冷蓝",
+          "id": "7145435225860870657",
+          "sumber": "pycapcut-0.0.4",
+          "intensity_saran": 18
+        }
+      ],
+      "efek_video": [
+        {
+          "nama": "Film_Frame",
+          "id": "7008413768564609538",
+          "sumber": "vectcutapi-capcut"
+        },
+        {
+          "nama": "Grain",
+          "id": "6732693826135134734",
+          "sumber": "vectcutapi-capcut"
+        },
+        {
+          "nama": "Light_leak",
+          "id": "6810944598874001934",
+          "sumber": "vectcutapi-capcut"
+        },
+        {
+          "nama": "Prism Flare",
+          "id": "7709726982086413586",
+          "sumber": "katalog_live",
+          "params_default": {
+            "effects_adjust_filter": 0.5
+          }
+        }
+      ],
+      "animasi_teks": {
+        "in": [
+          {
+            "nama": "Fade-In Reveal",
+            "id": "7594977265352576272",
+            "sumber": "katalog_live",
+            "durasi_detik": 0.5
+          },
+          {
+            "nama": "Shiny Dust-I",
+            "id": "7693582894387744021",
+            "sumber": "katalog_live",
+            "durasi_detik": 0.5
+          },
+          {
+            "nama": "Luxury Vogue",
+            "id": "7688613990083104020",
+            "sumber": "katalog_live",
+            "durasi_detik": 0.5
+          }
+        ],
+        "out": [
+          {
+            "nama": "Slow Fade-Out",
+            "id": "7648936724243991828",
+            "sumber": "katalog_live",
+            "durasi_detik": 0.5
+          },
+          {
+            "nama": "Light Erase",
+            "id": "7702393174756527381",
+            "sumber": "katalog_live",
+            "durasi_detik": 0.5
+          }
+        ],
+        "loop": [
+          {
+            "nama": "Star Twinkle",
+            "id": "7717559270031510790",
+            "sumber": "katalog_live",
+            "durasi_detik": 0.5
+          },
+          {
+            "nama": "Glow Wobble",
+            "id": "7715925450731621633",
+            "sumber": "katalog_live",
+            "durasi_detik": 0.5
+          }
+        ]
+      },
+      "sfx": [
+        {
+          "nama": "riser cinematic looming(1470984)",
+          "id": "7267991355162232833",
+          "sumber": "katalog_live",
+          "durasi_detik": 6.4,
+          "pakai": "build-up"
+        },
+        {
+          "nama": "Flip the paper",
+          "id": "7385620926421895222",
+          "sumber": "katalog_live",
+          "durasi_detik": 3.733,
+          "pakai": "kredit mulai"
+        },
+        {
+          "nama": "Shutter Sound of the Camera",
+          "id": "7428291023808628799",
+          "sumber": "katalog_live",
+          "durasi_detik": 1.0,
+          "pakai": "foto hero"
+        },
+        {
+          "nama": "Sparkle (for expressing the beauty of sparkling)(104410)",
+          "id": "6839374763215833089",
+          "sumber": "katalog_live",
+          "durasi_detik": 4.767,
+          "pakai": "judul besar"
+        }
+      ]
+    }
+  }
+}

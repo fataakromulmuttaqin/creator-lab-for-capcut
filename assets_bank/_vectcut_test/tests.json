@@ -1,0 +1,286 @@
+{
+  "drafts": {
+    "transitions": {
+      "draft": "TT VectCut Transitions",
+      "step": 1.8,
+      "duration": 16.2,
+      "items": [
+        {
+          "idx": 0,
+          "label": "Black Fade",
+          "enum": "Black_Fade",
+          "id": 6613,
+          "boundary": 1.8,
+          "dur": 0.466666
+        },
+        {
+          "idx": 1,
+          "label": "White Flash",
+          "enum": "White_Flash",
+          "id": 6716,
+          "boundary": 3.6,
+          "dur": 0.466666
+        },
+        {
+          "idx": 2,
+          "label": "Dissolve",
+          "enum": "Dissolve",
+          "id": 6636,
+          "boundary": 5.4,
+          "dur": 0.466666
+        },
+        {
+          "idx": 3,
+          "label": "Light Beam",
+          "enum": "Light_Beam",
+          "id": 6658,
+          "boundary": 7.2,
+          "dur": 0.466666
+        },
+        {
+          "idx": 4,
+          "label": "Woosh",
+          "enum": "Woosh",
+          "id": 6725,
+          "boundary": 9.0,
+          "dur": 0.466666
+        },
+        {
+          "idx": 5,
+          "label": "Shake 3",
+          "enum": "Shake_3",
+          "id": 6684,
+          "boundary": 10.8,
+          "dur": 0.8
+        },
+        {
+          "idx": 6,
+          "label": "Vintage Screening",
+          "enum": "Vintage_Screening",
+          "id": 6710,
+          "boundary": 12.6,
+          "dur": 0.466666
+        },
+        {
+          "idx": 7,
+          "label": "Color Glitch",
+          "enum": "Color_Glitch",
+          "id": 6629,
+          "boundary": 14.4,
+          "dur": 0.466666
+        }
+      ]
+    },
+    "fonts": {
+      "draft": "TT VectCut Fonts",
+      "step": 1.8,
+      "duration": 18.0,
+      "items": [
+        {
+          "idx": 0,
+          "label": "Caveat",
+          "enum": "Caveat_Regular",
+          "id": 5118,
+          "center": 0.9
+        },
+        {
+          "idx": 1,
+          "label": "Pacifico",
+          "enum": "Pacifico_Regular",
+          "id": 5160,
+          "center": 2.7
+        },
+        {
+          "idx": 2,
+          "label": "Playfair Bold",
+          "enum": "PlayfairDisplay_Bold",
+          "id": 5161,
+          "center": 4.5
+        },
+        {
+          "idx": 3,
+          "label": "Inter Black",
+          "enum": "Inter_Black",
+          "id": 5141,
+          "center": 6.3
+        },
+        {
+          "idx": 4,
+          "label": "Bungee",
+          "enum": "Bungee_Regular",
+          "id": 5116,
+          "center": 8.1
+        },
+        {
+          "idx": 5,
+          "label": "DMSans BoldItalic",
+          "enum": "DMSans_BoldItalic",
+          "id": 5123,
+          "center": 9.9
+        },
+        {
+          "idx": 6,
+          "label": "Poppins Bold",
+          "enum": "Poppins_Bold",
+          "id": 5164,
+          "center": 11.7
+        },
+        {
+          "idx": 7,
+          "label": "Anson",
+          "enum": "Anson",
+          "id": 5113,
+          "center": 13.5
+        },
+        {
+          "idx": 8,
+          "label": "Coiny",
+          "enum": "Coiny_Regular",
+          "id": 5122,
+          "center": 15.3
+        },
+        {
+          "idx": 9,
+          "label": "BlackMango",
+          "enum": "BlackMango_Black",
+          "id": 5114,
+          "center": 17.1
+        }
+      ]
+    },
+    "effects": {
+      "draft": "TT VectCut Effects",
+      "step": 2.0,
+      "duration": 16.0,
+      "items": [
+        {
+          "idx": 0,
+          "label": "Grain",
+          "enum": "Grain",
+          "id": 3644,
+          "center": 1.0,
+          "n_params": 1
+        },
+        {
+          "idx": 1,
+          "label": "B&W VHS",
+          "enum": "BW_VHS",
+          "id": 3506,
+          "center": 3.0,
+          "n_params": 5
+        },
+        {
+          "idx": 2,
+          "label": "Film Frame",
+          "enum": "Film_Frame",
+          "id": 3603,
+          "center": 5.0,
+          "n_params": 0
+        },
+        {
+          "idx": 3,
+          "label": "Gold Sparkles",
+          "enum": "Gold_Sparkles",
+          "id": 3643,
+          "center": 7.0,
+          "n_params": 3
+        },
+        {
+          "idx": 4,
+          "label": "Leak 1",
+          "enum": "Leak_1",
+          "id": 3673,
+          "center": 9.0,
+          "n_params": 2
+        },
+        {
+          "idx": 5,
+          "label": "Light leak",
+          "enum": "Light_leak",
+          "id": 3681,
+          "center": 11.0,
+          "n_params": 1
+        },
+        {
+          "idx": 6,
+          "label": "Color Glitch",
+          "enum": "Color_Glitch",
+          "id": 3557,
+          "center": 13.0,
+          "n_params": 1
+        },
+        {
+          "idx": 7,
+          "label": "Mini Zoom",
+          "enum": "Mini_Zoom",
+          "id": 3695,
+          "center": 15.0,
+          "n_params": 2
+        }
+      ]
+    },
+    "filters": {
+      "draft": "TT VectCut Filters",
+      "step": 2.0,
+      "duration": 16.0,
+      "items": [
+        {
+          "idx": 0,
+          "label": "1980",
+          "enum": "_1980",
+          "id": 4297,
+          "center": 1.0
+        },
+        {
+          "idx": 1,
+          "label": "VHS III",
+          "enum": "VHS_III",
+          "id": 4313,
+          "center": 3.0
+        },
+        {
+          "idx": 2,
+          "label": "低保真",
+          "enum": "低保真",
+          "id": 4326,
+          "center": 5.0
+        },
+        {
+          "idx": 3,
+          "label": "富士CC II",
+          "enum": "富士CC_II",
+          "id": 4405,
+          "center": 7.0
+        },
+        {
+          "idx": 4,
+          "label": "冷蓝",
+          "enum": "冷蓝",
+          "id": 4348,
+          "center": 9.0
+        },
+        {
+          "idx": 5,
+          "label": "奶油",
+          "enum": "奶油",
+          "id": 4392,
+          "center": 11.0
+        },
+        {
+          "idx": 6,
+          "label": "小镇",
+          "enum": "小镇",
+          "id": 4413,
+          "center": 13.0
+        },
+        {
+          "idx": 7,
+          "label": "仲夏绿光",
+          "enum": "仲夏绿光",
+          "id": 4324,
+          "center": 15.0
+        }
+      ]
+    }
+  }
+}

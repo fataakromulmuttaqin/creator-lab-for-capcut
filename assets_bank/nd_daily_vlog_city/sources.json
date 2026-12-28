@@ -1,0 +1,75 @@
+[
+  {
+    "slot": 0,
+    "status": "ok",
+    "id": "19332990",
+    "url": "https://videos.pexels.com/video-files/19332990/19332990-hd_1080_1920_50fps.mp4",
+    "bytes": 3886204,
+    "page": "https://www.pexels.com/video/new-york-streets-19332990/"
+  },
+  {
+    "slot": 1,
+    "status": "ok",
+    "id": "17634301",
+    "url": "https://videos.pexels.com/video-files/17634301/17634301-uhd_1440_2560_30fps.mp4",
+    "bytes": 4376205,
+    "page": "https://www.pexels.com/video/a-cup-of-coffee-on-a-table-with-a-shadow-of-a-person-17634301/",
+    "note": "hd_1080_1920 file was really 720x1280; replaced with uhd_1440_2560"
+  },
+  {
+    "slot": 2,
+    "status": "ok",
+    "id": "19057954",
+    "url": "https://videos.pexels.com/video-files/19057954/19057954-hd_1080_1920_30fps.mp4",
+    "bytes": 11648549,
+    "page": "https://www.pexels.com/video/a-view-of-the-city-from-a-window-19057954/"
+  },
+  {
+    "slot": 3,
+    "status": "ok",
+    "id": "10531835",
+    "url": "https://videos.pexels.com/video-files/10531835/10531835-hd_1080_1920_30fps.mp4",
+    "bytes": 5657471,
+    "page": "https://www.pexels.com/video/people-walking-on-cicek-pasaji-in-istanbul-10531835/"
+  },
+  {
+    "slot": 4,
+    "status": "ok",
+    "id": "16614150",
+    "url": "https://videos.pexels.com/video-files/16614150/16614150-hd_1080_1920_30fps.mp4",
+    "bytes": 3954882,
+    "page": "https://www.pexels.com/video/a-person-reading-a-book-with-a-cup-of-coffee-16614150/"
+  },
+  {
+    "slot": 5,
+    "status": "ok",
+    "id": "16371037",
+    "url": "https://videos.pexels.com/video-files/16371037/16371037-hd_1080_1920_60fps.mp4",
+    "bytes": 5491543,
+    "page": "https://www.pexels.com/video/the-sun-is-setting-over-a-building-with-the-words-the-sun-is-setting-over-the-city-16371037/"
+  },
+  {
+    "slot": 6,
+    "status": "ok",
+    "id": "20013742",
+    "url": "https://videos.pexels.com/video-files/20013742/20013742-hd_1080_1920_30fps.mp4",
+    "bytes": 23024693,
+    "page": "https://www.pexels.com/video/ankara-manzarasi-20013742/"
+  },
+  {
+    "slot": 7,
+    "status": "ok",
+    "id": "17303434",
+    "url": "https://videos.pexels.com/video-files/17303434/17303434-hd_1080_1920_30fps.mp4",
+    "bytes": 13866332,
+    "page": "https://www.pexels.com/video/a-city-street-at-night-with-cars-and-buildings-17303434/"
+  },
+  {
+    "slot": 8,
+    "status": "ok",
+    "id": "13249112",
+    "url": "https://videos.pexels.com/video-files/13249112/13249112-hd_1080_1920_30fps.mp4",
+    "bytes": 31816680,
+    "page": "https://www.pexels.com/video/driving-on-road-at-sunset-13249112/"
+  }
+]

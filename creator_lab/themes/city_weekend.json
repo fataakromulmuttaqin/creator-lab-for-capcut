@@ -1,0 +1,54 @@
+{
+  "id": "city_weekend",
+  "nama": "City Weekend",
+  "mood": "cool",
+  "bpm_default": 109.1,
+  "duration_beats": 32,
+  "slot_detik_default": 4.0,
+  "slots": [
+    {
+      "role": "fullscreen",
+      "count": 4,
+      "beats": 8
+    }
+  ],
+  "media": {
+    "accept": [
+      "photo",
+      "video"
+    ],
+    "prefer": "video"
+  },
+  "ordering": "energy_arc",
+  "cover": {
+    "role": "fullscreen",
+    "title_font": "BebasNeue"
+  },
+  "text": {
+    "title": "CITY WEEKEND",
+    "fields": [
+      "title",
+      "subtitle"
+    ]
+  },
+  "l2_prompts": {
+    "positive": [
+      "city skyline night",
+      "neon street",
+      "urban architecture",
+      "weekend city walk",
+      "skyline sunset"
+    ],
+    "negative": [
+      "screenshot of text",
+      "meme",
+      "document",
+      "rural field"
+    ]
+  },
+  "musik": {
+    "judul": "Happy Daily Vlog Traveling Folk Indie Acoustic Inspiring",
+    "music_id": "7377879412664240140"
+  },
+  "min_total": 4
+}

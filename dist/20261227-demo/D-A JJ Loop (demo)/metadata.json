@@ -1,0 +1,25 @@
+{
+  "pattern_key": "d_jj_loop",
+  "pattern": "Jedag-Jedug Foto (JJ Loop)",
+  "market": "domestic",
+  "draft_name": "D-A JJ Loop (demo)",
+  "draft_folder": "C:\\Users\\asus_\\AppData\\Local\\CapCut\\User Data\\Projects\\com.lveditor.draft\\D-A JJ Loop (demo)",
+  "template_title": "JJ LOOP",
+  "caption": "Creator Lab for CapCutte jedag-jedug 2 foto, beat punch + mirror + filter gonta-ganti.",
+  "hashtags": [
+    "#jedagjedug",
+    "#jj",
+    "#capcuttemplate",
+    "#jjloop",
+    "#fyp"
+  ],
+  "duration_seconds": 12.0,
+  "slots": 2,
+  "files": [
+    "cover.jpg",
+    "draft_content.json",
+    "draft_meta_info.json",
+    "metadata.json",
+    "README.md"
+  ]
+}

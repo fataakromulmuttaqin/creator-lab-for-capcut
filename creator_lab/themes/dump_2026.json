@@ -1,0 +1,65 @@
+{
+  "id": "dump_2026",
+  "nama": "2026 DUMP",
+  "mood": "warm",
+  "bpm_default": 109.1,
+  "duration_beats": 32,
+  "slot_detik_default": 4.0,
+  "slots": [
+    {
+      "role": "band",
+      "count": 1,
+      "beats": 8
+    },
+    {
+      "role": "grid_tile",
+      "count": 9,
+      "beats": 1
+    },
+    {
+      "role": "fullscreen",
+      "count": 4,
+      "beats": 4
+    }
+  ],
+  "media": {
+    "accept": [
+      "photo",
+      "video"
+    ],
+    "prefer": "photo"
+  },
+  "ordering": "chronology",
+  "cover": {
+    "role": "band",
+    "title_font": "Anton"
+  },
+  "text": {
+    "title": "2026 DUMP",
+    "fields": [
+      "title",
+      "year",
+      "credit"
+    ]
+  },
+  "l2_prompts": {
+    "positive": [
+      "year recap collage",
+      "friends celebration",
+      "fireworks",
+      "travel moments",
+      "party lights"
+    ],
+    "negative": [
+      "screenshot of text",
+      "meme",
+      "receipt",
+      "document"
+    ]
+  },
+  "musik": {
+    "judul": "Happy Daily Vlog Traveling Folk Indie Acoustic Inspiring",
+    "music_id": "7377879412664240140"
+  },
+  "min_total": 14
+}

@@ -1,0 +1,33 @@
+{
+  "draft": "ND-G Travel Dump 2026 (SHOWCASE 2)",
+  "duration": 24.43,
+  "grid_end": 6.96,
+  "music": "Happy Daily Vlog Traveling Folk Indie Acoustic Inspiring - ActualVibe (CapCut library, music_id 7377879412664240140)",
+  "bpm": 109.09,
+  "bars": "grid 0-6.96 (3 bar), fullscreen 6.96-24.43 (8 bar, 20 foto)",
+  "techniques": [
+    "Travel Dump Grid hook",
+    "beat-synced photo cuts",
+    "impact shake",
+    "zoom punch",
+    "whip pan + Woosh",
+    "Film Frame + Light leak (VectCut)",
+    "Pacifico closing text",
+    "filter 温柔 15%"
+  ],
+  "export": {
+    "file": "output/TRAVEL_DUMP_2026_SHOWCASE2.mp4",
+    "source": "C:\\Users\\asus_\\AppData\\Local\\CapCut\\Videos\\ND-G Travel Dump 2026 (SHOWCASE 2).mp4",
+    "resolution": "1080x1920",
+    "fps": 30,
+    "codec": "H.264 + AAC 44.1kHz stereo",
+    "duration_sec": 24.45,
+    "size_bytes": 31662998,
+    "bitrate_bps": 10360000,
+    "mean_volume_db": -13.1,
+    "max_volume_db": -1.1,
+    "watermark": "none (checked pojok kiri bawah + 2 dtk terakhir)",
+    "qa_sheet": "evidence/23_showcase2_qa.jpg",
+    "frames_sheet": "evidence/24_showcase2_frames.jpg"
+  }
+}

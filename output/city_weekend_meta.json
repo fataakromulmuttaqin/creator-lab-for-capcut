@@ -1,0 +1,37 @@
+{
+  "draft": "ND-J City Weekend",
+  "duration": 24.43,
+  "music": "Happy Daily Vlog Traveling Folk Indie Acoustic Inspiring - ActualVibe (CapCut library, 109,1 BPM)",
+  "footage_dir": "C:\\Project Fata\\telegram-download-ps-agency\\telegram-download-ps-agency\\video-ps-agency",
+  "footage_bank": "assets_bank/nd_weekend_newyork (slot_00..09, 720x1280)",
+  "techniques": [
+    "4-panel grid zoom-through opening",
+    "split-screen duet",
+    "PIP inset pop",
+    "2x2 grid reprise",
+    "whip pan + Woosh",
+    "impact shake",
+    "zoom punch",
+    "rapid 1-beat cuts",
+    "White Flash x2",
+    "Grain + 冷蓝 16%",
+    "beat-sync 109,1 BPM",
+    "cover 4-panel + judul"
+  ],
+  "export": {
+    "file": "output/CITY_WEEKEND_NDJ.mp4",
+    "source": "C:\\Users\\asus_\\AppData\\Local\\CapCut\\Videos\\ND-J City Weekend.mp4",
+    "resolution": "1080x1920",
+    "fps": 30,
+    "duration_sec": 24.45,
+    "size_bytes": 30881823,
+    "bitrate_bps": 10104000,
+    "mean_volume_db": -13.1,
+    "max_volume_db": -1.1,
+    "cover": "output/CITY_WEEKEND_NDJ_cover.jpg",
+    "qa_sheet": "evidence/29_cityweekend_qa.jpg",
+    "frames_sheet": "evidence/30_cityweekend_frames.jpg",
+    "draft": "ND-J City Weekend",
+    "cover_in_draft": "draft_cover.jpg (4-panel + CITY WEEKEND / NEW YORK)"
+  }
+}

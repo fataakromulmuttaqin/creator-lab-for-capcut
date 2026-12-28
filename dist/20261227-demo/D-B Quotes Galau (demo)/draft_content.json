@@ -1,0 +1,1411 @@
+{
+    "canvas_config": {
+        "width": 1080,
+        "height": 1920,
+        "ratio": "original",
+        "background": null
+    },
+    "color_space": -1,
+    "config": {
+        "video_mute": false,
+        "record_audio_last_index": 1,
+        "extract_audio_last_index": 1,
+        "original_sound_last_index": 1,
+        "subtitle_recognition_id": "",
+        "subtitle_taskinfo": [],
+        "lyrics_recognition_id": "",
+        "lyrics_taskinfo": [],
+        "subtitle_sync": true,
+        "lyrics_sync": true,
+        "voice_change_sync": false,
+        "sticker_max_index": 1,
+        "adjust_max_index": 1,
+        "material_save_mode": 0,
+        "export_range": null,
+        "maintrack_adsorb": true,
+        "combination_max_index": 1,
+        "attachment_info": [],
+        "zoom_info_params": null,
+        "system_font_list": [],
+        "multi_language_mode": "none",
+        "multi_language_main": "none",
+        "multi_language_current": "none",
+        "multi_language_list": [],
+        "subtitle_keywords_config": null,
+        "use_float_render": false,
+        "hdr_vivid": false
+    },
+    "cover": null,
+    "create_time": 0,
+    "draft_type": "video",
+    "duration": 15000000,
+    "extra_info": null,
+    "fps": 30,
+    "free_render_index_mode_on": false,
+    "function_assistant_info": {
+        "smart_rec_applied": false,
+        "fixed_rec_applied": false,
+        "auto_adjust": false,
+        "auto_adjust_segid_list": [],
+        "color_correction": false,
+        "color_correction_segid_list": [],
+        "enhance_quality": false,
+        "smooth_slow_motion": false,
+        "deflicker_segid_list": [],
+        "video_noise_segid_list": [],
+        "enhance_quality_segid_list": [],
+        "smart_segid_list": [],
+        "retouch": false,
+        "retouch_segid_list": [],
+        "enhande_voice": false,
+        "enhance_voice_segid_list": [],
+        "audio_noise_segid_list": [],
+        "auto_caption": false,
+        "auto_caption_segid_list": [],
+        "auto_caption_template_id": "",
+        "caption_opt": false,
+        "caption_opt_segid_list": [],
+        "eye_correction": false,
+        "eye_correction_segid_list": [],
+        "normalize_loudness": false,
+        "normalize_loudness_segid_list": [],
+        "normalize_loudness_audio_denoise_segid_list": [],
+        "auto_adjust_fixed": false,
+        "auto_adjust_fixed_value": 50.0,
+        "color_correction_fixed": false,
+        "color_correction_fixed_value": 50.0,
+        "normalize_loudness_fixed": false,
+        "enhande_voice_fixed": false,
+        "retouch_fixed": false,
+        "enhance_quality_fixed": false,
+        "smooth_slow_motion_fixed": false,
+        "fps": {
+            "num": 0,
+            "den": 1
+        }
+    },
+    "group_container": null,
+    "id": "821A4172-F73B-4373-9EB7-1F6EEEA19385",
+    "is_drop_frame_timecode": false,
+    "keyframe_graph_list": [],
+    "keyframes": {
+        "adjusts": [],
+        "audios": [],
+        "effects": [],
+        "filters": [],
+        "handwrites": [],
+        "stickers": [],
+        "texts": [],
+        "videos": []
+    },
+    "last_modified_platform": {
+        "os": "windows",
+        "app_id": 359289,
+        "app_version": "10.1.0",
+        "app_source": "cc"
+    },
+    "lyrics_effects": [],
+    "materials": {
+        "ai_generate_holders": [],
+        "ai_text_effects": [],
+        "ai_translates": [],
+        "audio_balances": [],
+        "audio_effects": [],
+        "audio_fades": [],
+        "audio_pannings": [],
+        "audio_pitch_shifts": [],
+        "audio_track_indexes": [],
+        "audios": [],
+        "beats": [],
+        "canvases": [],
+        "chromas": [],
+        "common_mask": [],
+        "color_curves": [],
+        "digital_human_model_dressing": [],
+        "digital_humans": [],
+        "drafts": [],
+        "effects": [
+            {
+                "adjust_params": [],
+                "algorithm_artifact_path": "",
+                "apply_target_type": 0,
+                "bloom_params": null,
+                "category_id": "",
+                "category_name": "",
+                "color_match_info": {
+                    "source_feature_path": "",
+                    "target_feature_path": "",
+                    "target_image_path": ""
+                },
+                "effect_id": "7145435225860870657",
+                "enable_skin_tone_correction": false,
+                "exclusion_group": [],
+                "face_adjust_params": [],
+                "formula_id": "",
+                "id": "798009a79b564f5da9b0be301f756b26",
+                "intensity_key": "",
+                "multi_language_current": "",
+                "name": "冷蓝",
+                "panel_id": "",
+                "platform": "all",
+                "resource_id": "7145435225860870657",
+                "source_platform": 1,
+                "sub_type": "none",
+                "time_range": null,
+                "type": "filter",
+                "value": 0.35,
+                "version": ""
+            }
+        ],
+        "flowers": [],
+        "green_screens": [],
+        "handwrites": [],
+        "hsl": [],
+        "hsl_curves": [],
+        "images": [],
+        "log_color_wheels": [],
+        "loudnesses": [],
+        "manual_beautys": [],
+        "manual_deformations": [],
+        "masks": [],
+        "material_animations": [
+            {
+                "id": "ac6c30486b4f443299dac1d270ef9e19",
+                "type": "sticker_animation",
+                "multi_language_current": "none",
+                "animations": [
+                    {
+                        "anim_adjust_params": null,
+                        "platform": "all",
+                        "panel": "",
+                        "material_type": "sticker",
+                        "name": "渐显",
+                        "id": "6724916044072227332",
+                        "type": "in",
+                        "resource_id": "6724916044072227332",
+                        "start": 0,
+                        "duration": 400000
+                    },
+                    {
+                        "anim_adjust_params": null,
+                        "platform": "all",
+                        "panel": "",
+                        "material_type": "sticker",
+                        "name": "渐隐",
+                        "id": "6724919382104871427",
+                        "type": "out",
+                        "resource_id": "6724919382104871427",
+                        "start": 2500000,
+                        "duration": 250000
+                    }
+                ]
+            },
+            {
+                "id": "ed7f84e2418a411ea0345b1aae201a77",
+                "type": "sticker_animation",
+                "multi_language_current": "none",
+                "animations": [
+                    {
+                        "anim_adjust_params": null,
+                        "platform": "all",
+                        "panel": "",
+                        "material_type": "sticker",
+                        "name": "渐显",
+                        "id": "6724916044072227332",
+                        "type": "in",
+                        "resource_id": "6724916044072227332",
+                        "start": 0,
+                        "duration": 400000
+                    },
+                    {
+                        "anim_adjust_params": null,
+                        "platform": "all",
+                        "panel": "",
+                        "material_type": "sticker",
+                        "name": "渐隐",
+                        "id": "6724919382104871427",
+                        "type": "out",
+                        "resource_id": "6724919382104871427",
+                        "start": 3550000,
+                        "duration": 250000
+                    }
+                ]
+            },
+            {
+                "id": "c416f7004ce14c1abf82367ff4fcce95",
+                "type": "sticker_animation",
+                "multi_language_current": "none",
+                "animations": [
+                    {
+                        "anim_adjust_params": null,
+                        "platform": "all",
+                        "panel": "",
+                        "material_type": "sticker",
+                        "name": "渐显",
+                        "id": "6724916044072227332",
+                        "type": "in",
+                        "resource_id": "6724916044072227332",
+                        "start": 0,
+                        "duration": 400000
+                    },
+                    {
+                        "anim_adjust_params": null,
+                        "platform": "all",
+                        "panel": "",
+                        "material_type": "sticker",
+                        "name": "渐隐",
+                        "id": "6724919382104871427",
+                        "type": "out",
+                        "resource_id": "6724919382104871427",
+                        "start": 3350000,
+                        "duration": 250000
+                    }
+                ]
+            },
+            {
+                "id": "85f08105b4aa463f89d358ec315b2264",
+                "type": "sticker_animation",
+                "multi_language_current": "none",
+                "animations": [
+                    {
+                        "anim_adjust_params": null,
+                        "platform": "all",
+                        "panel": "",
+                        "material_type": "sticker",
+                        "name": "渐显",
+                        "id": "6724916044072227332",
+                        "type": "in",
+                        "resource_id": "6724916044072227332",
+                        "start": 0,
+                        "duration": 400000
+                    },
+                    {
+                        "anim_adjust_params": null,
+                        "platform": "all",
+                        "panel": "",
+                        "material_type": "sticker",
+                        "name": "渐隐",
+                        "id": "6724919382104871427",
+                        "type": "out",
+                        "resource_id": "6724919382104871427",
+                        "start": 3200000,
+                        "duration": 300000
+                    }
+                ]
+            },
+            {
+                "id": "0a53646cc9c943ee9dce7c1949de2018",
+                "type": "sticker_animation",
+                "multi_language_current": "none",
+                "animations": [
+                    {
+                        "anim_adjust_params": null,
+                        "platform": "all",
+                        "panel": "",
+                        "material_type": "sticker",
+                        "name": "渐显",
+                        "id": "6724916044072227332",
+                        "type": "in",
+                        "resource_id": "6724916044072227332",
+                        "start": 0,
+                        "duration": 400000
+                    },
+                    {
+                        "anim_adjust_params": null,
+                        "platform": "all",
+                        "panel": "",
+                        "material_type": "sticker",
+                        "name": "渐隐",
+                        "id": "6724919382104871427",
+                        "type": "out",
+                        "resource_id": "6724919382104871427",
+                        "start": 3100000,
+                        "duration": 300000
+                    }
+                ]
+            }
+        ],
+        "material_colors": [],
+        "multi_language_refs": [],
+        "placeholder_infos": [],
+        "placeholders": [],
+        "plugin_effects": [],
+        "primary_color_wheels": [],
+        "realtime_denoises": [],
+        "shapes": [],
+        "smart_crops": [],
+        "smart_relights": [],
+        "sound_channel_mappings": [],
+        "speeds": [
+            {
+                "curve_speed": null,
+                "id": "73c8f1bcbc0b4ba3a751656b3b970d73",
+                "mode": 0,
+                "speed": 1.0,
+                "type": "speed"
+            },
+            {
+                "curve_speed": null,
+                "id": "17051d227cd146878fd573a910d5172f",
+                "mode": 0,
+                "speed": 1.0,
+                "type": "speed"
+            },
+            {
+                "curve_speed": null,
+                "id": "15dcce7c289440499f0c6f116d508564",
+                "mode": 0,
+                "speed": 1.0,
+                "type": "speed"
+            },
+            {
+                "curve_speed": null,
+                "id": "9cf163376699485f87f29a7f914796c6",
+                "mode": 0,
+                "speed": 1.0,
+                "type": "speed"
+            }
+        ],
+        "stickers": [],
+        "tail_leaders": [],
+        "text_templates": [],
+        "texts": [
+            {
+                "id": "23fc9dbf7e204bd49e41e2cceaa5a31c",
+                "content": "{\"styles\": [{\"fill\": {\"alpha\": 1.0, \"content\": {\"render_type\": \"solid\", \"solid\": {\"alpha\": 1.0, \"color\": [1.0, 1.0, 1.0]}}}, \"range\": [0, 27], \"size\": 12.5, \"bold\": false, \"italic\": false, \"underline\": false, \"strokes\": [], \"font\": {\"id\": \"7200960247266021889\", \"path\": \"D:\"}, \"shadows\": [{\"diffuse\": 0.023333333333333334, \"alpha\": 0.45, \"distance\": 2.0, \"content\": {\"solid\": {\"color\": [0.0, 0.0, 0.0]}}, \"angle\": -90.0}]}], \"text\": \"kadang yang paling capek...\"}",
+                "typesetting": 0,
+                "alignment": 1,
+                "letter_spacing": 0.0,
+                "line_spacing": 0.02,
+                "line_feed": 1,
+                "line_max_width": 0.86,
+                "force_apply_line_max_width": false,
+                "check_flag": 39,
+                "type": "text",
+                "global_alpha": 1.0
+            },
+            {
+                "id": "a85af14179ab4d8fa5b78c2e858fa37a",
+                "content": "{\"styles\": [{\"fill\": {\"alpha\": 1.0, \"content\": {\"render_type\": \"solid\", \"solid\": {\"alpha\": 1.0, \"color\": [1.0, 1.0, 1.0]}}}, \"range\": [0, 32], \"size\": 14.5, \"bold\": false, \"italic\": false, \"underline\": false, \"strokes\": [], \"font\": {\"id\": \"7200960247266021889\", \"path\": \"D:\"}, \"shadows\": [{\"diffuse\": 0.023333333333333334, \"alpha\": 0.45, \"distance\": 2.0, \"content\": {\"solid\": {\"color\": [0.0, 0.0, 0.0]}}, \"angle\": -90.0}]}], \"text\": \"bukan badannya,\\ntapi pikirannya.\"}",
+                "typesetting": 0,
+                "alignment": 1,
+                "letter_spacing": 0.0,
+                "line_spacing": 0.02,
+                "line_feed": 1,
+                "line_max_width": 0.86,
+                "force_apply_line_max_width": false,
+                "check_flag": 39,
+                "type": "text",
+                "global_alpha": 1.0
+            },
+            {
+                "id": "5b9a136921bb4fd9893d94df23676d3a",
+                "content": "{\"styles\": [{\"fill\": {\"alpha\": 1.0, \"content\": {\"render_type\": \"solid\", \"solid\": {\"alpha\": 1.0, \"color\": [1.0, 1.0, 1.0]}}}, \"range\": [0, 43], \"size\": 13.2, \"bold\": false, \"italic\": false, \"underline\": false, \"strokes\": [], \"font\": {\"id\": \"7312373689708712449\", \"path\": \"D:\"}, \"shadows\": [{\"diffuse\": 0.023333333333333334, \"alpha\": 0.45, \"distance\": 2.0, \"content\": {\"solid\": {\"color\": [0.0, 0.0, 0.0]}}, \"angle\": -90.0}]}], \"text\": \"POV: kamu tetap senyum\\ndi depan semua orang\"}",
+                "typesetting": 0,
+                "alignment": 1,
+                "letter_spacing": 0.0,
+                "line_spacing": 0.02,
+                "line_feed": 1,
+                "line_max_width": 0.86,
+                "force_apply_line_max_width": false,
+                "check_flag": 39,
+                "type": "text",
+                "global_alpha": 1.0
+            },
+            {
+                "id": "255e39ac79de4a9eab5263ac67e46f3b",
+                "content": "{\"styles\": [{\"fill\": {\"alpha\": 1.0, \"content\": {\"render_type\": \"solid\", \"solid\": {\"alpha\": 1.0, \"color\": [1.0, 1.0, 1.0]}}}, \"range\": [0, 32], \"size\": 14.5, \"bold\": false, \"italic\": false, \"underline\": false, \"strokes\": [], \"font\": {\"id\": \"7200960247266021889\", \"path\": \"D:\"}, \"shadows\": [{\"diffuse\": 0.023333333333333334, \"alpha\": 0.45, \"distance\": 2.0, \"content\": {\"solid\": {\"color\": [0.0, 0.0, 0.0]}}, \"angle\": -90.0}]}], \"text\": \"semangat ya,\\nkamu nggak sendiri.\"}",
+                "typesetting": 0,
+                "alignment": 1,
+                "letter_spacing": 0.0,
+                "line_spacing": 0.02,
+                "line_feed": 1,
+                "line_max_width": 0.86,
+                "force_apply_line_max_width": false,
+                "check_flag": 39,
+                "type": "text",
+                "global_alpha": 1.0
+            },
+            {
+                "id": "6b56dcf21a7b4d96af522f48aad79e7b",
+                "content": "{\"styles\": [{\"fill\": {\"alpha\": 1.0, \"content\": {\"render_type\": \"solid\", \"solid\": {\"alpha\": 1.0, \"color\": [0.96, 0.94, 0.9]}}}, \"range\": [0, 9], \"size\": 8.5, \"bold\": false, \"italic\": false, \"underline\": false, \"strokes\": [], \"font\": {\"id\": \"7415664293070343429\", \"path\": \"D:\"}, \"shadows\": [{\"diffuse\": 0.016666666666666666, \"alpha\": 0.5, \"distance\": 1.5, \"content\": {\"solid\": {\"color\": [0.0, 0.0, 0.0]}}, \"angle\": -90.0}]}], \"text\": \"@username\"}",
+                "typesetting": 0,
+                "alignment": 1,
+                "letter_spacing": 0.0,
+                "line_spacing": 0.02,
+                "line_feed": 1,
+                "line_max_width": 0.86,
+                "force_apply_line_max_width": false,
+                "check_flag": 39,
+                "type": "text",
+                "global_alpha": 1.0
+            }
+        ],
+        "time_marks": [],
+        "transitions": [
+            {
+                "category_id": "",
+                "category_name": "",
+                "duration": 400000.0,
+                "effect_id": "6724845717472416269",
+                "id": "75353a2cd963484d9ce0e31f518b678e",
+                "is_overlap": true,
+                "name": "叠化",
+                "platform": "all",
+                "resource_id": "6724845717472416269",
+                "type": "transition"
+            },
+            {
+                "category_id": "",
+                "category_name": "",
+                "duration": 400000.0,
+                "effect_id": "6724845717472416269",
+                "id": "543032d5e5ff4a5095db13b9807ca511",
+                "is_overlap": true,
+                "name": "叠化",
+                "platform": "all",
+                "resource_id": "6724845717472416269",
+                "type": "transition"
+            },
+            {
+                "category_id": "",
+                "category_name": "",
+                "duration": 400000.0,
+                "effect_id": "6724845717472416269",
+                "id": "5c11ba90de00484fa21a92e24912f478",
+                "is_overlap": true,
+                "name": "叠化",
+                "platform": "all",
+                "resource_id": "6724845717472416269",
+                "type": "transition"
+            }
+        ],
+        "video_effects": [],
+        "video_radius": [],
+        "video_shadows": [],
+        "video_strokes": [],
+        "video_trackings": [],
+        "videos": [
+            {
+                "audio_fade": null,
+                "category_id": "",
+                "category_name": "local",
+                "check_flag": 63487,
+                "crop": {
+                    "upper_left_x": 0.0,
+                    "upper_left_y": 0.0,
+                    "upper_right_x": 1.0,
+                    "upper_right_y": 0.0,
+                    "lower_left_x": 0.0,
+                    "lower_left_y": 1.0,
+                    "lower_right_x": 1.0,
+                    "lower_right_y": 1.0
+                },
+                "crop_ratio": "free",
+                "crop_scale": 1.0,
+                "duration": 10800000000,
+                "height": 1920,
+                "id": "96192041d64e413a864bbf30346a0698",
+                "local_material_id": "",
+                "material_id": "96192041d64e413a864bbf30346a0698",
+                "material_name": "rain_00_dd37ff3d.png",
+                "media_path": "",
+                "path": "C:\\Project Fata\\Capcut Creator\\assets_bank\\_placeholders\\rain_00_dd37ff3d.png",
+                "type": "photo",
+                "width": 1080
+            },
+            {
+                "audio_fade": null,
+                "category_id": "",
+                "category_name": "local",
+                "check_flag": 63487,
+                "crop": {
+                    "upper_left_x": 0.0,
+                    "upper_left_y": 0.0,
+                    "upper_right_x": 1.0,
+                    "upper_right_y": 0.0,
+                    "lower_left_x": 0.0,
+                    "lower_left_y": 1.0,
+                    "lower_right_x": 1.0,
+                    "lower_right_y": 1.0
+                },
+                "crop_ratio": "free",
+                "crop_scale": 1.0,
+                "duration": 10800000000,
+                "height": 1920,
+                "id": "0820d49f974e4970ba24c16802da5502",
+                "local_material_id": "",
+                "material_id": "0820d49f974e4970ba24c16802da5502",
+                "material_name": "night_street_01_b2c731c3.png",
+                "media_path": "",
+                "path": "C:\\Project Fata\\Capcut Creator\\assets_bank\\_placeholders\\night_street_01_b2c731c3.png",
+                "type": "photo",
+                "width": 1080
+            },
+            {
+                "audio_fade": null,
+                "category_id": "",
+                "category_name": "local",
+                "check_flag": 63487,
+                "crop": {
+                    "upper_left_x": 0.0,
+                    "upper_left_y": 0.0,
+                    "upper_right_x": 1.0,
+                    "upper_right_y": 0.0,
+                    "lower_left_x": 0.0,
+                    "lower_left_y": 1.0,
+                    "lower_right_x": 1.0,
+                    "lower_right_y": 1.0
+                },
+                "crop_ratio": "free",
+                "crop_scale": 1.0,
+                "duration": 10800000000,
+                "height": 1920,
+                "id": "7929f1844e0d4c76b01e9fc8a41b836d",
+                "local_material_id": "",
+                "material_id": "7929f1844e0d4c76b01e9fc8a41b836d",
+                "material_name": "dark_room_02_6d33438a.png",
+                "media_path": "",
+                "path": "C:\\Project Fata\\Capcut Creator\\assets_bank\\_placeholders\\dark_room_02_6d33438a.png",
+                "type": "photo",
+                "width": 1080
+            },
+            {
+                "audio_fade": null,
+                "category_id": "",
+                "category_name": "local",
+                "check_flag": 63487,
+                "crop": {
+                    "upper_left_x": 0.0,
+                    "upper_left_y": 0.0,
+                    "upper_right_x": 1.0,
+                    "upper_right_y": 0.0,
+                    "lower_left_x": 0.0,
+                    "lower_left_y": 1.0,
+                    "lower_right_x": 1.0,
+                    "lower_right_y": 1.0
+                },
+                "crop_ratio": "free",
+                "crop_scale": 1.0,
+                "duration": 10800000000,
+                "height": 1920,
+                "id": "ca62d698f4b6417d8e0030c12437e3e5",
+                "local_material_id": "",
+                "material_id": "ca62d698f4b6417d8e0030c12437e3e5",
+                "material_name": "rain_00_dd37ff3d.png",
+                "media_path": "",
+                "path": "C:\\Project Fata\\Capcut Creator\\assets_bank\\_placeholders\\rain_00_dd37ff3d.png",
+                "type": "photo",
+                "width": 1080
+            }
+        ],
+        "vocal_beautifys": [],
+        "vocal_separations": []
+    },
+    "mixed_track_mode_on": false,
+    "mutable_config": null,
+    "name": "",
+    "new_version": "199.0.0",
+    "path": "",
+    "platform": {
+        "os": "windows",
+        "app_id": 359289,
+        "app_version": "10.1.0",
+        "app_source": "cc"
+    },
+    "relationships": [],
+    "render_index_track_mode_on": false,
+    "retouch_cover": null,
+    "smart_ads_info": {
+        "page_from": "",
+        "routine": "",
+        "draft_url": ""
+    },
+    "source": "default",
+    "static_cover_image_path": "",
+    "time_marks": null,
+    "tracks": [
+        {
+            "attribute": 0,
+            "flag": 0,
+            "id": "c8b4e87e0be5409db5fe20c2a340ffd1",
+            "is_default_name": false,
+            "name": "main",
+            "segments": [
+                {
+                    "enable_adjust": true,
+                    "enable_color_correct_adjust": false,
+                    "enable_color_curves": true,
+                    "enable_color_match_adjust": false,
+                    "enable_color_wheels": true,
+                    "enable_lut": true,
+                    "enable_smart_color_adjust": false,
+                    "last_nonzero_volume": 1.0,
+                    "reverse": false,
+                    "track_attribute": 0,
+                    "track_render_index": 0,
+                    "visible": true,
+                    "id": "e98ba81c121e401a80af71815fba0bb7",
+                    "material_id": "96192041d64e413a864bbf30346a0698",
+                    "target_timerange": {
+                        "start": 0,
+                        "duration": 3000000
+                    },
+                    "common_keyframes": [
+                        {
+                            "id": "166a1de6f40d40d2a888d3c3865ddfbf",
+                            "keyframe_list": [
+                                {
+                                    "curveType": "Line",
+                                    "graphID": "",
+                                    "left_control": {
+                                        "x": 0.0,
+                                        "y": 0.0
+                                    },
+                                    "right_control": {
+                                        "x": 0.0,
+                                        "y": 0.0
+                                    },
+                                    "id": "5a2566c36ae2428eb032ee424df711c9",
+                                    "time_offset": 0,
+                                    "values": [
+                                        1.0
+                                    ]
+                                },
+                                {
+                                    "curveType": "Line",
+                                    "graphID": "",
+                                    "left_control": {
+                                        "x": 0.0,
+                                        "y": 0.0
+                                    },
+                                    "right_control": {
+                                        "x": 0.0,
+                                        "y": 0.0
+                                    },
+                                    "id": "fca75367ceed4aafa84aaeb3a97a9ef3",
+                                    "time_offset": 3000000,
+                                    "values": [
+                                        1.05
+                                    ]
+                                }
+                            ],
+                            "material_id": "",
+                            "property_type": "KFTypeScaleX"
+                        }
+                    ],
+                    "keyframe_refs": [],
+                    "source_timerange": {
+                        "start": 0,
+                        "duration": 3000000
+                    },
+                    "speed": 1.0,
+                    "volume": 1.0,
+                    "extra_material_refs": [
+                        "73c8f1bcbc0b4ba3a751656b3b970d73",
+                        "75353a2cd963484d9ce0e31f518b678e"
+                    ],
+                    "is_tone_modify": false,
+                    "clip": {
+                        "alpha": 1.0,
+                        "flip": {
+                            "horizontal": false,
+                            "vertical": false
+                        },
+                        "rotation": 0.0,
+                        "scale": {
+                            "x": 1.0,
+                            "y": 1.0
+                        },
+                        "transform": {
+                            "x": 0.0,
+                            "y": 0.0
+                        }
+                    },
+                    "uniform_scale": {
+                        "on": true,
+                        "value": 1.0
+                    },
+                    "hdr_settings": {
+                        "intensity": 1.0,
+                        "mode": 1,
+                        "nits": 1000
+                    },
+                    "render_index": 0
+                },
+                {
+                    "enable_adjust": true,
+                    "enable_color_correct_adjust": false,
+                    "enable_color_curves": true,
+                    "enable_color_match_adjust": false,
+                    "enable_color_wheels": true,
+                    "enable_lut": true,
+                    "enable_smart_color_adjust": false,
+                    "last_nonzero_volume": 1.0,
+                    "reverse": false,
+                    "track_attribute": 0,
+                    "track_render_index": 0,
+                    "visible": true,
+                    "id": "0e2549fe65d54ff49b3893ffa3eaca97",
+                    "material_id": "0820d49f974e4970ba24c16802da5502",
+                    "target_timerange": {
+                        "start": 3000000,
+                        "duration": 4000000
+                    },
+                    "common_keyframes": [
+                        {
+                            "id": "9e5358eca4134075bb32860e3bb16017",
+                            "keyframe_list": [
+                                {
+                                    "curveType": "Line",
+                                    "graphID": "",
+                                    "left_control": {
+                                        "x": 0.0,
+                                        "y": 0.0
+                                    },
+                                    "right_control": {
+                                        "x": 0.0,
+                                        "y": 0.0
+                                    },
+                                    "id": "83835b98ee4f4a0b9b97ca16e38f34b1",
+                                    "time_offset": 0,
+                                    "values": [
+                                        1.0
+                                    ]
+                                },
+                                {
+                                    "curveType": "Line",
+                                    "graphID": "",
+                                    "left_control": {
+                                        "x": 0.0,
+                                        "y": 0.0
+                                    },
+                                    "right_control": {
+                                        "x": 0.0,
+                                        "y": 0.0
+                                    },
+                                    "id": "b3dfad6c4d2249a58d8bca82fcf31c0b",
+                                    "time_offset": 4000000,
+                                    "values": [
+                                        1.06
+                                    ]
+                                }
+                            ],
+                            "material_id": "",
+                            "property_type": "KFTypeScaleX"
+                        }
+                    ],
+                    "keyframe_refs": [],
+                    "source_timerange": {
+                        "start": 0,
+                        "duration": 4000000
+                    },
+                    "speed": 1.0,
+                    "volume": 1.0,
+                    "extra_material_refs": [
+                        "17051d227cd146878fd573a910d5172f",
+                        "543032d5e5ff4a5095db13b9807ca511"
+                    ],
+                    "is_tone_modify": false,
+                    "clip": {
+                        "alpha": 1.0,
+                        "flip": {
+                            "horizontal": false,
+                            "vertical": false
+                        },
+                        "rotation": 0.0,
+                        "scale": {
+                            "x": 1.0,
+                            "y": 1.0
+                        },
+                        "transform": {
+                            "x": 0.0,
+                            "y": 0.0
+                        }
+                    },
+                    "uniform_scale": {
+                        "on": true,
+                        "value": 1.0
+                    },
+                    "hdr_settings": {
+                        "intensity": 1.0,
+                        "mode": 1,
+                        "nits": 1000
+                    },
+                    "render_index": 0
+                },
+                {
+                    "enable_adjust": true,
+                    "enable_color_correct_adjust": false,
+                    "enable_color_curves": true,
+                    "enable_color_match_adjust": false,
+                    "enable_color_wheels": true,
+                    "enable_lut": true,
+                    "enable_smart_color_adjust": false,
+                    "last_nonzero_volume": 1.0,
+                    "reverse": false,
+                    "track_attribute": 0,
+                    "track_render_index": 0,
+                    "visible": true,
+                    "id": "810ee6948d614f5fbbf679a30c14bffa",
+                    "material_id": "7929f1844e0d4c76b01e9fc8a41b836d",
+                    "target_timerange": {
+                        "start": 7000000,
+                        "duration": 4000000
+                    },
+                    "common_keyframes": [
+                        {
+                            "id": "86187ffeed3d4925bf826de9a5d9ce98",
+                            "keyframe_list": [
+                                {
+                                    "curveType": "Line",
+                                    "graphID": "",
+                                    "left_control": {
+                                        "x": 0.0,
+                                        "y": 0.0
+                                    },
+                                    "right_control": {
+                                        "x": 0.0,
+                                        "y": 0.0
+                                    },
+                                    "id": "9612efe852ce42d3a1212513e0c87674",
+                                    "time_offset": 0,
+                                    "values": [
+                                        1.0
+                                    ]
+                                },
+                                {
+                                    "curveType": "Line",
+                                    "graphID": "",
+                                    "left_control": {
+                                        "x": 0.0,
+                                        "y": 0.0
+                                    },
+                                    "right_control": {
+                                        "x": 0.0,
+                                        "y": 0.0
+                                    },
+                                    "id": "cc656e0881194db2af50223451c2cb79",
+                                    "time_offset": 4000000,
+                                    "values": [
+                                        1.05
+                                    ]
+                                }
+                            ],
+                            "material_id": "",
+                            "property_type": "KFTypeScaleX"
+                        }
+                    ],
+                    "keyframe_refs": [],
+                    "source_timerange": {
+                        "start": 0,
+                        "duration": 4000000
+                    },
+                    "speed": 1.0,
+                    "volume": 1.0,
+                    "extra_material_refs": [
+                        "15dcce7c289440499f0c6f116d508564",
+                        "5c11ba90de00484fa21a92e24912f478"
+                    ],
+                    "is_tone_modify": false,
+                    "clip": {
+                        "alpha": 1.0,
+                        "flip": {
+                            "horizontal": false,
+                            "vertical": false
+                        },
+                        "rotation": 0.0,
+                        "scale": {
+                            "x": 1.0,
+                            "y": 1.0
+                        },
+                        "transform": {
+                            "x": 0.0,
+                            "y": 0.0
+                        }
+                    },
+                    "uniform_scale": {
+                        "on": true,
+                        "value": 1.0
+                    },
+                    "hdr_settings": {
+                        "intensity": 1.0,
+                        "mode": 1,
+                        "nits": 1000
+                    },
+                    "render_index": 0
+                },
+                {
+                    "enable_adjust": true,
+                    "enable_color_correct_adjust": false,
+                    "enable_color_curves": true,
+                    "enable_color_match_adjust": false,
+                    "enable_color_wheels": true,
+                    "enable_lut": true,
+                    "enable_smart_color_adjust": false,
+                    "last_nonzero_volume": 1.0,
+                    "reverse": false,
+                    "track_attribute": 0,
+                    "track_render_index": 0,
+                    "visible": true,
+                    "id": "4ddcc033cc2c4fdbb6985ef17b245bb1",
+                    "material_id": "ca62d698f4b6417d8e0030c12437e3e5",
+                    "target_timerange": {
+                        "start": 11000000,
+                        "duration": 4000000
+                    },
+                    "common_keyframes": [
+                        {
+                            "id": "08ed3e3c390748a8b4b9972454907f8b",
+                            "keyframe_list": [
+                                {
+                                    "curveType": "Line",
+                                    "graphID": "",
+                                    "left_control": {
+                                        "x": 0.0,
+                                        "y": 0.0
+                                    },
+                                    "right_control": {
+                                        "x": 0.0,
+                                        "y": 0.0
+                                    },
+                                    "id": "b176349934c4415b9d8cc2a390c06247",
+                                    "time_offset": 0,
+                                    "values": [
+                                        1.05
+                                    ]
+                                },
+                                {
+                                    "curveType": "Line",
+                                    "graphID": "",
+                                    "left_control": {
+                                        "x": 0.0,
+                                        "y": 0.0
+                                    },
+                                    "right_control": {
+                                        "x": 0.0,
+                                        "y": 0.0
+                                    },
+                                    "id": "3b71b92e2247429cafa3e4547b3de662",
+                                    "time_offset": 4000000,
+                                    "values": [
+                                        1.0
+                                    ]
+                                }
+                            ],
+                            "material_id": "",
+                            "property_type": "KFTypeScaleX"
+                        },
+                        {
+                            "id": "f96b1c9ce16b4aa9b970ee8e478bb3a2",
+                            "keyframe_list": [
+                                {
+                                    "curveType": "Line",
+                                    "graphID": "",
+                                    "left_control": {
+                                        "x": 0.0,
+                                        "y": 0.0
+                                    },
+                                    "right_control": {
+                                        "x": 0.0,
+                                        "y": 0.0
+                                    },
+                                    "id": "ee5a84c503b74e138007617685a0976a",
+                                    "time_offset": 0,
+                                    "values": [
+                                        1.0
+                                    ]
+                                },
+                                {
+                                    "curveType": "Line",
+                                    "graphID": "",
+                                    "left_control": {
+                                        "x": 0.0,
+                                        "y": 0.0
+                                    },
+                                    "right_control": {
+                                        "x": 0.0,
+                                        "y": 0.0
+                                    },
+                                    "id": "08fb9c1a377a4deaa2de53336c93369f",
+                                    "time_offset": 3500000,
+                                    "values": [
+                                        1.0
+                                    ]
+                                },
+                                {
+                                    "curveType": "Line",
+                                    "graphID": "",
+                                    "left_control": {
+                                        "x": 0.0,
+                                        "y": 0.0
+                                    },
+                                    "right_control": {
+                                        "x": 0.0,
+                                        "y": 0.0
+                                    },
+                                    "id": "460f450068ff4e39a49ecc1415ed8d38",
+                                    "time_offset": 4000000,
+                                    "values": [
+                                        0.0
+                                    ]
+                                }
+                            ],
+                            "material_id": "",
+                            "property_type": "KFTypeAlpha"
+                        }
+                    ],
+                    "keyframe_refs": [],
+                    "source_timerange": {
+                        "start": 0,
+                        "duration": 4000000
+                    },
+                    "speed": 1.0,
+                    "volume": 1.0,
+                    "extra_material_refs": [
+                        "9cf163376699485f87f29a7f914796c6"
+                    ],
+                    "is_tone_modify": false,
+                    "clip": {
+                        "alpha": 1.0,
+                        "flip": {
+                            "horizontal": false,
+                            "vertical": false
+                        },
+                        "rotation": 0.0,
+                        "scale": {
+                            "x": 1.0,
+                            "y": 1.0
+                        },
+                        "transform": {
+                            "x": 0.0,
+                            "y": 0.0
+                        }
+                    },
+                    "uniform_scale": {
+                        "on": true,
+                        "value": 1.0
+                    },
+                    "hdr_settings": {
+                        "intensity": 1.0,
+                        "mode": 1,
+                        "nits": 1000
+                    },
+                    "render_index": 0
+                }
+            ],
+            "type": "video"
+        },
+        {
+            "attribute": 0,
+            "flag": 0,
+            "id": "e51794b99c594353b1f3ca722823c57e",
+            "is_default_name": false,
+            "name": "grade",
+            "segments": [
+                {
+                    "enable_adjust": true,
+                    "enable_color_correct_adjust": false,
+                    "enable_color_curves": true,
+                    "enable_color_match_adjust": false,
+                    "enable_color_wheels": true,
+                    "enable_lut": true,
+                    "enable_smart_color_adjust": false,
+                    "last_nonzero_volume": 1.0,
+                    "reverse": false,
+                    "track_attribute": 0,
+                    "track_render_index": 0,
+                    "visible": true,
+                    "id": "13fc8e5c616b41a8863b926cfde80219",
+                    "material_id": "798009a79b564f5da9b0be301f756b26",
+                    "target_timerange": {
+                        "start": 0,
+                        "duration": 15000000
+                    },
+                    "common_keyframes": [],
+                    "keyframe_refs": [],
+                    "render_index": 11000
+                }
+            ],
+            "type": "filter"
+        },
+        {
+            "attribute": 0,
+            "flag": 0,
+            "id": "e694759e6e6245d29de3fc375ac91e42",
+            "is_default_name": false,
+            "name": "text",
+            "segments": [
+                {
+                    "enable_adjust": true,
+                    "enable_color_correct_adjust": false,
+                    "enable_color_curves": true,
+                    "enable_color_match_adjust": false,
+                    "enable_color_wheels": true,
+                    "enable_lut": true,
+                    "enable_smart_color_adjust": false,
+                    "last_nonzero_volume": 1.0,
+                    "reverse": false,
+                    "track_attribute": 0,
+                    "track_render_index": 0,
+                    "visible": true,
+                    "id": "c8089ee89bfe4cdcb26f05fac79488b1",
+                    "material_id": "23fc9dbf7e204bd49e41e2cceaa5a31c",
+                    "target_timerange": {
+                        "start": 250000,
+                        "duration": 2750000
+                    },
+                    "common_keyframes": [],
+                    "keyframe_refs": [],
+                    "source_timerange": null,
+                    "speed": 1.0,
+                    "volume": 1.0,
+                    "extra_material_refs": [
+                        "a19d0edc74e749488bb333dfb1756b69",
+                        "ac6c30486b4f443299dac1d270ef9e19"
+                    ],
+                    "clip": {
+                        "alpha": 1.0,
+                        "flip": {
+                            "horizontal": false,
+                            "vertical": false
+                        },
+                        "rotation": 0.0,
+                        "scale": {
+                            "x": 1.0,
+                            "y": 1.0
+                        },
+                        "transform": {
+                            "x": 0.0,
+                            "y": 0.03
+                        }
+                    },
+                    "uniform_scale": {
+                        "on": true,
+                        "value": 1.0
+                    },
+                    "render_index": 15001
+                },
+                {
+                    "enable_adjust": true,
+                    "enable_color_correct_adjust": false,
+                    "enable_color_curves": true,
+                    "enable_color_match_adjust": false,
+                    "enable_color_wheels": true,
+                    "enable_lut": true,
+                    "enable_smart_color_adjust": false,
+                    "last_nonzero_volume": 1.0,
+                    "reverse": false,
+                    "track_attribute": 0,
+                    "track_render_index": 0,
+                    "visible": true,
+                    "id": "1ab4deff6a404ceaa907f0f4b6ff3d69",
+                    "material_id": "a85af14179ab4d8fa5b78c2e858fa37a",
+                    "target_timerange": {
+                        "start": 3200000,
+                        "duration": 3800000
+                    },
+                    "common_keyframes": [],
+                    "keyframe_refs": [],
+                    "source_timerange": null,
+                    "speed": 1.0,
+                    "volume": 1.0,
+                    "extra_material_refs": [
+                        "5928ba19356c4d84ac770cd600cb58e7",
+                        "ed7f84e2418a411ea0345b1aae201a77"
+                    ],
+                    "clip": {
+                        "alpha": 1.0,
+                        "flip": {
+                            "horizontal": false,
+                            "vertical": false
+                        },
+                        "rotation": 0.0,
+                        "scale": {
+                            "x": 1.0,
+                            "y": 1.0
+                        },
+                        "transform": {
+                            "x": 0.0,
+                            "y": 0.03
+                        }
+                    },
+                    "uniform_scale": {
+                        "on": true,
+                        "value": 1.0
+                    },
+                    "render_index": 15001
+                },
+                {
+                    "enable_adjust": true,
+                    "enable_color_correct_adjust": false,
+                    "enable_color_curves": true,
+                    "enable_color_match_adjust": false,
+                    "enable_color_wheels": true,
+                    "enable_lut": true,
+                    "enable_smart_color_adjust": false,
+                    "last_nonzero_volume": 1.0,
+                    "reverse": false,
+                    "track_attribute": 0,
+                    "track_render_index": 0,
+                    "visible": true,
+                    "id": "d7ddcbf31fea43f598d69cf21a16af5f",
+                    "material_id": "5b9a136921bb4fd9893d94df23676d3a",
+                    "target_timerange": {
+                        "start": 7200000,
+                        "duration": 3600000
+                    },
+                    "common_keyframes": [],
+                    "keyframe_refs": [],
+                    "source_timerange": null,
+                    "speed": 1.0,
+                    "volume": 1.0,
+                    "extra_material_refs": [
+                        "714d33003ac749018ea58aebd40ce1cd",
+                        "c416f7004ce14c1abf82367ff4fcce95"
+                    ],
+                    "clip": {
+                        "alpha": 1.0,
+                        "flip": {
+                            "horizontal": false,
+                            "vertical": false
+                        },
+                        "rotation": 0.0,
+                        "scale": {
+                            "x": 1.0,
+                            "y": 1.0
+                        },
+                        "transform": {
+                            "x": 0.0,
+                            "y": 0.02
+                        }
+                    },
+                    "uniform_scale": {
+                        "on": true,
+                        "value": 1.0
+                    },
+                    "render_index": 15001
+                },
+                {
+                    "enable_adjust": true,
+                    "enable_color_correct_adjust": false,
+                    "enable_color_curves": true,
+                    "enable_color_match_adjust": false,
+                    "enable_color_wheels": true,
+                    "enable_lut": true,
+                    "enable_smart_color_adjust": false,
+                    "last_nonzero_volume": 1.0,
+                    "reverse": false,
+                    "track_attribute": 0,
+                    "track_render_index": 0,
+                    "visible": true,
+                    "id": "daddd12460344463b82687f652f41538",
+                    "material_id": "255e39ac79de4a9eab5263ac67e46f3b",
+                    "target_timerange": {
+                        "start": 11200000,
+                        "duration": 3500000
+                    },
+                    "common_keyframes": [],
+                    "keyframe_refs": [],
+                    "source_timerange": null,
+                    "speed": 1.0,
+                    "volume": 1.0,
+                    "extra_material_refs": [
+                        "337892375b3b416ab5da9b6a26f26088",
+                        "85f08105b4aa463f89d358ec315b2264"
+                    ],
+                    "clip": {
+                        "alpha": 1.0,
+                        "flip": {
+                            "horizontal": false,
+                            "vertical": false
+                        },
+                        "rotation": 0.0,
+                        "scale": {
+                            "x": 1.0,
+                            "y": 1.0
+                        },
+                        "transform": {
+                            "x": 0.0,
+                            "y": 0.07
+                        }
+                    },
+                    "uniform_scale": {
+                        "on": true,
+                        "value": 1.0
+                    },
+                    "render_index": 15001
+                }
+            ],
+            "type": "text"
+        },
+        {
+            "attribute": 0,
+            "flag": 0,
+            "id": "e13ae2c91aaa488dac573c903a48191c",
+            "is_default_name": false,
+            "name": "username",
+            "segments": [
+                {
+                    "enable_adjust": true,
+                    "enable_color_correct_adjust": false,
+                    "enable_color_curves": true,
+                    "enable_color_match_adjust": false,
+                    "enable_color_wheels": true,
+                    "enable_lut": true,
+                    "enable_smart_color_adjust": false,
+                    "last_nonzero_volume": 1.0,
+                    "reverse": false,
+                    "track_attribute": 0,
+                    "track_render_index": 0,
+                    "visible": true,
+                    "id": "9a9390e1ed6c42e79dbac41e9a566f5b",
+                    "material_id": "6b56dcf21a7b4d96af522f48aad79e7b",
+                    "target_timerange": {
+                        "start": 11400000,
+                        "duration": 3400000
+                    },
+                    "common_keyframes": [],
+                    "keyframe_refs": [],
+                    "source_timerange": null,
+                    "speed": 1.0,
+                    "volume": 1.0,
+                    "extra_material_refs": [
+                        "bbf8b789a34544cb9572b1a10a09ed7d",
+                        "0a53646cc9c943ee9dce7c1949de2018"
+                    ],
+                    "clip": {
+                        "alpha": 1.0,
+                        "flip": {
+                            "horizontal": false,
+                            "vertical": false
+                        },
+                        "rotation": 0.0,
+                        "scale": {
+                            "x": 1.0,
+                            "y": 1.0
+                        },
+                        "transform": {
+                            "x": 0.0,
+                            "y": -0.3
+                        }
+                    },
+                    "uniform_scale": {
+                        "on": true,
+                        "value": 1.0
+                    },
+                    "render_index": 15002
+                }
+            ],
+            "type": "text"
+        }
+    ],
+    "uneven_animation_template_info": {
+        "composition": "",
+        "content": "",
+        "order": "",
+        "sub_template_info_list": []
+    },
+    "update_time": 0,
+    "version": 360000
+}

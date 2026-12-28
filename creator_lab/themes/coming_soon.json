@@ -1,0 +1,55 @@
+{
+  "id": "coming_soon",
+  "nama": "Coming Soon",
+  "mood": "cool",
+  "bpm_default": 110,
+  "duration_beats": 32,
+  "slot_detik_default": 4.0,
+  "slots": [
+    {
+      "role": "fullscreen",
+      "count": 4,
+      "beats": 4
+    }
+  ],
+  "media": {
+    "accept": [
+      "photo",
+      "video"
+    ],
+    "prefer": "video"
+  },
+  "ordering": "chronology",
+  "cover": {
+    "role": "fullscreen",
+    "title_font": "Anton"
+  },
+  "text": {
+    "title": "COMING SOON",
+    "fields": [
+      "title",
+      "countdown",
+      "subtitle"
+    ]
+  },
+  "l2_prompts": {
+    "positive": [
+      "teaser poster",
+      "dark cinematic",
+      "spotlight stage",
+      "smoke neon",
+      "mysterious silhouette"
+    ],
+    "negative": [
+      "screenshot of text",
+      "meme",
+      "document",
+      "bright bakery"
+    ]
+  },
+  "musik": {
+    "judul": "Cinematic Piano",
+    "music_id": "7448932770816509962"
+  },
+  "min_total": 4
+}

@@ -1,0 +1,50 @@
+[
+  {
+    "slot": 0,
+    "note": "TEASER dark garage",
+    "index": 147,
+    "source_file": "20260102-131626_78902.mp4",
+    "resolution": "720x1280",
+    "duration": 6.68
+  },
+  {
+    "slot": 1,
+    "note": "TEASER 2 bmw dark",
+    "index": 481,
+    "source_file": "20260503-082835_82666.mp4",
+    "resolution": "720x1280",
+    "duration": 11.37
+  },
+  {
+    "slot": 2,
+    "note": "HERO lamborghini",
+    "index": 150,
+    "source_file": "20260102-131627_78905.mp4",
+    "resolution": "720x1280",
+    "duration": 13.18
+  },
+  {
+    "slot": 3,
+    "note": "DETAIL rear",
+    "index": 152,
+    "source_file": "20260102-131627_78907.mp4",
+    "resolution": "720x1280",
+    "duration": 6.68
+  },
+  {
+    "slot": 4,
+    "note": "CLIMAX supercar side",
+    "index": 151,
+    "source_file": "20260102-131627_78906.mp4",
+    "resolution": "720x1280",
+    "duration": 19.69
+  },
+  {
+    "slot": 5,
+    "note": "CLOSING bmw sunset road",
+    "index": 490,
+    "source_file": "20260503-082835_82675.mp4",
+    "resolution": "720x1280",
+    "duration": 10.3
+  }
+]

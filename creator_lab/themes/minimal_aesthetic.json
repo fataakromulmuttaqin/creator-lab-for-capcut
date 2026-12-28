@@ -1,0 +1,54 @@
+{
+  "id": "minimal_aesthetic",
+  "nama": "Minimal Aesthetic",
+  "mood": "warm",
+  "bpm_default": 125,
+  "duration_beats": 32,
+  "slot_detik_default": 4.0,
+  "slots": [
+    {
+      "role": "fullscreen",
+      "count": 4,
+      "beats": 8
+    }
+  ],
+  "media": {
+    "accept": [
+      "photo",
+      "video"
+    ],
+    "prefer": "photo"
+  },
+  "ordering": "energy_arc",
+  "cover": {
+    "role": "fullscreen",
+    "title_font": "PlayfairDisplay_Bold"
+  },
+  "text": {
+    "title": "save the moment",
+    "fields": [
+      "title",
+      "script",
+      "body"
+    ]
+  },
+  "l2_prompts": {
+    "positive": [
+      "minimal aesthetic photo",
+      "cozy cafe interior",
+      "soft natural light",
+      "film photography still life"
+    ],
+    "negative": [
+      "screenshot of text",
+      "meme",
+      "document",
+      "blurry"
+    ]
+  },
+  "musik": {
+    "judul": "Aesthetic Music for Café",
+    "music_id": "7369849943040657409"
+  },
+  "min_total": 4
+}

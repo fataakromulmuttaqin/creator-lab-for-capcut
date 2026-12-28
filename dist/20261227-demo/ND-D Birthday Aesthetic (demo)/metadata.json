@@ -1,0 +1,25 @@
+{
+  "pattern_key": "nd_birthday",
+  "pattern": "Birthday / Recap Aesthetic — Birthday",
+  "market": "non_domestic",
+  "draft_name": "ND-D Birthday Aesthetic (demo)",
+  "draft_folder": "C:\\Users\\asus_\\AppData\\Local\\CapCut\\User Data\\Projects\\com.lveditor.draft\\ND-D Birthday Aesthetic (demo)",
+  "template_title": "HAPPY BIRTHDAY",
+  "caption": "Soft pastel birthday template — tag your best friend.",
+  "hashtags": [
+    "#birthday",
+    "#happybirthday",
+    "#aesthetic",
+    "#birthdaytemplate",
+    "#bestie"
+  ],
+  "duration_seconds": 18.0,
+  "slots": 6,
+  "files": [
+    "cover.jpg",
+    "draft_content.json",
+    "draft_meta_info.json",
+    "metadata.json",
+    "README.md"
+  ]
+}

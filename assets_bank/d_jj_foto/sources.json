@@ -1,0 +1,18 @@
+[
+  {
+    "slot": 0,
+    "note": "FOTO 1 yellow lamborghini",
+    "index": 195,
+    "source_file": "20260124-145141_79498.mp4",
+    "resolution": "720x1280",
+    "duration": 2.03
+  },
+  {
+    "slot": 1,
+    "note": "FOTO 2 nyc street",
+    "index": 500,
+    "source_file": "20260504-030116_82705.mp4",
+    "resolution": "720x1280",
+    "duration": 8.87
+  }
+]

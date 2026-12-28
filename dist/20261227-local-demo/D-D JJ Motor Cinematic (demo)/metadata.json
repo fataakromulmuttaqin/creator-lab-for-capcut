@@ -1,0 +1,25 @@
+{
+  "pattern_key": "d_jj_motor",
+  "pattern": "JJ Motor Cinematic",
+  "market": "domestic",
+  "draft_name": "D-D JJ Motor Cinematic (demo)",
+  "draft_folder": "C:\\Users\\asus_\\AppData\\Local\\CapCut\\User Data\\Projects\\com.lveditor.draft\\D-D JJ Motor Cinematic (demo)",
+  "template_title": "CINEMATIC MOTOR",
+  "caption": "Creator Lab for CapCutte motor cinematic dengan drop jedag-jedug di bagian tengah.",
+  "hashtags": [
+    "#cinematicmotor",
+    "#jj",
+    "#motor",
+    "#bikers",
+    "#fyp"
+  ],
+  "duration_seconds": 15.0,
+  "slots": 6,
+  "files": [
+    "cover.jpg",
+    "draft_content.json",
+    "draft_meta_info.json",
+    "metadata.json",
+    "README.md"
+  ]
+}

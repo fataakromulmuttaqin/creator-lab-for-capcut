@@ -1,0 +1,171 @@
+{
+  "creator_lab": "0.1.0-t1",
+  "dibuat": "2026-12-28T14:40:00",
+  "theme": {
+    "id": "city_weekend",
+    "nama": "City Weekend",
+    "mood": "cool",
+    "ordering": "energy_arc",
+    "bpm_default": 109.1,
+    "slot_detik_default": 4.0
+  },
+  "dir": "assets_bank\\nd_weekend_newyork",
+  "seed": 42,
+  "mode": "L1",
+  "weights": {
+    "theme": 0.0,
+    "tech": 0.6,
+    "div": 0.25,
+    "role": 0.15
+  },
+  "ringkasan": {
+    "file_media": 10,
+    "kandidat_lolos": 10,
+    "ditolak": 0,
+    "skip": 0,
+    "slot_terisi": 4,
+    "slot_dibutuhkan": 4,
+    "waktu_detik": 7.97
+  },
+  "slots": [
+    {
+      "urutan": 1,
+      "slot": 3,
+      "role": "fullscreen",
+      "file": "slot_05.mp4",
+      "tipe": "video",
+      "hash": "8abefca8bce08117160f357e8074883a88b5b804",
+      "resolusi": [
+        720,
+        1280
+      ],
+      "durasi": 9.97,
+      "captured_at": "2026-05-04T03:00:51.000000Z",
+      "skor": {
+        "final": 76.38,
+        "tech": 87.3,
+        "div": 0.434,
+        "role_fit": 0.877,
+        "jitter": 0.677
+      },
+      "metrik": {
+        "sharpness": 1.0,
+        "exposure": 0.9858,
+        "colorfulness": 0.524,
+        "warmth": 0.1862,
+        "motion": 0.261,
+        "faces": 0.0
+      },
+      "alasan": "tech 87.3 (tajam 1.00, eksposur 0.99, warna 0.52, hangat 0.19); diversity 0.43; role-fit 0.88",
+      "best_window": {
+        "start": 0.0,
+        "end": 4.4
+      }
+    },
+    {
+      "urutan": 2,
+      "slot": 2,
+      "role": "fullscreen",
+      "file": "slot_07.mp4",
+      "tipe": "video",
+      "hash": "bf649e800278ca360aa0d714ebf06739ea50e84f",
+      "resolusi": [
+        720,
+        1280
+      ],
+      "durasi": 8.87,
+      "captured_at": "2026-05-04T03:00:52.000000Z",
+      "skor": {
+        "final": 78.59,
+        "tech": 84.27,
+        "div": 0.624,
+        "role_fit": 0.828,
+        "jitter": 0.087
+      },
+      "metrik": {
+        "sharpness": 1.0,
+        "exposure": 0.8516,
+        "colorfulness": 0.4916,
+        "warmth": 0.1037,
+        "motion": 0.4002,
+        "faces": 0.0
+      },
+      "alasan": "tech 84.3 (tajam 1.00, eksposur 0.85, warna 0.49, hangat 0.10); diversity 0.62; role-fit 0.83",
+      "best_window": {
+        "start": 0.74,
+        "end": 5.14
+      }
+    },
+    {
+      "urutan": 3,
+      "slot": 1,
+      "role": "fullscreen",
+      "file": "slot_06.mp4",
+      "tipe": "video",
+      "hash": "8e8d714ab288c05912c05544d377014168cca243",
+      "resolusi": [
+        720,
+        1280
+      ],
+      "durasi": 7.48,
+      "captured_at": "2026-07-31T07:40:26.000000Z",
+      "skor": {
+        "final": 94.55,
+        "tech": 92.72,
+        "div": 1.0,
+        "role_fit": 0.928,
+        "jitter": 0.892
+      },
+      "metrik": {
+        "sharpness": 1.0,
+        "exposure": 0.7983,
+        "colorfulness": 0.9548,
+        "warmth": 0.062,
+        "motion": 0.6447,
+        "faces": 0.0
+      },
+      "alasan": "tech 92.7 (tajam 1.00, eksposur 0.80, warna 0.95, hangat 0.06); diversity 1.00; role-fit 0.93",
+      "best_window": {
+        "start": 0.0,
+        "end": 4.4
+      }
+    },
+    {
+      "urutan": 4,
+      "slot": 4,
+      "role": "fullscreen",
+      "file": "slot_04.mp4",
+      "tipe": "video",
+      "hash": "ed7252ef23940c4498be997843018cc6cc619ba8",
+      "resolusi": [
+        720,
+        1280
+      ],
+      "durasi": 12.03,
+      "captured_at": "2026-08-24T11:28:43.000000Z",
+      "skor": {
+        "final": 68.99,
+        "tech": 81.03,
+        "div": 0.34,
+        "role_fit": 0.792,
+        "jitter": 0.736
+      },
+      "metrik": {
+        "sharpness": 0.9702,
+        "exposure": 0.6732,
+        "colorfulness": 0.6125,
+        "warmth": 0.0842,
+        "motion": 0.5735,
+        "faces": 0.0
+      },
+      "alasan": "tech 81.0 (tajam 0.97, eksposur 0.67, warna 0.61, hangat 0.08); diversity 0.34; role-fit 0.79",
+      "best_window": {
+        "start": 3.01,
+        "end": 7.41
+      }
+    }
+  ],
+  "ditolak": [],
+  "skip": [],
+  "warnings": []
+}

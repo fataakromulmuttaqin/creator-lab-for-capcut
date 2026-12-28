@@ -1,0 +1,55 @@
+{
+  "batch": "20261227-local-demo",
+  "generated_at": "2026-12-27T06:29:13",
+  "capcut_drafts_dir": "C:\\Users\\asus_\\AppData\\Local\\CapCut\\User Data\\Projects\\com.lveditor.draft",
+  "entries": [
+    {
+      "key": "nd_weekend_story",
+      "name": "ND-B Weekend Story (demo)",
+      "market": "non_domestic",
+      "title": "WEEKEND STORY",
+      "draft_dir": "C:\\Users\\asus_\\AppData\\Local\\CapCut\\User Data\\Projects\\com.lveditor.draft\\ND-B Weekend Story (demo)",
+      "bundle_dir": "C:\\Project Fata\\Capcut Creator\\dist\\20261227-local-demo\\ND-B Weekend Story (demo)"
+    },
+    {
+      "key": "nd_coming_soon",
+      "name": "ND-C Coming Soon (demo)",
+      "market": "non_domestic",
+      "title": "COMING SOON",
+      "draft_dir": "C:\\Users\\asus_\\AppData\\Local\\CapCut\\User Data\\Projects\\com.lveditor.draft\\ND-C Coming Soon (demo)",
+      "bundle_dir": "C:\\Project Fata\\Capcut Creator\\dist\\20261227-local-demo\\ND-C Coming Soon (demo)"
+    },
+    {
+      "key": "nd_recap",
+      "name": "ND-E January Recap (demo)",
+      "market": "non_domestic",
+      "title": "JANUARY RECAP",
+      "draft_dir": "C:\\Users\\asus_\\AppData\\Local\\CapCut\\User Data\\Projects\\com.lveditor.draft\\ND-E January Recap (demo)",
+      "bundle_dir": "C:\\Project Fata\\Capcut Creator\\dist\\20261227-local-demo\\ND-E January Recap (demo)"
+    },
+    {
+      "key": "d_jj_loop",
+      "name": "D-A JJ Loop (demo)",
+      "market": "domestic",
+      "title": "JJ LOOP",
+      "draft_dir": "C:\\Users\\asus_\\AppData\\Local\\CapCut\\User Data\\Projects\\com.lveditor.draft\\D-A JJ Loop (demo)",
+      "bundle_dir": "C:\\Project Fata\\Capcut Creator\\dist\\20261227-local-demo\\D-A JJ Loop (demo)"
+    },
+    {
+      "key": "d_quotes",
+      "name": "D-B Quotes Galau (demo)",
+      "market": "domestic",
+      "title": "KATA-KATA HARI INI",
+      "draft_dir": "C:\\Users\\asus_\\AppData\\Local\\CapCut\\User Data\\Projects\\com.lveditor.draft\\D-B Quotes Galau (demo)",
+      "bundle_dir": "C:\\Project Fata\\Capcut Creator\\dist\\20261227-local-demo\\D-B Quotes Galau (demo)"
+    },
+    {
+      "key": "d_jj_motor",
+      "name": "D-D JJ Motor Cinematic (demo)",
+      "market": "domestic",
+      "title": "CINEMATIC MOTOR",
+      "draft_dir": "C:\\Users\\asus_\\AppData\\Local\\CapCut\\User Data\\Projects\\com.lveditor.draft\\D-D JJ Motor Cinematic (demo)",
+      "bundle_dir": "C:\\Project Fata\\Capcut Creator\\dist\\20261227-local-demo\\D-D JJ Motor Cinematic (demo)"
+    }
+  ]
+}

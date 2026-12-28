@@ -1,0 +1,25 @@
+{
+  "pattern_key": "d_quotes",
+  "pattern": "Quotes / POV Galau",
+  "market": "domestic",
+  "draft_name": "D-B Quotes Galau (demo)",
+  "draft_folder": "C:\\Users\\asus_\\AppData\\Local\\CapCut\\User Data\\Projects\\com.lveditor.draft\\D-B Quotes Galau (demo)",
+  "template_title": "KATA-KATA HARI INI",
+  "caption": "Creator Lab for CapCutte quotes dan POV galau 3 latar, tinggal ganti kata-katanya.",
+  "hashtags": [
+    "#katakata",
+    "#quotes",
+    "#galau",
+    "#pov",
+    "#fyp"
+  ],
+  "duration_seconds": 15.0,
+  "slots": 3,
+  "files": [
+    "cover.jpg",
+    "draft_content.json",
+    "draft_meta_info.json",
+    "metadata.json",
+    "README.md"
+  ]
+}

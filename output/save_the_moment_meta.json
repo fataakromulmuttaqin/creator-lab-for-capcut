@@ -1,0 +1,28 @@
+{
+  "draft": "ND-K Save The Moment",
+  "duration": 15.48,
+  "music": "Aesthetic Music for Café (CapCut library, music_id 7369849943040657409, 125 BPM)",
+  "clips": [
+    "slot_01 coffee shadow",
+    "slot_04 flatlay book",
+    "slot_05 arch sunset",
+    "slot_08 sunset drive"
+  ],
+  "style": "minimal aesthetic 4 klip x 2 bar, Dissolve, serif Playfair + script Pacifico, 温柔 16%, Grain",
+  "cover": "output/SAVE_THE_MOMENT_NDK_cover.jpg",
+  "export": {
+    "file": "output/SAVE_THE_MOMENT_NDK.mp4",
+    "source": "C:\\Users\\asus_\\AppData\\Local\\CapCut\\Videos\\ND-K Save The Moment.mp4",
+    "resolution": "1080x1920",
+    "fps": 30,
+    "duration_sec": 15.51,
+    "size_bytes": 16811520,
+    "bitrate_bps": 8671000,
+    "mean_volume_db": -22.7,
+    "max_volume_db": -5.8,
+    "qa_sheet": "evidence/33_savethemoment_qa.jpg",
+    "frames_sheet": "evidence/34_savethemoment_frames.jpg",
+    "draft": "ND-K Save The Moment",
+    "cover": "output/SAVE_THE_MOMENT_NDK_cover.jpg"
+  }
+}

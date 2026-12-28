@@ -1,0 +1,42 @@
+{
+  "draft": "ND-F Recap 2026 (SHOWCASE)",
+  "duration": 37.1,
+  "music": "Cinematic Piano - Aliaksei Yukhnevich (CapCut library, music_id 7448932770816509962)",
+  "bpm": 109.1,
+  "beats_used": [
+    0,
+    15,
+    19,
+    67
+  ],
+  "shoot_shots": 37,
+  "transitions": [
+    "White Flash",
+    "Light Beam"
+  ],
+  "effects": [
+    "Grain",
+    "Leak 1 (32.3-33.85)"
+  ],
+  "fonts": [
+    "PlayfairDisplay-Bold",
+    "Pacifico-Regular"
+  ],
+  "filter": "冷蓝 18%",
+  "watermark": "none (Pro export)",
+  "export": {
+    "file": "output/RECAP_2026_SHOWCASE.mp4",
+    "source": "C:\\Users\\asus_\\AppData\\Local\\CapCut\\Videos\\ND-F Recap 2026 (SHOWCASE).mp4",
+    "resolution": "1080x1920",
+    "fps": 30,
+    "codec": "H.264 + AAC 44.1kHz stereo",
+    "duration_sec": 37.105,
+    "size_bytes": 47783938,
+    "bitrate_bps": 10302000,
+    "mean_volume_db": -15.8,
+    "max_volume_db": -1.9,
+    "watermark": "none (checked pojok kiri bawah + 2 dtk terakhir)",
+    "qa_sheet": "evidence/20_showcase_qa.jpg",
+    "frames_sheet": "evidence/21_showcase_frames.jpg"
+  }
+}

@@ -1,0 +1,98 @@
+[
+  {
+    "slot": 0,
+    "note": "OPENING tram",
+    "index": 730,
+    "source_file": "20260824-112805_86700.mp4",
+    "resolution": "720x1280",
+    "duration": 9.13
+  },
+  {
+    "slot": 1,
+    "note": "jan 03 coffee art",
+    "index": 510,
+    "source_file": "20260505-074345_82755.mp4",
+    "resolution": "720x1280",
+    "duration": 10.03
+  },
+  {
+    "slot": 2,
+    "note": "jan 07 golden trees",
+    "index": 784,
+    "source_file": "20261121-084319_92396.mp4",
+    "resolution": "720x1280",
+    "duration": 10.03
+  },
+  {
+    "slot": 3,
+    "note": "jan 11 dad & kid autumn",
+    "index": 761,
+    "source_file": "20261121-084317_92373.mp4",
+    "resolution": "720x1280",
+    "duration": 5.6
+  },
+  {
+    "slot": 4,
+    "note": "jan 15 turquoise bay",
+    "index": 535,
+    "source_file": "20260525-121050_83480.mp4",
+    "resolution": "720x1280",
+    "duration": 13.62
+  },
+  {
+    "slot": 5,
+    "note": "jan 19 nyc street",
+    "index": 731,
+    "source_file": "20260824-112806_86701.mp4",
+    "resolution": "720x1280",
+    "duration": 15.42
+  },
+  {
+    "slot": 6,
+    "note": "jan 23 boat wake",
+    "index": 717,
+    "source_file": "20260824-112301_86683.mp4",
+    "resolution": "720x1280",
+    "duration": 12.17
+  },
+  {
+    "slot": 7,
+    "note": "jan 26 night street",
+    "index": 500,
+    "source_file": "20260504-030116_82705.mp4",
+    "resolution": "720x1280",
+    "duration": 8.87
+  },
+  {
+    "slot": 8,
+    "note": "jan 29 window sunset",
+    "index": 507,
+    "source_file": "20260505-074345_82752.mp4",
+    "resolution": "720x1280",
+    "duration": 10.36
+  },
+  {
+    "slot": 9,
+    "note": "jan 30 toddler autumn",
+    "index": 773,
+    "source_file": "20261121-084318_92385.mp4",
+    "resolution": "720x1280",
+    "duration": 16.2
+  },
+  {
+    "slot": 10,
+    "note": "jan 31 autumn park",
+    "index": 783,
+    "source_file": "20261121-084319_92395.mp4",
+    "resolution": "720x1280",
+    "duration": 10.03
+  },
+  {
+    "slot": 11,
+    "note": "CLOSING beach sunset",
+    "index": 547,
+    "source_file": "20260525-121051_83492.mp4",
+    "resolution": "720x1280",
+    "duration": 11.43
+  }
+]

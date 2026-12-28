@@ -1,0 +1,435 @@
+"""T2: builder draft CapCut nyata dari plan JSON + theme-assets.json (+ cover + QA).
+
+Alur: plan JSON (T1) -> pyCapCut (factory.kit) -> patch resource_id aset (transisi/filter/efek/font)
+-> draft_cover.jpg + output cover + meta -> QA struktur.
+
+Syarat: CapCut Desktop TERTUTUP saat build (draft ditulis ke folder Projects).
+"""
+from __future__ import annotations
+
+import json
+import os
+import re
+import shutil
+import sqlite3
+import subprocess
+import sys
+import tempfile
+from datetime import datetime
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parents[2]
+if str(ROOT) not in sys.path:
+    sys.path.insert(0, str(ROOT))
+
+import pycapcut as cc  # noqa: E402
+from pycapcut import SEC, trange_seconds  # noqa: E402
+from PIL import Image, ImageDraw, ImageFont, ImageOps  # noqa: E402
+
+from factory import config, kit  # noqa: E402
+
+from . import qa as qa_mod  # noqa: E402
+from .assign import expand_slots, slot_seconds  # noqa: E402
+from .plan import load_theme  # noqa: E402
+
+THEME_ASSETS = ROOT / "produk" / "theme-assets.json"
+MUSIC_DIR = ROOT / "assets_bank" / "_music"
+MUSIC_FILES = {
+    "7369849943040657409": "capcut_cafe_aesthetic_7369849943040657409.mp3",
+    "7377879412664240140": "capcut_travel_folk_7377879412664240140.mp3",
+    "7448932770816509962": "capcut_cinematic_piano_7448932770816509962.mp3",
+}
+TTF_DIR = Path(os.environ.get("LOCALAPPDATA", "")) / "CapCut" / "User Data" / "Cache" / "effect"
+WIN_FONTS = Path(r"C:\Windows\Fonts")
+DB_PATH = ROOT / "skill-pack" / "capcut-pro-editor" / "assets" / "capcut-aset-database" / "aset.db"
+LAB_DRAFT = Path(os.environ.get("LOCALAPPDATA", "")) / "CapCut" / "User Data" / "Projects" / "com.lveditor.draft" / "TEMPLA LAB" / "draft_content.json"
+
+_ttf_cache: dict[str, str | None] = {}
+
+
+def _sfx_cache_map() -> dict[str, str]:
+    """effect_id SFX -> path mp3 di Cache/music (diambil dari draft TEMPLA LAB hasil panen UI)."""
+    out: dict[str, str] = {}
+    try:
+        c = json.loads(LAB_DRAFT.read_text(encoding="utf-8"))
+        for a in c.get("materials", {}).get("audios", []):
+            eid = str(a.get("effect_id") or "")
+            p = a.get("path") or ""
+            if eid and p and os.path.isfile(p):
+                out.setdefault(eid, p)
+    except Exception:
+        pass
+    return out
+
+
+def _anim_params_by_id() -> dict[str, dict]:
+    """resource_id animasi teks -> params (path_example, category_id, category_name, duration)."""
+    out: dict[str, dict] = {}
+    try:
+        con = sqlite3.connect(DB_PATH)
+        for kat in ("animasi_teks_masuk", "animasi_teks_keluar", "animasi_teks_loop"):
+            for rid, pj in con.execute("SELECT resource_id, params FROM katalog_live WHERE kategori=?", (kat,)):
+                if rid and pj:
+                    try:
+                        out[rid] = json.loads(pj)
+                    except Exception:
+                        pass
+        con.close()
+    except Exception:
+        pass
+    return out
+
+
+def capcut_running() -> int:
+    out = subprocess.run(["tasklist", "/FI", "IMAGENAME eq CapCut.exe", "/FO", "CSV", "/NH"],
+                         capture_output=True, text=True).stdout
+    return len([l for l in out.strip().splitlines() if "CapCut.exe" in l])
+
+
+def load_theme_assets() -> dict:
+    return json.loads(THEME_ASSETS.read_text(encoding="utf-8"))
+
+
+def _find_ttf(name_hint: str | None) -> str | None:
+    if not name_hint:
+        return None
+    key = name_hint.lower()
+    if key in _ttf_cache:
+        return _ttf_cache[key]
+    hint = re.sub(r"[^a-z0-9]", "", key)
+    found = None
+    if TTF_DIR.is_dir() and hint:
+        for p in TTF_DIR.rglob("*.ttf"):
+            stem = re.sub(r"[^a-z0-9]", "", p.stem.lower())
+            if stem.startswith(hint[:12]) or hint.startswith(stem[:12]):
+                found = str(p)
+                break
+    if found is None and WIN_FONTS.is_dir():
+        for cand in ("segoeuib.ttf", "arialbd.ttf", "segoeui.ttf"):
+            if (WIN_FONTS / cand).exists():
+                found = str(WIN_FONTS / cand)
+                break
+    _ttf_cache[key] = found
+    return found
+
+
+def _video_frame(path: Path, t: float, out_jpg: Path) -> None:
+    subprocess.run(["ffmpeg", "-y", "-hide_banner", "-loglevel", "error", "-ss", f"{t:.2f}", "-i", str(path),
+                    "-frames:v", "1", "-vf", "scale=1080:1920:force_original_aspect_ratio=increase,crop=1080:1920",
+                    "-q:v", "2", str(out_jpg)], check=True, capture_output=True)
+
+
+def _photo_canvas(path: Path, out_jpg: Path) -> None:
+    with Image.open(path) as im:
+        im = ImageOps.exif_transpose(im).convert("RGB")
+        w, h = im.size
+        target = 1080 / 1920
+        if w / h > target:
+            nw = int(h * target)
+            x0 = (w - nw) // 2
+            im = im.crop((x0, 0, x0 + nw, h))
+        else:
+            nh = int(w / target)
+            y0 = (h - nh) // 2
+            im = im.crop((0, y0, w, y0 + nh))
+        im.resize((1080, 1920), Image.LANCZOS).save(out_jpg, quality=92)
+
+
+def gen_cover(theme_id: str, spec: dict, assets: dict, plan: dict, plan_dir: Path, out_path: Path,
+              line1: str | None = None, line2: str | None = None) -> Path:
+    tmp = Path(tempfile.mkdtemp(prefix="creator_lab_cover_"))
+    try:
+        e = plan["slots"][0]
+        src = plan_dir / e["file"]
+        bg = tmp / "bg.jpg"
+        if e["tipe"] == "video":
+            _video_frame(src, float(e.get("best_window", {}).get("start", 0) or 0) + 0.8, bg)
+        else:
+            _photo_canvas(src, bg)
+        cv = Image.open(bg).convert("RGB")
+        ov = Image.new("RGBA", (1080, 1920), (0, 0, 0, 0))
+        d = ImageDraw.Draw(ov)
+        for y in range(1920):
+            a = int(max(0.0, 0.56 - abs(y - 1000) / 1080.0) * 255)
+            if a > 0:
+                d.line([(0, y), (1080, y)], fill=(6, 8, 14, a))
+        cv = Image.alpha_composite(cv.convert("RGBA"), ov).convert("RGB")
+        dr = ImageDraw.Draw(cv)
+        teks = assets.get("contoh_teks") or [spec.get("text", {}).get("title", "CREATOR LAB")]
+        line1 = line1 if line1 else teks[0]
+        line2 = line2 if line2 is not None else (teks[1] if len(teks) > 1 else "")
+        f1a = assets["font"]["judul"]
+        f2a = assets["font"].get("script") or assets["font"].get("subjudul") or assets["font"].get("aksen") or f1a
+        f1_path = _find_ttf(f1a.get("file") or f1a.get("nama"))
+        f2_path = _find_ttf(f2a.get("file") or f2a.get("nama")) or f1_path
+        size1 = 190
+        f1 = None
+        while size1 > 50:
+            f1 = ImageFont.truetype(f1_path, size1)
+            if dr.textlength(line1, font=f1) <= 880:
+                break
+            size1 -= 6
+        dr.text((540, 890), line1, font=f1, fill=(255, 255, 255), anchor="mm", stroke_width=5, stroke_fill=(0, 0, 0))
+        if line2:
+            size2 = max(54, int(size1 * 0.45))
+            f2f = ImageFont.truetype(f2_path, size2)
+            while size2 > 30 and dr.textlength(line2, font=f2f) > 880:
+                size2 -= 4
+                f2f = ImageFont.truetype(f2_path, size2)
+            dr.text((540, 1055), line2, font=f2f, fill=(245, 238, 226), anchor="mm", stroke_width=3, stroke_fill=(0, 0, 0))
+        cv.save(out_path, quality=93)
+    finally:
+        shutil.rmtree(tmp, ignore_errors=True)
+    return out_path
+
+
+def build_from_plan(theme_id: str, plan, draft_name: str | None = None, with_music: bool = True,
+                    out_dir: str | Path | None = None, fps: int = 30,
+                    title_line1: str | None = None, title_line2: str | None = None) -> dict:
+    if capcut_running():
+        raise RuntimeError("CapCut sedang berjalan — tutup dulu sebelum build draft (draft ditulis ke folder Projects).")
+    if isinstance(plan, (str, Path)):
+        plan = json.loads(Path(plan).read_text(encoding="utf-8"))
+    spec = load_theme(theme_id)
+    assets = load_theme_assets()["tema"][theme_id]
+    plan_dir = Path(plan["dir"])
+    if not plan_dir.is_absolute():
+        plan_dir = ROOT / plan_dir
+    entries = plan.get("slots", [])
+    if not entries:
+        raise ValueError("plan tanpa slot")
+    slots = expand_slots(spec)
+    draft_name = draft_name or f"CREATOR LAB DEMO {spec.get('nama', theme_id)}"
+
+    # ---------- jadwal ----------
+    sched = []
+    t = 0.0
+    for e in entries:
+        sidx = int(e["slot"]) - 1
+        sl = slots[sidx] if 0 <= sidx < len(slots) else {"role": e["role"]}
+        want = slot_seconds(sl, spec)
+        dur = want
+        if e["tipe"] == "video" and e.get("durasi"):
+            start = float((e.get("best_window") or {}).get("start", 0) or 0)
+            avail = max(0.1, float(e["durasi"]) - start)
+            dur = min(want, avail)
+        frames = max(2, int(round(dur * fps)))
+        dur = frames / fps
+        sched.append({"entry": e, "start": t, "dur": dur, "role": e["role"]})
+        t += dur
+    END = round(t, 3)
+
+    # ---------- transisi di junction (lewati grid_tile & segmen sangat pendek) ----------
+    trans_assets = assets.get("transisi", [])
+    trans_plan: list[tuple[int, dict]] = []
+    if trans_assets:
+        k = 0
+        for i in range(1, len(sched)):
+            if sched[i]["role"] == "grid_tile" or sched[i - 1]["role"] == "grid_tile":
+                continue
+            if sched[i]["dur"] < 1.0 or sched[i - 1]["dur"] < 1.0:
+                continue
+            trans_plan.append((i, trans_assets[k % len(trans_assets)]))
+            k += 1
+    trans_dur_us = int(round(0.4 * SEC))
+
+    # ---------- SFX: judul (0.30) -> junction pertama -> junction terakhir -> penutup ----------
+    sfx_assets = assets.get("sfx") or []
+    sfx_map = _sfx_cache_map()
+    junctions_t = [sched[i]["start"] for i, _ in trans_plan] or [sched[i]["start"] for i in range(1, len(sched))]
+    sfx_slots = [0.30] + junctions_t[:1] + (junctions_t[-1:] if len(junctions_t) > 1 else []) + [max(0.0, END - 2.0)]
+    sfx_plan: list[dict] = []
+    if sfx_assets and sfx_map:
+        for i, sa in enumerate(sfx_assets[:4]):
+            path = sfx_map.get(str(sa.get("id") or ""))
+            if not path:
+                continue
+            d = min(float(sa.get("durasi_detik") or 1.0), 4.0)
+            try:
+                md = float(getattr(cc.AudioMaterial(path), "duration", 0) or 0) / SEC
+                if md > 0:
+                    d = max(0.1, min(d, md) - 0.02)
+            except Exception:
+                pass
+            t = sfx_slots[i] if i < len(sfx_slots) else 0.3 + i
+            t = round(max(0.0, min(t, max(0.0, END - d - 0.05))), 2)
+            sfx_plan.append({"asset": sa, "path": path, "start": t, "dur": round(d, 2)})
+
+    # ---------- buat draft ----------
+    script = kit.create_draft(draft_name)
+    kit.add_track(script, cc.TrackType.video, "main", 0)
+    kit.add_track(script, cc.TrackType.text, "t1", 1)
+    kit.add_track(script, cc.TrackType.text, "t2", 2)
+    kit.add_track(script, cc.TrackType.effect, "fx1", 0)
+    kit.add_track(script, cc.TrackType.filter, "grade", 0)
+    if with_music:
+        kit.add_track(script, cc.TrackType.audio, "music", 0)
+    if sfx_plan:
+        kit.add_track(script, cc.TrackType.audio, "sfx", 1)
+
+    trans_at = {i: a for i, a in trans_plan}
+    for i, s in enumerate(sched):
+        e = s["entry"]
+        p = plan_dir / e["file"]
+        st, en = s["start"], s["start"] + s["dur"]
+        if e["tipe"] == "video":
+            src = float((e.get("best_window") or {}).get("start", 0) or 0)
+            if src > float(e.get("durasi") or 0) - 0.05:
+                src = 0.0
+            seg = cc.VideoSegment(cc.VideoMaterial(str(p)), trange_seconds(st, end=en),
+                                  source_timerange=trange_seconds(src, duration=s["dur"]), volume=0.0)
+        else:
+            seg = cc.VideoSegment(cc.VideoMaterial(str(p)), trange_seconds(st, end=en))
+        if i in trans_at:
+            seg.add_transition(kit.T("叠化"), duration=trans_dur_us)
+        script.add_segment(seg, "main")
+
+    # ---------- teks ----------
+    teks = assets.get("contoh_teks") or [spec.get("text", {}).get("title", "CREATOR LAB")]
+    line1 = title_line1 if title_line1 else teks[0]
+    line2 = title_line2 if title_line2 is not None else (teks[1] if len(teks) > 1 else "")
+    font1 = assets["font"]["judul"]["id"]
+    f2 = assets["font"].get("script") or assets["font"].get("subjudul") or assets["font"].get("aksen") or assets["font"]["judul"]
+    font2 = f2["id"]
+    kit.add_text(script, "t1", line1, 0.30, END - 0.30, font_name=config.FONT_SANS_BOLD, size=14,
+                 color=kit.CREAM, y=0.085, shadow=kit.SOFT_SHADOW_WIDE, intro="渐显", outro="渐隐",
+                 intro_dur=0.45 * SEC, outro_dur=0.3 * SEC)
+    if line2:
+        kit.add_text(script, "t2", line2, 0.55, END - 0.30, font_name=config.FONT_SANS, size=22,
+                     color=kit.WHITE, y=-0.02, shadow=kit.SOFT_SHADOW_WIDE, intro="渐显", outro="渐隐",
+                     intro_dur=0.45 * SEC, outro_dur=0.3 * SEC)
+
+    # ---------- efek video + filter ----------
+    fx_asset = (assets.get("efek_video") or [None])[0]
+    flt_asset = (assets.get("filter") or [None])[0]
+    if fx_asset:
+        script.add_effect(cc.VideoSceneEffectType.Betamax, trange_seconds(0, end=END), "fx1")
+    if flt_asset:
+        script.add_filter(cc.FilterType.温柔, trange_seconds(0, end=END), "grade",
+                          intensity=float(flt_asset.get("intensity_saran", 15)))
+
+    # ---------- musik ----------
+    music_path = None
+    if with_music:
+        mid = str(assets.get("musik_saran", {}).get("music_id") or "")
+        fn = MUSIC_FILES.get(mid)
+        if fn and (MUSIC_DIR / fn).exists():
+            music_path = MUSIC_DIR / fn
+            mus = cc.AudioSegment(str(music_path), trange_seconds(0, duration=END), volume=0.85)
+            mus.add_fade("0.2s", "1.2s")
+            script.add_segment(mus, "music")
+        else:
+            with_music = False
+
+    for sp in sfx_plan:
+        sseg = cc.AudioSegment(sp["path"], trange_seconds(sp["start"], duration=sp["dur"]), volume=0.6)
+        script.add_segment(sseg, "sfx")
+
+    script.save()
+    p = Path(script.save_path)
+    content = json.loads(p.read_text(encoding="utf-8"))
+
+    # ---------- patch aset (pola terbukti ND-K / ND-J) ----------
+    trans = content["materials"].get("transitions", [])
+    for mat, (si, a) in zip(trans, trans_plan):
+        mat.update({"name": a["nama"], "effect_id": a["id"], "resource_id": a["id"],
+                    "is_overlap": True, "duration": trans_dur_us})
+    if flt_asset:
+        for m in content["materials"].get("effects", []):
+            if m.get("type") == "filter":
+                m.update({"name": flt_asset["nama"], "effect_id": flt_asset["id"], "resource_id": flt_asset["id"]})
+    if fx_asset:
+        effs = [m for m in content["materials"].get("video_effects", []) if m.get("type") == "video_effect"]
+        if effs:
+            pd = fx_asset.get("params_default") or {}
+            adj = [{"name": k, "value": v, "default_value": v, "left_value": 0.0, "right_value": 0.0,
+                    "is_linked": True, "element_id": "", "value_str": ""} for k, v in pd.items()]
+            effs[0].update({"name": fx_asset["nama"], "effect_id": fx_asset["id"], "resource_id": fx_asset["id"],
+                            "adjust_params": adj})
+    hit = 0
+    for tmat in content["materials"].get("texts", []):
+        c = json.loads(tmat["content"])
+        txt = c.get("text", "")
+        if txt == line1:
+            c["styles"][0]["font"] = {"id": font1, "path": "D:"}
+            tmat["content"] = json.dumps(c, ensure_ascii=False)
+            hit += 1
+        elif line2 and txt == line2:
+            c["styles"][0]["font"] = {"id": font2, "path": "D:"}
+            tmat["content"] = json.dumps(c, ensure_ascii=False)
+            hit += 1
+
+    # ---------- patch SFX: material audio lokal -> sound library (effect_id) ----------
+    sfx_paths = {sp["path"]: sp["asset"] for sp in sfx_plan}
+    sfx_patched = 0
+    for m in content["materials"].get("audios", []):
+        if m.get("path") in sfx_paths:
+            sa = sfx_paths[m["path"]]
+            m.update({"type": "sound", "name": sa["nama"], "effect_id": str(sa["id"]), "resource_id": "",
+                      "category_name": "heycan_search_sound", "category_id": "0", "app_id": 1775,
+                      "music_id": "", "copyright_limit_type": "none"})
+            sfx_patched += 1
+
+    # ---------- patch animasi teks live (material_animations) ----------
+    anim_params = _anim_params_by_id()
+    ma_dur: dict[str, int] = {}
+    for tr in content.get("tracks", []):
+        for seg in tr.get("segments", []):
+            for ref in seg.get("extra_material_refs", []) or []:
+                ma_dur[ref] = seg.get("target_timerange", {}).get("duration", 0)
+    anims_used: list[dict] = []
+    for ma in content["materials"].get("material_animations", []):
+        tdur = ma_dur.get(ma.get("id")) or 0
+        for a in ma.get("animations", []) or []:
+            typ = a.get("type")
+            cand_list = (assets.get("animasi_teks") or {}).get(typ) or []
+            if not cand_list:
+                continue
+            n = sum(1 for x in anims_used if x["type"] == typ)
+            cand = cand_list[n % len(cand_list)]
+            pmeta = anim_params.get(str(cand["id"]), {})
+            a.update({"id": cand["id"], "resource_id": str(cand["id"]), "name": cand["nama"],
+                      "path": pmeta.get("path_example") or a.get("path", ""),
+                      "category_id": pmeta.get("category_id", ""), "category_name": pmeta.get("category_name", ""),
+                      "source_platform": 1, "third_resource_id": "0", "request_id": ""})
+            if pmeta.get("duration"):
+                a["duration"] = int(pmeta["duration"])
+            if typ == "out" and tdur:
+                a["start"] = max(0, int(tdur) - int(a.get("duration") or 500000))
+            anims_used.append({"type": typ, "nama": cand["nama"], "id": str(cand["id"])})
+
+    p.write_text(json.dumps(content, ensure_ascii=False), encoding="utf-8")
+
+    # ---------- cover ----------
+    out_dir = Path(out_dir) if out_dir else ROOT / "output"
+    out_dir.mkdir(parents=True, exist_ok=True)
+    slug = re.sub(r"[^a-z0-9]+", "_", draft_name.lower()).strip("_") or "creator_lab"
+    cover_out = out_dir / f"{slug}_cover.jpg"
+    gen_cover(theme_id, spec, assets, plan, plan_dir, cover_out, line1=line1, line2=line2)
+    shutil.copy2(cover_out, p.parent / "draft_cover.jpg")
+
+    # ---------- QA ----------
+    qa_res = qa_mod.qa_draft(p.parent, expect_music=bool(with_music))
+
+    meta = {
+        "draft": draft_name, "theme": theme_id, "dibuat": datetime.now().isoformat(timespec="seconds"),
+        "duration": END, "draft_dir": str(p.parent), "cover": str(cover_out),
+        "music": music_path.name if music_path else None,
+        "assets_used": {"font_judul": assets["font"]["judul"]["nama"], "font_line2": f2["nama"],
+                        "transisi": [a["nama"] for _, a in trans_plan],
+                        "filter": flt_asset["nama"] if flt_asset else None,
+                        "efek_video": fx_asset["nama"] if fx_asset else None,
+                        "sfx": [{"nama": sp["asset"]["nama"], "pada": sp["start"]} for sp in sfx_plan],
+                        "animasi_teks": anims_used},
+        "jadwal": [{"urutan": i + 1, "role": s["role"], "file": s["entry"]["file"],
+                    "mulai": round(s["start"], 2), "durasi": round(s["dur"], 2)} for i, s in enumerate(sched)],
+        "qa": qa_res,
+    }
+    meta_path = out_dir / f"{slug}_meta.json"
+    meta_path.write_text(json.dumps(meta, ensure_ascii=False, indent=2), encoding="utf-8")
+    return {"draft": draft_name, "draft_dir": str(p.parent), "duration": END, "cover": str(cover_out),
+            "meta": str(meta_path), "qa": qa_res, "music": meta["music"],
+            "transisi": meta["assets_used"]["transisi"], "filter": meta["assets_used"]["filter"],
+            "efek": meta["assets_used"]["efek_video"], "font_patched": hit,
+            "sfx": [sp["asset"]["nama"] for sp in sfx_plan], "sfx_patched": sfx_patched,
+            "animasi": anims_used}

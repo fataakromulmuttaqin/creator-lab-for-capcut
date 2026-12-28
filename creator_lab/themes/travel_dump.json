@@ -1,0 +1,65 @@
+{
+  "id": "travel_dump",
+  "nama": "Travel Dump",
+  "mood": "warm",
+  "bpm_default": 109.1,
+  "duration_beats": 32,
+  "slot_detik_default": 4.0,
+  "slots": [
+    {
+      "role": "band",
+      "count": 1,
+      "beats": 8
+    },
+    {
+      "role": "grid_tile",
+      "count": 9,
+      "beats": 1
+    },
+    {
+      "role": "fullscreen",
+      "count": 4,
+      "beats": 4
+    }
+  ],
+  "media": {
+    "accept": [
+      "photo",
+      "video"
+    ],
+    "prefer": "photo"
+  },
+  "ordering": "energy_arc",
+  "cover": {
+    "role": "band",
+    "title_font": "BebasNeue"
+  },
+  "text": {
+    "title": "TRAVEL DUMP",
+    "fields": [
+      "title",
+      "subtitle",
+      "credit"
+    ]
+  },
+  "l2_prompts": {
+    "positive": [
+      "travel photo of nature",
+      "sunset beach",
+      "city trip",
+      "mountain landscape",
+      "street food"
+    ],
+    "negative": [
+      "screenshot of text",
+      "meme",
+      "document",
+      "blurry"
+    ]
+  },
+  "musik": {
+    "judul": "Happy Daily Vlog Traveling Folk Indie Acoustic Inspiring",
+    "music_id": "7377879412664240140"
+  },
+  "min_total": 14
+}

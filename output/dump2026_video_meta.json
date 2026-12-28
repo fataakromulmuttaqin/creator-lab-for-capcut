@@ -1,0 +1,32 @@
+{
+  "draft": "ND-I 2026 DUMP",
+  "duration": 24.43,
+  "grid_end": 6.96,
+  "music": "Happy Daily Vlog Traveling Folk Indie Acoustic Inspiring - ActualVibe (CapCut library, music_id 7377879412664240140)",
+  "bpm": 109.09,
+  "title": "2026 / DUMP (kuning) + a video by @Your Name",
+  "closing": "that was 2026. (Pacifico) / SEE YOU IN 2027",
+  "techniques": [
+    "Travel Dump Grid hook 2026",
+    "placeholder kredit",
+    "impact shake",
+    "zoom punch",
+    "whip pan + Woosh",
+    "Film Frame + Light leak",
+    "filter 温柔 15%"
+  ],
+  "export": {
+    "file": "output/DUMP_2026.mp4",
+    "source": "C:\\Users\\asus_\\AppData\\Local\\CapCut\\Videos\\ND-I 2026 DUMP.mp4",
+    "resolution": "1080x1920",
+    "fps": 30,
+    "codec": "H.264 + AAC 44.1kHz stereo",
+    "duration_sec": 24.45,
+    "size_bytes": 31664484,
+    "bitrate_bps": 10361000,
+    "mean_volume_db": -13.1,
+    "max_volume_db": -1.1,
+    "qa_sheet": "evidence/27_dump2026_qa.jpg",
+    "frames_sheet": "evidence/28_dump2026_frames.jpg"
+  }
+}

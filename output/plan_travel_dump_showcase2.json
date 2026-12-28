@@ -1,0 +1,460 @@
+{
+  "creator_lab": "0.1.0-t1",
+  "dibuat": "2026-12-28T14:40:40",
+  "theme": {
+    "id": "travel_dump",
+    "nama": "Travel Dump",
+    "mood": "warm",
+    "ordering": "energy_arc",
+    "bpm_default": 109.1,
+    "slot_detik_default": 4.0
+  },
+  "dir": "assets_bank\\_showcase2",
+  "seed": 42,
+  "mode": "L1",
+  "weights": {
+    "theme": 0.0,
+    "tech": 0.6,
+    "div": 0.25,
+    "role": 0.15
+  },
+  "ringkasan": {
+    "file_media": 55,
+    "kandidat_lolos": 55,
+    "ditolak": 0,
+    "skip": 1,
+    "slot_terisi": 14,
+    "slot_dibutuhkan": 14,
+    "waktu_detik": 4.75
+  },
+  "slots": [
+    {
+      "urutan": 1,
+      "slot": 8,
+      "role": "grid_tile",
+      "file": "photo_00.jpg",
+      "tipe": "photo",
+      "hash": "2d8468932ca7bb1bb8be1d77ccefa5e4f49763d2",
+      "resolusi": [
+        1080,
+        1920
+      ],
+      "durasi": null,
+      "captured_at": "2026-12-27T14:10:17",
+      "skor": {
+        "final": 53.35,
+        "tech": 57.04,
+        "div": 0.385,
+        "role_fit": 0.634,
+        "jitter": 0.025
+      },
+      "metrik": {
+        "sharpness": 0.6423,
+        "exposure": 0.9445,
+        "colorfulness": 0.1495,
+        "warmth": 0.2763,
+        "motion": 0.0,
+        "faces": 0.0
+      },
+      "alasan": "tech 57.0 (tajam 0.64, eksposur 0.94, warna 0.15, hangat 0.28); diversity 0.39; role-fit 0.63"
+    },
+    {
+      "urutan": 2,
+      "slot": 3,
+      "role": "grid_tile",
+      "file": "photo_22.jpg",
+      "tipe": "photo",
+      "hash": "dfae33a7bce095aa477ff596e5012549c33c2809",
+      "resolusi": [
+        1080,
+        1920
+      ],
+      "durasi": null,
+      "captured_at": "2026-12-27T14:10:23",
+      "skor": {
+        "final": 67.11,
+        "tech": 70.03,
+        "div": 0.523,
+        "role_fit": 0.802,
+        "jitter": 0.155
+      },
+      "metrik": {
+        "sharpness": 0.981,
+        "exposure": 0.9281,
+        "colorfulness": 0.1632,
+        "warmth": 0.2952,
+        "motion": 0.0,
+        "faces": 0.0
+      },
+      "alasan": "tech 70.0 (tajam 0.98, eksposur 0.93, warna 0.16, hangat 0.30); diversity 0.52; role-fit 0.80"
+    },
+    {
+      "urutan": 3,
+      "slot": 9,
+      "role": "grid_tile",
+      "file": "photo_13.jpg",
+      "tipe": "photo",
+      "hash": "65138b9aad9d288205be2ceae0092b7313464c6f",
+      "resolusi": [
+        1080,
+        1920
+      ],
+      "durasi": null,
+      "captured_at": "2026-12-27T14:10:20",
+      "skor": {
+        "final": 51.5,
+        "tech": 66.68,
+        "div": 0.006,
+        "role_fit": 0.755,
+        "jitter": 0.65
+      },
+      "metrik": {
+        "sharpness": 0.8881,
+        "exposure": 0.93,
+        "colorfulness": 0.1611,
+        "warmth": 0.3067,
+        "motion": 0.0,
+        "faces": 0.0
+      },
+      "alasan": "tech 66.7 (tajam 0.89, eksposur 0.93, warna 0.16, hangat 0.31); diversity 0.01; role-fit 0.76"
+    },
+    {
+      "urutan": 4,
+      "slot": 13,
+      "role": "fullscreen",
+      "file": "photo_18.jpg",
+      "tipe": "photo",
+      "hash": "9822afb609ad00744c942b89c040246aa1f74a91",
+      "resolusi": [
+        1080,
+        1920
+      ],
+      "durasi": null,
+      "captured_at": "2026-12-27T14:10:22",
+      "skor": {
+        "final": 44.65,
+        "tech": 58.89,
+        "div": 0.006,
+        "role_fit": 0.611,
+        "jitter": 0.006
+      },
+      "metrik": {
+        "sharpness": 0.6493,
+        "exposure": 0.9424,
+        "colorfulness": 0.1425,
+        "warmth": 0.3946,
+        "motion": 0.0,
+        "faces": 0.0
+      },
+      "alasan": "tech 58.9 (tajam 0.65, eksposur 0.94, warna 0.14, hangat 0.39); diversity 0.01; role-fit 0.61"
+    },
+    {
+      "urutan": 5,
+      "slot": 7,
+      "role": "grid_tile",
+      "file": "photo_04.jpg",
+      "tipe": "photo",
+      "hash": "339d7e6828c182d683fd805864ae62c9be7825c0",
+      "resolusi": [
+        1080,
+        1920
+      ],
+      "durasi": null,
+      "captured_at": "2026-12-27T14:10:18",
+      "skor": {
+        "final": 53.01,
+        "tech": 68.76,
+        "div": 0.004,
+        "role_fit": 0.777,
+        "jitter": 0.677
+      },
+      "metrik": {
+        "sharpness": 0.9178,
+        "exposure": 0.9284,
+        "colorfulness": 0.1988,
+        "warmth": 0.3227,
+        "motion": 0.0,
+        "faces": 0.0
+      },
+      "alasan": "tech 68.8 (tajam 0.92, eksposur 0.93, warna 0.20, hangat 0.32); diversity 0.00; role-fit 0.78"
+    },
+    {
+      "urutan": 6,
+      "slot": 10,
+      "role": "grid_tile",
+      "file": "photo_17.jpg",
+      "tipe": "photo",
+      "hash": "c1a54c7332ecb06767593b0d9dffca87a95ea865",
+      "resolusi": [
+        1080,
+        1920
+      ],
+      "durasi": null,
+      "captured_at": "2026-12-27T14:10:21",
+      "skor": {
+        "final": 50.33,
+        "tech": 53.03,
+        "div": 0.383,
+        "role_fit": 0.595,
+        "jitter": 0.809
+      },
+      "metrik": {
+        "sharpness": 0.9494,
+        "exposure": 0.2717,
+        "colorfulness": 0.1953,
+        "warmth": 0.3808,
+        "motion": 0.0,
+        "faces": 0.0
+      },
+      "alasan": "tech 53.0 (tajam 0.95, eksposur 0.27, warna 0.20, hangat 0.38); diversity 0.38; role-fit 0.59"
+    },
+    {
+      "urutan": 7,
+      "slot": 6,
+      "role": "grid_tile",
+      "file": "tile_seq_05.png",
+      "tipe": "photo",
+      "hash": "8c86c09e2897f55d9fa3dd83798528fe0021f4f4",
+      "resolusi": [
+        1080,
+        1920
+      ],
+      "durasi": null,
+      "captured_at": "2026-12-27T14:10:40",
+      "skor": {
+        "final": 54.53,
+        "tech": 50.41,
+        "div": 0.646,
+        "role_fit": 0.542,
+        "jitter": 0.101
+      },
+      "metrik": {
+        "sharpness": 1.0,
+        "exposure": 0.0,
+        "colorfulness": 0.2092,
+        "warmth": 0.5483,
+        "motion": 0.0,
+        "faces": 0.0
+      },
+      "alasan": "tech 50.4 (tajam 1.00, eksposur 0.00, warna 0.21, hangat 0.55); diversity 0.65; role-fit 0.54"
+    },
+    {
+      "urutan": 8,
+      "slot": 5,
+      "role": "grid_tile",
+      "file": "photo_23.jpg",
+      "tipe": "photo",
+      "hash": "877b960ba941114d843627cae73fdf46ee12efc6",
+      "resolusi": [
+        1080,
+        1920
+      ],
+      "durasi": null,
+      "captured_at": "2026-12-27T14:10:23",
+      "skor": {
+        "final": 55.19,
+        "tech": 52.47,
+        "div": 0.653,
+        "role_fit": 0.492,
+        "jitter": 0.957
+      },
+      "metrik": {
+        "sharpness": 0.6977,
+        "exposure": 0.3234,
+        "colorfulness": 0.2309,
+        "warmth": 0.8405,
+        "motion": 0.0,
+        "faces": 0.0
+      },
+      "alasan": "tech 52.5 (tajam 0.70, eksposur 0.32, warna 0.23, hangat 0.84); diversity 0.65; role-fit 0.49"
+    },
+    {
+      "urutan": 9,
+      "slot": 1,
+      "role": "band",
+      "file": "photo_15.jpg",
+      "tipe": "photo",
+      "hash": "9f37bd5291869de79a3e10e37b13ecbaf0cf68d3",
+      "resolusi": [
+        1080,
+        1920
+      ],
+      "durasi": null,
+      "captured_at": "2026-12-27T14:10:21",
+      "skor": {
+        "final": 79.77,
+        "tech": 75.03,
+        "div": 1.0,
+        "role_fit": 0.65,
+        "jitter": 0.22
+      },
+      "metrik": {
+        "sharpness": 1.0,
+        "exposure": 0.754,
+        "colorfulness": 0.2411,
+        "warmth": 0.79,
+        "motion": 0.0,
+        "faces": 0.0
+      },
+      "alasan": "tech 75.0 (tajam 1.00, eksposur 0.75, warna 0.24, hangat 0.79); diversity 1.00; role-fit 0.65"
+    },
+    {
+      "urutan": 10,
+      "slot": 4,
+      "role": "grid_tile",
+      "file": "photo_06.jpg",
+      "tipe": "photo",
+      "hash": "8b26807d07a3a3c2cec344ab526ac82c2a0f4342",
+      "resolusi": [
+        1080,
+        1920
+      ],
+      "durasi": null,
+      "captured_at": "2026-12-27T14:10:18",
+      "skor": {
+        "final": 56.62,
+        "tech": 74.58,
+        "div": 0.015,
+        "role_fit": 0.767,
+        "jitter": 0.087
+      },
+      "metrik": {
+        "sharpness": 1.0,
+        "exposure": 0.7454,
+        "colorfulness": 0.2182,
+        "warmth": 0.8058,
+        "motion": 0.0,
+        "faces": 0.0
+      },
+      "alasan": "tech 74.6 (tajam 1.00, eksposur 0.75, warna 0.22, hangat 0.81); diversity 0.01; role-fit 0.77"
+    },
+    {
+      "urutan": 11,
+      "slot": 2,
+      "role": "grid_tile",
+      "file": "photo_26.jpg",
+      "tipe": "photo",
+      "hash": "572dfbede2063d467c5517dd44225227302072fd",
+      "resolusi": [
+        1080,
+        1920
+      ],
+      "durasi": null,
+      "captured_at": "2026-12-27T14:10:24",
+      "skor": {
+        "final": 67.61,
+        "tech": 59.12,
+        "div": 0.887,
+        "role_fit": 0.664,
+        "jitter": 0.097
+      },
+      "metrik": {
+        "sharpness": 0.6369,
+        "exposure": 0.8004,
+        "colorfulness": 0.5273,
+        "warmth": 0.1843,
+        "motion": 0.0,
+        "faces": 0.0
+      },
+      "alasan": "tech 59.1 (tajam 0.64, eksposur 0.80, warna 0.53, hangat 0.18); diversity 0.89; role-fit 0.66"
+    },
+    {
+      "urutan": 12,
+      "slot": 11,
+      "role": "fullscreen",
+      "file": "tile_seq_13.png",
+      "tipe": "photo",
+      "hash": "aa6bb4e3a018c1c7f26bfe6b6b00ffaa2eb289e7",
+      "resolusi": [
+        1080,
+        1920
+      ],
+      "durasi": null,
+      "captured_at": "2026-12-27T14:10:42",
+      "skor": {
+        "final": 49.25,
+        "tech": 60.79,
+        "div": 0.132,
+        "role_fit": 0.631,
+        "jitter": 0.648
+      },
+      "metrik": {
+        "sharpness": 1.0,
+        "exposure": 0.3508,
+        "colorfulness": 0.3029,
+        "warmth": 0.4842,
+        "motion": 0.0,
+        "faces": 0.0
+      },
+      "alasan": "tech 60.8 (tajam 1.00, eksposur 0.35, warna 0.30, hangat 0.48); diversity 0.13; role-fit 0.63"
+    },
+    {
+      "urutan": 13,
+      "slot": 12,
+      "role": "fullscreen",
+      "file": "tile_seq_12.png",
+      "tipe": "photo",
+      "hash": "b094d09ce1a7a38a9ba4410cd42eba483f41b99b",
+      "resolusi": [
+        1080,
+        1920
+      ],
+      "durasi": null,
+      "captured_at": "2026-12-27T14:10:41",
+      "skor": {
+        "final": 44.02,
+        "tech": 58.1,
+        "div": 0.006,
+        "role_fit": 0.6,
+        "jitter": 0.937
+      },
+      "metrik": {
+        "sharpness": 1.0,
+        "exposure": 0.2508,
+        "colorfulness": 0.3003,
+        "warmth": 0.488,
+        "motion": 0.0,
+        "faces": 0.0
+      },
+      "alasan": "tech 58.1 (tajam 1.00, eksposur 0.25, warna 0.30, hangat 0.49); diversity 0.01; role-fit 0.60"
+    },
+    {
+      "urutan": 14,
+      "slot": 14,
+      "role": "fullscreen",
+      "file": "photo_19.jpg",
+      "tipe": "photo",
+      "hash": "c13db71252b364d3c5580a6c73d00b2a7a90708e",
+      "resolusi": [
+        1080,
+        1920
+      ],
+      "durasi": null,
+      "captured_at": "2026-12-27T14:10:22",
+      "skor": {
+        "final": 43.84,
+        "tech": 33.15,
+        "div": 0.756,
+        "role_fit": 0.336,
+        "jitter": 0.806
+      },
+      "metrik": {
+        "sharpness": 0.3003,
+        "exposure": 0.3493,
+        "colorfulness": 0.3857,
+        "warmth": 0.3065,
+        "motion": 0.0,
+        "faces": 0.0
+      },
+      "alasan": "tech 33.1 (tajam 0.30, eksposur 0.35, warna 0.39, hangat 0.31); diversity 0.76; role-fit 0.34"
+    }
+  ],
+  "ditolak": [],
+  "skip": [
+    {
+      "file": "tile_seq_00.png",
+      "alasan": "duplikat (hash sama dengan tile_00.png)"
+    }
+  ],
+  "warnings": []
+}

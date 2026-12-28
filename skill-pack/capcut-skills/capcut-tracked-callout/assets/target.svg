@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 380" font-family="Inter, Arial, PingFang SC, Noto Sans CJK SC, sans-serif" role="img" aria-labelledby="title">
+<title id="title">Track a stable detail</title>
+<rect x="0" y="0" width="960" height="380" rx="18" fill="#101b2b" stroke="none" stroke-width="2"/>
+<rect x="32" y="27" width="6" height="30" rx="3" fill="#55e6c3" stroke="none" stroke-width="2"/>
+<text x="54" y="52" fill="#f2f7ff" font-size="29" text-anchor="start" font-weight="700">Track a stable detail</text>
+<text x="924" y="51" fill="#55e6c3" font-size="20" text-anchor="end" font-weight="600">Text  /  Motion tracking</text>
+<path d="M32 79L928 79" stroke="#33465c" stroke-width="2" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="37" y="106" width="468" height="248" rx="9" fill="#27445e" stroke="none" stroke-width="2"/>
+<g transform="translate(56 117) scale(0.9)">
+<path d="M134 159 Q213 230 362 165" fill="none" stroke="#86bfff" stroke-width="3" stroke-dasharray="7 7"/>
+<path d="M346 161L365 164L355 182" stroke="#86bfff" stroke-width="3" fill="none"/>
+<rect x="51" y="39" width="166" height="120" rx="22" fill="#c64d32"/>
+<rect x="240" y="95" width="166" height="120" rx="22" fill="none" stroke="#86bfff" stroke-width="2" stroke-dasharray="7 7"/>
+<path d="M105 74H122L146 118H129ZM132 74H149L173 118H156Z" fill="#fff"/>
+<rect x="88" y="60" width="100" height="72" fill="none" stroke="#ffdb53" stroke-width="3"/>
+<path d="M88 70V60H98M178 60H188V70M88 122V132H98M178 132H188V122" stroke="#ffdb53" stroke-width="5" fill="none"/>
+<path d="M188 60L241 27H273" stroke="#55e6c3" stroke-width="3" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="268" y="3" width="152" height="48" rx="9" fill="#144341" stroke="#55e6c3" stroke-width="2"/>
+<text x="344.0" y="34.0" fill="#55e6c3" font-size="22" text-anchor="middle" font-weight="600">Text</text>
+</g>
+<text x="550" y="137" fill="#55e6c3" font-size="23" text-anchor="start" font-weight="600">Label</text>
+<text x="550" y="169" fill="#bdccde" font-size="20" text-anchor="start" font-weight="600">Set the initial offset</text>
+<text x="550" y="220" fill="#ffbf71" font-size="23" text-anchor="start" font-weight="600">Tracking box</text>
+<text x="550" y="252" fill="#bdccde" font-size="20" text-anchor="start" font-weight="600">Isolate a stable feature</text>
+<text x="550" y="303" fill="#73c9ff" font-size="23" text-anchor="start" font-weight="600">Background</text>
+<text x="550" y="335" fill="#bdccde" font-size="20" text-anchor="start" font-weight="600">Keep outside the box</text>
+</svg>

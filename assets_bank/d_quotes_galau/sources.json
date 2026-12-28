@@ -1,0 +1,26 @@
+[
+  {
+    "slot": 0,
+    "note": "HUJAN evening street",
+    "index": 494,
+    "source_file": "20260504-030116_82699.mp4",
+    "resolution": "720x1280",
+    "duration": 10.9
+  },
+  {
+    "slot": 1,
+    "note": "JALAN MALAM dusk palm street",
+    "index": 513,
+    "source_file": "20260505-074345_82758.mp4",
+    "resolution": "720x1280",
+    "duration": 14.58
+  },
+  {
+    "slot": 2,
+    "note": "KAMAR GELAP classic car interior night",
+    "index": 479,
+    "source_file": "20260503-082835_82664.mp4",
+    "resolution": "720x1280",
+    "duration": 13.84
+  }
+]

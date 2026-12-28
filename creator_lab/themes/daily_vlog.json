@@ -1,0 +1,55 @@
+{
+  "id": "daily_vlog",
+  "nama": "Daily Vlog",
+  "mood": "warm",
+  "bpm_default": 100,
+  "duration_beats": 32,
+  "slot_detik_default": 4.0,
+  "slots": [
+    {
+      "role": "fullscreen",
+      "count": 9,
+      "beats": 4
+    }
+  ],
+  "media": {
+    "accept": [
+      "photo",
+      "video"
+    ],
+    "prefer": "video"
+  },
+  "ordering": "chronology",
+  "cover": {
+    "role": "fullscreen",
+    "title_font": "Poppins_Bold"
+  },
+  "text": {
+    "title": "my day",
+    "fields": [
+      "title",
+      "caption_jam",
+      "body"
+    ]
+  },
+  "l2_prompts": {
+    "positive": [
+      "daily vlog selfie",
+      "coffee morning",
+      "desk setup",
+      "walking street",
+      "food plate"
+    ],
+    "negative": [
+      "screenshot of text",
+      "meme",
+      "document",
+      "blurry"
+    ]
+  },
+  "musik": {
+    "judul": "Happy Daily Vlog Traveling Folk Indie Acoustic Inspiring",
+    "music_id": "7377879412664240140"
+  },
+  "min_total": 9
+}

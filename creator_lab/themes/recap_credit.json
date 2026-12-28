@@ -1,0 +1,60 @@
+{
+  "id": "recap_credit",
+  "nama": "Recap Kredit Film",
+  "mood": "warm",
+  "bpm_default": 109.1,
+  "duration_beats": 32,
+  "slot_detik_default": 8.0,
+  "slots": [
+    {
+      "role": "band",
+      "count": 1,
+      "beats": 8
+    },
+    {
+      "role": "fullscreen",
+      "count": 3,
+      "beats": 8
+    }
+  ],
+  "media": {
+    "accept": [
+      "photo",
+      "video"
+    ],
+    "prefer": "photo"
+  },
+  "ordering": "chronology",
+  "cover": {
+    "role": "band",
+    "title_font": "PlayfairDisplay_Bold"
+  },
+  "text": {
+    "title": "RECAP 2026",
+    "fields": [
+      "title",
+      "subtitle",
+      "credit"
+    ]
+  },
+  "l2_prompts": {
+    "positive": [
+      "cinematic landscape",
+      "film still",
+      "sunset silhouette",
+      "windy grass field",
+      "nostalgic memory"
+    ],
+    "negative": [
+      "screenshot of text",
+      "meme",
+      "document",
+      "selfie"
+    ]
+  },
+  "musik": {
+    "judul": "Cinematic Piano",
+    "music_id": "7448932770816509962"
+  },
+  "min_total": 4
+}

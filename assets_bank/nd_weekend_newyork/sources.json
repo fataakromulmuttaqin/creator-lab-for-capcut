@@ -1,0 +1,82 @@
+[
+  {
+    "slot": 0,
+    "note": "OPENING skyline",
+    "index": 638,
+    "source_file": "20260731-074051_86166.mp4",
+    "resolution": "720x1280",
+    "duration": 9.94
+  },
+  {
+    "slot": 1,
+    "note": "DAY ONE times square",
+    "index": 639,
+    "source_file": "20260731-074052_86167.mp4",
+    "resolution": "720x1280",
+    "duration": 10.63
+  },
+  {
+    "slot": 2,
+    "note": "CITY WALK street",
+    "index": 493,
+    "source_file": "20260504-030116_82698.mp4",
+    "resolution": "720x1280",
+    "duration": 6.83
+  },
+  {
+    "slot": 3,
+    "note": "CAFE coffee flatlay",
+    "index": 512,
+    "source_file": "20260505-074345_82757.mp4",
+    "resolution": "720x1280",
+    "duration": 4.57
+  },
+  {
+    "slot": 4,
+    "note": "BRIDGE brooklyn",
+    "index": 738,
+    "source_file": "20260824-112946_86708.mp4",
+    "resolution": "720x1280",
+    "duration": 12.03
+  },
+  {
+    "slot": 5,
+    "note": "DETAILS bike lane sign",
+    "index": 498,
+    "source_file": "20260504-030116_82703.mp4",
+    "resolution": "720x1280",
+    "duration": 9.97
+  },
+  {
+    "slot": 6,
+    "note": "GOLDEN HOUR chrysler skyline",
+    "index": 637,
+    "source_file": "20260731-074051_86165.mp4",
+    "resolution": "720x1280",
+    "duration": 7.48
+  },
+  {
+    "slot": 7,
+    "note": "CITY LIGHTS night street",
+    "index": 500,
+    "source_file": "20260504-030116_82705.mp4",
+    "resolution": "720x1280",
+    "duration": 8.87
+  },
+  {
+    "slot": 8,
+    "note": "GOING HOME evening street",
+    "index": 494,
+    "source_file": "20260504-030116_82699.mp4",
+    "resolution": "720x1280",
+    "duration": 10.9
+  },
+  {
+    "slot": 9,
+    "note": "SEE YOU crosswalk",
+    "index": 495,
+    "source_file": "20260504-030116_82700.mp4",
+    "resolution": "720x1280",
+    "duration": 22.6
+  }
+]

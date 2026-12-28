@@ -1,0 +1,58 @@
+[
+  {
+    "slot": 0,
+    "note": "OPENING bmw headlight",
+    "index": 169,
+    "source_file": "20260110-091759_79176.mp4",
+    "resolution": "720x1280",
+    "duration": 3.99
+  },
+  {
+    "slot": 1,
+    "note": "ROAD 1 mountain road",
+    "index": 483,
+    "source_file": "20260503-082835_82668.mp4",
+    "resolution": "720x1280",
+    "duration": 10.27
+  },
+  {
+    "slot": 2,
+    "note": "ROAD 2 coastal road",
+    "index": 485,
+    "source_file": "20260503-082835_82670.mp4",
+    "resolution": "720x1280",
+    "duration": 8.0
+  },
+  {
+    "slot": 3,
+    "note": "DETAIL sunset rear",
+    "index": 489,
+    "source_file": "20260503-082835_82674.mp4",
+    "resolution": "720x1280",
+    "duration": 17.77
+  },
+  {
+    "slot": 4,
+    "note": "DROP A garage rear",
+    "index": 171,
+    "source_file": "20260110-091759_79178.mp4",
+    "resolution": "720x1280",
+    "duration": 3.92
+  },
+  {
+    "slot": 5,
+    "note": "DROP B tail light",
+    "index": 174,
+    "source_file": "20260110-091759_79181.mp4",
+    "resolution": "720x1280",
+    "duration": 3.72
+  },
+  {
+    "slot": 6,
+    "note": "SUNSET driving away",
+    "index": 490,
+    "source_file": "20260503-082835_82675.mp4",
+    "resolution": "720x1280",
+    "duration": 10.3
+  }
+]

@@ -1,0 +1,95 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<title>Creator Lab for CapCut — Layout A · Split Preview</title>
+<style>
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body { font-family: "Segoe UI", system-ui, sans-serif; background: #f7f4ef; color: #1c1a17; height: 900px; overflow: hidden; }
+  .wrap { max-width: 1440px; margin: 0 auto; height: 900px; display: flex; flex-direction: column; }
+  header { height: 76px; display: flex; align-items: center; padding: 0 44px; gap: 26px; }
+  .brand { font-size: 22px; font-weight: 800; letter-spacing: -0.03em; }
+  .brand i { color: #d2451e; font-style: normal; }
+  .dots { display: flex; gap: 8px; align-items: center; margin-left: 20px; }
+  .dots b { font-size: 11px; letter-spacing: .14em; text-transform: uppercase; color: #8a8378; font-weight: 600; }
+  .dots span { width: 26px; height: 4px; border-radius: 3px; background: #ded8cd; }
+  .dots span.on { background: #d2451e; }
+  .cap { margin-left: auto; font-size: 12px; color: #6c665d; display: flex; gap: 8px; align-items: center; }
+  .cap i { width: 7px; height: 7px; border-radius: 50%; background: #2f9e6e; display: inline-block; }
+  main { flex: 1; display: grid; grid-template-columns: 440px 1fr; gap: 40px; padding: 10px 44px 40px; min-height: 0; }
+  .kicker { font-size: 11px; letter-spacing: .2em; text-transform: uppercase; color: #d2451e; font-weight: 700; }
+  h1 { font-family: Georgia, "Times New Roman", serif; font-weight: 400; font-size: 46px; letter-spacing: -0.02em; margin-top: 8px; line-height: 1.05; }
+  .lede { color: #77706a; font-size: 13.5px; margin-top: 10px; line-height: 1.55; max-width: 390px; }
+  ul.themes { list-style: none; margin-top: 22px; border-top: 1px solid #ddd6ca; }
+  ul.themes li { display: flex; align-items: center; gap: 14px; padding: 13px 6px 13px 4px; border-bottom: 1px solid #e4ddd2; cursor: pointer; }
+  ul.themes li .no { font-family: Georgia, serif; font-style: italic; font-size: 15px; color: #b3aa9c; width: 26px; }
+  ul.themes li b { font-size: 15.5px; font-weight: 600; display: block; }
+  ul.themes li small { font-size: 11.5px; color: #99917f; letter-spacing: .03em; }
+  ul.themes li .arr { margin-left: auto; color: #cfc7b8; font-size: 16px; }
+  ul.themes li.on { background: #1c1a17; color: #f7f4ef; border-radius: 10px; border-bottom-color: transparent; padding-left: 14px; padding-right: 14px; margin: 6px -10px; }
+  ul.themes li.on .no { color: #f0a48e; }
+  ul.themes li.on small { color: #b9b2a4; }
+  ul.themes li.on .arr { color: #f7f4ef; }
+  .stage { display: flex; align-items: center; gap: 44px; }
+  .phone { width: 262px; height: 466px; border-radius: 34px; padding: 9px; background: #1c1a17; box-shadow: 0 30px 60px rgba(40,28,18,.28); flex: none; }
+  .phone .glass { width: 100%; height: 100%; border-radius: 27px; background: linear-gradient(165deg, #f0d8b8 0%, #cf9060 45%, #7a4c32 78%, #3d261a 100%); display: flex; flex-direction: column; align-items: center; justify-content: center; color: #fff; text-align: center; }
+  .phone .t1 { font-family: Georgia, serif; font-weight: 700; font-size: 38px; line-height: 1.02; }
+  .phone .t2 { font-family: "Segoe Script", cursive; font-size: 19px; margin-top: 4px; }
+  .phone .raised { position: relative; z-index: 1; }
+  .info { flex: 1; max-width: 440px; }
+  .eyebrow { font-size: 11px; letter-spacing: .18em; text-transform: uppercase; color: #8a8378; font-weight: 700; }
+  .info h2 { font-family: Georgia, serif; font-weight: 400; font-size: 42px; letter-spacing: -0.02em; margin-top: 6px; }
+  .info .desc { color: #6c665d; font-size: 14px; line-height: 1.6; margin-top: 10px; }
+  .specs { display: grid; grid-template-columns: 1fr 1fr; gap: 1px; background: #ddd6ca; border: 1px solid #ddd6ca; border-radius: 12px; overflow: hidden; margin-top: 22px; }
+  .specs div { background: #fbf9f5; padding: 13px 14px; }
+  .specs label { display: block; font-size: 10.5px; letter-spacing: .14em; text-transform: uppercase; color: #948c7e; }
+  .specs b { display: block; font-size: 15px; margin-top: 3px; font-weight: 600; }
+  .go { display: flex; align-items: center; justify-content: space-between; margin-top: 22px; background: #d2451e; color: #fff; border-radius: 12px; padding: 16px 18px; font-weight: 700; font-size: 15px; }
+  .go span { font-size: 18px; }
+  .hint { font-size: 11.5px; color: #99917f; margin-top: 10px; line-height: 1.5; }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <div class="brand">creator lab<i>.</i></div>
+    <div class="dots"><b>Langkah 1 dari 4</b><span class="on"></span><span></span><span></span><span></span></div>
+    <div class="cap"><i></i>CapCut Desktop tersambung · Auto-sync ON</div>
+  </header>
+  <main>
+    <section>
+      <div class="kicker">Pilih tema</div>
+      <h1>Mulai dari<br>satu tema.</h1>
+      <p class="lede">Creator Lab for CapCut yang menyusun klip, potongan, teks, dan beat-nya. Kamu tinggal masukkan foto &amp; video.</p>
+      <ul class="themes">
+        <li class="on"><span class="no">01</span><div><b>Minimal Aesthetic</b><small>15 dtk · 4 klip · 125 BPM</small></div><span class="arr">→</span></li>
+        <li><span class="no">02</span><div><b>Travel Dump</b><small>24 dtk · 14 klip · 109 BPM</small></div><span class="arr">→</span></li>
+        <li><span class="no">03</span><div><b>2026 DUMP</b><small>24 dtk · 14 klip · 109 BPM</small></div><span class="arr">→</span></li>
+        <li><span class="no">04</span><div><b>Daily Vlog</b><small>20 dtk · 9 klip · 100 BPM</small></div><span class="arr">→</span></li>
+        <li><span class="no">05</span><div><b>City Weekend</b><small>24 dtk · 4 klip · 109 BPM</small></div><span class="arr">→</span></li>
+        <li><span class="no">06</span><div><b>Note to Myself</b><small>15 dtk · 4 klip · 109 BPM</small></div><span class="arr">→</span></li>
+        <li><span class="no">07</span><div><b>Coming Soon</b><small>18 dtk · 4 klip · 110 BPM</small></div><span class="arr">→</span></li>
+        <li><span class="no">08</span><div><b>Recap Kredit Film</b><small>37 dtk · 4 klip · 109 BPM</small></div><span class="arr">→</span></li>
+      </ul>
+    </section>
+
+    <section class="stage">
+      <div class="phone"><div class="glass"><div class="raised"><div class="t1">save the</div><div class="t2">moment</div></div></div></div>
+      <div class="info">
+        <div class="eyebrow">Tema terpilih · 01</div>
+        <h2>Minimal Aesthetic</h2>
+        <p class="desc">Empat potongan tenang dengan serif elegan + script lembut, dissolve halus mengikuti ketukan lagu. Cocok untuk foto suasana &amp; momen kecil.</p>
+        <div class="specs">
+          <div><label>Durasi</label><b>15 detik</b></div>
+          <div><label>Klip / foto</label><b>4 slot</b></div>
+          <div><label>Beat-sync</label><b>125 BPM</b></div>
+          <div><label>Font</label><b>Playfair · Pacifico</b></div>
+        </div>
+        <div class="go">Lanjut ke Footage <span>→</span></div>
+        <p class="hint">Draft ditulis ke CapCut → Projects, lalu tersinkron otomatis ☁ ke HP-mu. CapCut Desktop harus tertutup saat menulis.</p>
+      </div>
+    </section>
+  </main>
+</div>
+</body>
+</html>

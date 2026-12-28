@@ -1,0 +1,133 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<title>Creator Lab for CapCut — Warm Editorial</title>
+<style>
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body { font-family: "Segoe UI", system-ui, sans-serif; background: #f4ece1; color: #2a211a; height: 900px; display: flex; overflow: hidden; }
+  .rail { width: 252px; padding: 30px 26px 26px; border-right: 1px solid #d9cbb9; display: flex; flex-direction: column; }
+  .logo { font-family: Georgia, "Times New Roman", serif; font-size: 40px; line-height: 1; letter-spacing: -0.03em; }
+  .logo i { color: #b5522f; }
+  .tag { font-size: 10.5px; letter-spacing: .22em; text-transform: uppercase; color: #8c7a66; margin-top: 8px; }
+  .menu { margin-top: 44px; display: flex; flex-direction: column; }
+  .menu a { display: flex; align-items: baseline; gap: 12px; padding: 11px 0; text-decoration: none; color: #7a6a58; font-size: 13px; letter-spacing: .06em; text-transform: uppercase; border-bottom: 1px solid #e6dbcc; }
+  .menu a .n { font-family: Georgia, serif; font-style: italic; font-size: 12px; color: #b8a48e; width: 18px; }
+  .menu a.on { color: #2a211a; font-weight: 700; }
+  .menu a.on .n { color: #b5522f; }
+  .foot { margin-top: auto; font-size: 11.5px; color: #8c7a66; line-height: 1.6; }
+  .foot b { display: inline-block; color: #2a211a; font-size: 11px; letter-spacing: .12em; text-transform: uppercase; }
+  .ok { display: inline-block; margin-top: 6px; padding: 3px 9px; border: 1px solid #6f7a56; color: #55603f; border-radius: 99px; font-size: 10.5px; letter-spacing: .06em; }
+  .main { flex: 1; display: flex; flex-direction: column; min-width: 0; }
+  .top { display: flex; align-items: center; justify-content: space-between; padding: 22px 34px 0; font-size: 11px; letter-spacing: .18em; text-transform: uppercase; color: #8c7a66; }
+  .top .st b { color: #b5522f; }
+  .hero { padding: 20px 34px 6px; }
+  .hero h1 { font-family: Georgia, "Times New Roman", serif; font-weight: 400; font-size: 44px; letter-spacing: -0.02em; line-height: 1.05; }
+  .hero h1 em { color: #b5522f; }
+  .hero p { margin-top: 8px; font-size: 13px; color: #7a6a58; max-width: 520px; line-height: 1.5; }
+  .body { flex: 1; display: grid; grid-template-columns: 1fr 318px; gap: 30px; padding: 18px 34px 26px; overflow: hidden; }
+  .grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 16px; align-content: start; }
+  .tcard { cursor: pointer; }
+  .cover { aspect-ratio: 3 / 4; border-radius: 4px; position: relative; overflow: hidden; display: flex; align-items: flex-end; padding: 14px; color: #fff; }
+  .cover::before { content: ""; position: absolute; inset: 0; background: linear-gradient(180deg, transparent 30%, rgba(20,12,6,.55)); }
+  .cover span { position: relative; font-family: Georgia, serif; font-size: 19px; line-height: 1.1; text-shadow: 0 2px 12px rgba(0,0,0,.35); }
+  .tcard.sel .cover { outline: 2px solid #2a211a; outline-offset: 3px; }
+  .meta { display: flex; justify-content: space-between; margin-top: 9px; font-size: 10.5px; letter-spacing: .12em; text-transform: uppercase; color: #8c7a66; }
+  .tname { margin-top: 3px; font-size: 13.5px; font-weight: 600; }
+  .tcard.sel .tname::after { content: " — dipilih"; color: #b5522f; font-weight: 400; }
+  .summary { border: 1px solid #2a211a; padding: 22px; height: max-content; background: #f8f1e7; }
+  .summary h3 { font-family: Georgia, serif; font-weight: 400; font-style: italic; font-size: 22px; }
+  .summary .tiny { font-size: 10.5px; letter-spacing: .2em; text-transform: uppercase; color: #8c7a66; margin-top: 4px; }
+  .dl { margin-top: 16px; font-size: 13px; }
+  .dl div { display: flex; align-items: baseline; padding: 8px 0; border-bottom: 1px dotted #c8b7a2; }
+  .dl span { color: #8c7a66; }
+  .dl b { margin-left: auto; text-align: right; font-weight: 600; }
+  .cta { margin-top: 18px; display: flex; align-items: center; justify-content: space-between; background: #2a211a; color: #f8f1e7; padding: 14px 16px; font-size: 13.5px; letter-spacing: .04em; cursor: pointer; }
+  .cta i { font-style: normal; font-family: Georgia, serif; font-size: 20px; line-height: 1; }
+  .note { margin-top: 10px; font-size: 11.5px; color: #8c7a66; line-height: 1.55; font-style: italic; }
+</style>
+</head>
+<body>
+  <aside class="rail">
+    <div class="logo">creator lab<i>.</i></div>
+    <div class="tag">CapCut Creator Lab for CapCutte Studio</div>
+    <nav class="menu">
+      <a class="on" href="#"><span class="n">01</span>Studio</a>
+      <a href="#"><span class="n">02</span>Library Tema · 8</a>
+      <a href="#"><span class="n">03</span>Musik &amp; Beat</a>
+      <a href="#"><span class="n">04</span>Aset</a>
+      <a href="#"><span class="n">05</span>Riwayat</a>
+      <a href="#"><span class="n">06</span>Pengaturan</a>
+    </nav>
+    <div class="foot"><b>CapCut Desktop</b><br>v10.1.0.4336 · 6 draft di Projects<br><span class="ok">● Terhubung · Auto-sync ☁ ON</span></div>
+  </aside>
+
+  <div class="main">
+    <div class="top"><span><b>Langkah 1 dari 4</b> — Pilih tema</span><span>Kamu · Pro</span></div>
+    <div class="hero">
+      <h1>Mau bikin apa <em>hari ini?</em></h1>
+      <p>Pilih satu tema. Creator Lab for CapCut yang mengatur klip, potongan, teks, musik, dan beat-nya — hasilnya draft CapCut siap di HP.</p>
+    </div>
+
+    <div class="body">
+      <div class="grid">
+        <div class="tcard sel">
+          <div class="cover" style="background:linear-gradient(150deg,#e9cda8,#b97a52 55%,#5c3c2a)"><span>save the<br>moment</span></div>
+          <div class="meta"><span>15 dtk</span><span>4 klip · 125 BPM</span></div>
+          <div class="tname">Minimal Aesthetic</div>
+        </div>
+        <div class="tcard">
+          <div class="cover" style="background:linear-gradient(150deg,#8ec9dd,#2d7fa3 55%,#173e54)"><span>TRAVEL<br>DUMP</span></div>
+          <div class="meta"><span>24 dtk</span><span>14 klip · 109 BPM</span></div>
+          <div class="tname">Travel Dump</div>
+        </div>
+        <div class="tcard">
+          <div class="cover" style="background:linear-gradient(150deg,#ffd27a,#ef8354 55%,#b33f2c)"><span>2026<br>DUMP</span></div>
+          <div class="meta"><span>24 dtk</span><span>14 klip · 109 BPM</span></div>
+          <div class="tname">2026 DUMP</div>
+        </div>
+        <div class="tcard">
+          <div class="cover" style="background:linear-gradient(150deg,#c6dcb8,#6a9c7c 55%,#365a48)"><span>my day</span></div>
+          <div class="meta"><span>20 dtk</span><span>9 klip · 100 BPM</span></div>
+          <div class="tname">Daily Vlog</div>
+        </div>
+        <div class="tcard">
+          <div class="cover" style="background:linear-gradient(150deg,#a494f0,#4c3d9e 55%,#1f1a45)"><span>CITY<br>WEEKEND</span></div>
+          <div class="meta"><span>24 dtk</span><span>4 klip · 109 BPM</span></div>
+          <div class="tname">City Weekend</div>
+        </div>
+        <div class="tcard">
+          <div class="cover" style="background:linear-gradient(150deg,#dccaba,#907e6d 55%,#42382f)"><span>note to<br>myself</span></div>
+          <div class="meta"><span>15 dtk</span><span>4 klip · 109 BPM</span></div>
+          <div class="tname">Note to Myself</div>
+        </div>
+        <div class="tcard">
+          <div class="cover" style="background:linear-gradient(150deg,#434956,#1e222c 55%,#0f1116)"><span>COMING<br>SOON</span></div>
+          <div class="meta"><span>18 dtk</span><span>4 klip · 110 BPM</span></div>
+          <div class="tname">Coming Soon</div>
+        </div>
+        <div class="tcard">
+          <div class="cover" style="background:linear-gradient(150deg,#f1d5b4,#c98c5c 55%,#6b4226)"><span>RECAP<br>2026</span></div>
+          <div class="meta"><span>37 dtk</span><span>4 klip · 109 BPM</span></div>
+          <div class="tname">Recap Kredit Film</div>
+        </div>
+      </div>
+
+      <aside class="summary">
+        <h3>Ringkasan pilihan</h3>
+        <div class="tiny">Minimal Aesthetic</div>
+        <div class="dl">
+          <div><span>Durasi</span><b>15 detik</b></div>
+          <div><span>Rasio</span><b>9:16 · 1080p</b></div>
+          <div><span>Klip / foto</span><b>4 slot</b></div>
+          <div><span>Beat-sync</span><b>125 BPM · on</b></div>
+          <div><span>Musik</span><b>Aesthetic Music for Café</b></div>
+          <div><span>Font</span><b>Playfair Bold · Pacifico</b></div>
+        </div>
+        <div class="cta">Buat project CapCut <i>→</i></div>
+        <p class="note">CapCut Desktop harus tertutup saat draft ditulis. Creator Lab for CapCut menawarkan menutupnya, lalu menyinkronkan otomatis ☁ ke HP-mu.</p>
+      </aside>
+    </div>
+  </div>
+</body>
+</html>

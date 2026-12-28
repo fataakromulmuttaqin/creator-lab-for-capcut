@@ -1,0 +1,25 @@
+{
+  "pattern_key": "nd_coming_soon",
+  "pattern": "Coming Soon / Trailer / Intro",
+  "market": "non_domestic",
+  "draft_name": "ND-C Coming Soon (demo)",
+  "draft_folder": "C:\\Users\\asus_\\AppData\\Local\\CapCut\\User Data\\Projects\\com.lveditor.draft\\ND-C Coming Soon (demo)",
+  "template_title": "COMING SOON",
+  "caption": "Epic teaser template for launches, announcements and events.",
+  "hashtags": [
+    "#comingsoon",
+    "#trailer",
+    "#teaser",
+    "#intro",
+    "#cinematic"
+  ],
+  "duration_seconds": 20.0,
+  "slots": 4,
+  "files": [
+    "cover.jpg",
+    "draft_content.json",
+    "draft_meta_info.json",
+    "metadata.json",
+    "README.md"
+  ]
+}

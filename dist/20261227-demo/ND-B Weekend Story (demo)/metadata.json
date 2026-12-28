@@ -1,0 +1,25 @@
+{
+  "pattern_key": "nd_weekend_story",
+  "pattern": "Weekend Story / Travel",
+  "market": "non_domestic",
+  "draft_name": "ND-B Weekend Story (demo)",
+  "draft_folder": "C:\\Users\\asus_\\AppData\\Local\\CapCut\\User Data\\Projects\\com.lveditor.draft\\ND-B Weekend Story (demo)",
+  "template_title": "WEEKEND STORY",
+  "caption": "Weekend travel cinematic template — one city, one mood.",
+  "hashtags": [
+    "#weekend",
+    "#travel",
+    "#vlog",
+    "#cinematic",
+    "#citylife"
+  ],
+  "duration_seconds": 24.0,
+  "slots": 9,
+  "files": [
+    "cover.jpg",
+    "draft_content.json",
+    "draft_meta_info.json",
+    "metadata.json",
+    "README.md"
+  ]
+}

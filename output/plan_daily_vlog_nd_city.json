@@ -1,0 +1,341 @@
+{
+  "creator_lab": "0.1.0-t1",
+  "dibuat": "2026-12-28T14:40:30",
+  "theme": {
+    "id": "daily_vlog",
+    "nama": "Daily Vlog",
+    "mood": "warm",
+    "ordering": "chronology",
+    "bpm_default": 100,
+    "slot_detik_default": 4.0
+  },
+  "dir": "assets_bank\\nd_daily_vlog_city",
+  "seed": 42,
+  "mode": "L1",
+  "weights": {
+    "theme": 0.0,
+    "tech": 0.6,
+    "div": 0.25,
+    "role": 0.15
+  },
+  "ringkasan": {
+    "file_media": 9,
+    "kandidat_lolos": 9,
+    "ditolak": 0,
+    "skip": 0,
+    "slot_terisi": 9,
+    "slot_dibutuhkan": 9,
+    "waktu_detik": 17.54
+  },
+  "slots": [
+    {
+      "urutan": 1,
+      "slot": 2,
+      "role": "fullscreen",
+      "file": "slot_03.mp4",
+      "tipe": "video",
+      "hash": "ad3c6b347bfcc70a53cd26d1a0baebc5ac2cecf3",
+      "resolusi": [
+        1080,
+        1920
+      ],
+      "durasi": 9.31,
+      "captured_at": "2021-12-13T06:38:19.000000Z",
+      "skor": {
+        "final": 64.76,
+        "tech": 65.97,
+        "div": 0.581,
+        "role_fit": 0.709,
+        "jitter": 0.223
+      },
+      "metrik": {
+        "sharpness": 0.8697,
+        "exposure": 0.9086,
+        "colorfulness": 0.1821,
+        "warmth": 0.3162,
+        "motion": 0.6586,
+        "faces": 0.0
+      },
+      "alasan": "tech 66.0 (tajam 0.87, eksposur 0.91, warna 0.18, hangat 0.32); diversity 0.58; role-fit 0.71",
+      "best_window": {
+        "start": 6.91,
+        "end": 9.31
+      }
+    },
+    {
+      "urutan": 2,
+      "slot": 5,
+      "role": "fullscreen",
+      "file": "slot_08.mp4",
+      "tipe": "video",
+      "hash": "c40029046494789b0d8f8a8e8f51dea4b1dce793",
+      "resolusi": [
+        1080,
+        1920
+      ],
+      "durasi": 43.99,
+      "captured_at": "2022-08-16T21:04:37.000000Z",
+      "skor": {
+        "final": 51.63,
+        "tech": 45.74,
+        "div": 0.67,
+        "role_fit": 0.496,
+        "jitter": 0.422
+      },
+      "metrik": {
+        "sharpness": 0.2941,
+        "exposure": 0.7352,
+        "colorfulness": 0.5707,
+        "warmth": 0.2198,
+        "motion": 0.2294,
+        "faces": 0.0
+      },
+      "alasan": "tech 45.7 (tajam 0.29, eksposur 0.74, warna 0.57, hangat 0.22); diversity 0.67; role-fit 0.50",
+      "best_window": {
+        "start": 36.66,
+        "end": 39.06
+      }
+    },
+    {
+      "urutan": 3,
+      "slot": 7,
+      "role": "fullscreen",
+      "file": "slot_05.mp4",
+      "tipe": "video",
+      "hash": "c8d7254d337ec71fa39fcfc329e0baada256c9a0",
+      "resolusi": [
+        1080,
+        1920
+      ],
+      "durasi": 11.56,
+      "captured_at": "2023-04-13T16:14:26.000000Z",
+      "skor": {
+        "final": 42.93,
+        "tech": 33.65,
+        "div": 0.708,
+        "role_fit": 0.335,
+        "jitter": 0.677
+      },
+      "metrik": {
+        "sharpness": 0.281,
+        "exposure": 0.3496,
+        "colorfulness": 0.4155,
+        "warmth": 0.3479,
+        "motion": 0.072,
+        "faces": 0.0
+      },
+      "alasan": "tech 33.6 (tajam 0.28, eksposur 0.35, warna 0.42, hangat 0.35); diversity 0.71; role-fit 0.34",
+      "best_window": {
+        "start": 0.0,
+        "end": 2.4
+      }
+    },
+    {
+      "urutan": 4,
+      "slot": 1,
+      "role": "fullscreen",
+      "file": "slot_04.mp4",
+      "tipe": "video",
+      "hash": "bb74a88f8ed90a51dc6c391a1addb9a8c34d39c3",
+      "resolusi": [
+        1080,
+        1920
+      ],
+      "durasi": 5.95,
+      "captured_at": "2023-04-30T11:59:53.000000Z",
+      "skor": {
+        "final": 81.58,
+        "tech": 75.96,
+        "div": 1.0,
+        "role_fit": 0.734,
+        "jitter": 0.736
+      },
+      "metrik": {
+        "sharpness": 1.0,
+        "exposure": 0.7531,
+        "colorfulness": 0.2313,
+        "warmth": 0.8666,
+        "motion": 0.5142,
+        "faces": 0.0
+      },
+      "alasan": "tech 76.0 (tajam 1.00, eksposur 0.75, warna 0.23, hangat 0.87); diversity 1.00; role-fit 0.73",
+      "best_window": {
+        "start": 0.5,
+        "end": 2.9
+      }
+    },
+    {
+      "urutan": 5,
+      "slot": 3,
+      "role": "fullscreen",
+      "file": "slot_07.mp4",
+      "tipe": "video",
+      "hash": "b5a2bad013eabc38e6cabd8e932a9994afd989db",
+      "resolusi": [
+        1080,
+        1920
+      ],
+      "durasi": 18.6,
+      "captured_at": "2023-06-20T21:20:16.000000Z",
+      "skor": {
+        "final": 53.2,
+        "tech": 46.3,
+        "div": 0.774,
+        "role_fit": 0.405,
+        "jitter": 0.087
+      },
+      "metrik": {
+        "sharpness": 0.6161,
+        "exposure": 0.2554,
+        "colorfulness": 0.2027,
+        "warmth": 0.796,
+        "motion": 0.3637,
+        "faces": 0.0
+      },
+      "alasan": "tech 46.3 (tajam 0.62, eksposur 0.26, warna 0.20, hangat 0.80); diversity 0.77; role-fit 0.41",
+      "best_window": {
+        "start": 6.2,
+        "end": 8.6
+      }
+    },
+    {
+      "urutan": 6,
+      "slot": 4,
+      "role": "fullscreen",
+      "file": "slot_01.mp4",
+      "tipe": "video",
+      "hash": "10aa3f937642d3559e2a6f78023cc879020b06d8",
+      "resolusi": [
+        1440,
+        2560
+      ],
+      "durasi": 11.03,
+      "captured_at": "2023-07-17T07:19:17.000000Z",
+      "skor": {
+        "final": 52.79,
+        "tech": 58.72,
+        "div": 0.338,
+        "role_fit": 0.607,
+        "jitter": 0.025
+      },
+      "metrik": {
+        "sharpness": 0.6265,
+        "exposure": 0.9598,
+        "colorfulness": 0.1484,
+        "warmth": 0.4021,
+        "motion": 0.5311,
+        "faces": 0.0
+      },
+      "alasan": "tech 58.7 (tajam 0.63, eksposur 0.96, warna 0.15, hangat 0.40); diversity 0.34; role-fit 0.61",
+      "best_window": {
+        "start": 1.84,
+        "end": 4.24
+      }
+    },
+    {
+      "urutan": 7,
+      "slot": 9,
+      "role": "fullscreen",
+      "file": "slot_02.mp4",
+      "tipe": "video",
+      "hash": "127480237d7b32ae24e41ffbe7caaf26fb7992e3",
+      "resolusi": [
+        1080,
+        1920
+      ],
+      "durasi": 15.29,
+      "captured_at": "2023-11-08T12:31:54.000000Z",
+      "skor": {
+        "final": 34.35,
+        "tech": 41.18,
+        "div": 0.131,
+        "role_fit": 0.424,
+        "jitter": 0.275
+      },
+      "metrik": {
+        "sharpness": 0.3895,
+        "exposure": 0.7167,
+        "colorfulness": 0.1364,
+        "warmth": 0.2867,
+        "motion": 0.2658,
+        "faces": 0.0
+      },
+      "alasan": "tech 41.2 (tajam 0.39, eksposur 0.72, warna 0.14, hangat 0.29); diversity 0.13; role-fit 0.42",
+      "best_window": {
+        "start": 0.0,
+        "end": 2.4
+      }
+    },
+    {
+      "urutan": 8,
+      "slot": 6,
+      "role": "fullscreen",
+      "file": "slot_00.mp4",
+      "tipe": "video",
+      "hash": "40140ce35cd146e0e322373bc48b4e9868e46e67",
+      "resolusi": [
+        720,
+        1280
+      ],
+      "durasi": 10.13,
+      "captured_at": "2023-12-01T10:16:16.000000Z",
+      "skor": {
+        "final": 47.29,
+        "tech": 50.97,
+        "div": 0.358,
+        "role_fit": 0.517,
+        "jitter": 0.639
+      },
+      "metrik": {
+        "sharpness": 0.8831,
+        "exposure": 0.2183,
+        "colorfulness": 0.2175,
+        "warmth": 0.478,
+        "motion": 0.4704,
+        "faces": 0.0
+      },
+      "alasan": "tech 51.0 (tajam 0.88, eksposur 0.22, warna 0.22, hangat 0.48); diversity 0.36; role-fit 0.52",
+      "best_window": {
+        "start": 1.69,
+        "end": 4.09
+      }
+    },
+    {
+      "urutan": 9,
+      "slot": 8,
+      "role": "fullscreen",
+      "file": "slot_06.mp4",
+      "tipe": "video",
+      "hash": "2469181a204660d757a88fb0ca5c81dd8138ae9f",
+      "resolusi": [
+        1080,
+        1920
+      ],
+      "durasi": 36.18,
+      "captured_at": "2024-01-26T17:13:23.000000Z",
+      "skor": {
+        "final": 42.06,
+        "tech": 52.49,
+        "div": 0.08,
+        "role_fit": 0.572,
+        "jitter": 0.892
+      },
+      "metrik": {
+        "sharpness": 0.554,
+        "exposure": 0.8064,
+        "colorfulness": 0.3227,
+        "warmth": 0.2138,
+        "motion": 0.4012,
+        "faces": 0.0
+      },
+      "alasan": "tech 52.5 (tajam 0.55, eksposur 0.81, warna 0.32, hangat 0.21); diversity 0.08; role-fit 0.57",
+      "best_window": {
+        "start": 33.16,
+        "end": 35.56
+      }
+    }
+  ],
+  "ditolak": [],
+  "skip": [],
+  "warnings": []
+}

@@ -1,0 +1,1784 @@
+{
+  "generated": "2026-12-27",
+  "source": "pycapcut.metadata (snapshot 2025-08) + uji CapCut Desktop 10.1.0.4336",
+  "stats": {
+    "transitions": {
+      "total": 1137,
+      "non_vip": 152,
+      "vip": 985
+    },
+    "filters": {
+      "total": 454,
+      "non_vip": 112,
+      "vip": 342
+    },
+    "video_effects": {
+      "total": 1583,
+      "non_vip": 314,
+      "vip": 1269
+    },
+    "video_intro": {
+      "total": 251,
+      "non_vip": 43,
+      "vip": 208
+    },
+    "video_outro": {
+      "total": 219,
+      "non_vip": 22,
+      "vip": 197
+    },
+    "group_animations": {
+      "total": 108,
+      "non_vip": 71,
+      "vip": 37
+    },
+    "text_intro": {
+      "total": 182,
+      "non_vip": 62,
+      "vip": 120
+    },
+    "text_outro": {
+      "total": 100,
+      "non_vip": 35,
+      "vip": 65
+    },
+    "text_loop": {
+      "total": 81,
+      "non_vip": 23,
+      "vip": 58
+    },
+    "audio_scene": {
+      "total": 213,
+      "non_vip": 38,
+      "vip": 175
+    },
+    "tone": {
+      "total": 11,
+      "non_vip": 5,
+      "vip": 6
+    },
+    "fonts": {
+      "total": 348,
+      "non_vip": 160,
+      "vip": 188
+    },
+    "character_effects": {
+      "total": 254,
+      "non_vip": 123,
+      "vip": 131
+    }
+  },
+  "verified_in_10_1": {
+    "transitions": [
+      "抖动",
+      "叠化",
+      "闪白",
+      "推近",
+      "中轴旋转"
+    ],
+    "filters": [
+      "冷蓝",
+      "温柔",
+      "BW_2",
+      "VHS_I"
+    ],
+    "video_effects": [
+      "Betamax"
+    ],
+    "video_effects_vip": [
+      "胶片闪切"
+    ],
+    "video_intro": [
+      "向上滑动"
+    ],
+    "video_outro": [
+      "渐隐"
+    ],
+    "group_animations": [
+      "小火车"
+    ],
+    "text_intro": [
+      "渐显",
+      "向上滑动",
+      "放大"
+    ],
+    "text_outro": [
+      "渐隐",
+      "弹簧"
+    ],
+    "text_loop": [
+      "色差故障",
+      "晃动"
+    ],
+    "fonts": [
+      "BebasNeue",
+      "Anton",
+      "PlayfairDisplay_Italic",
+      "Montserrat",
+      "Poppins_Bold",
+      "KaushanScript",
+      "思源粗宋"
+    ],
+    "audio_scene": [
+      "回音"
+    ],
+    "tone": [
+      "花栗鼠"
+    ]
+  },
+  "non_vip_pools": {
+    "transitions": {
+      "halus": [
+        "叠化",
+        "色彩溶解",
+        "色彩溶解_II",
+        "眩光叠化",
+        "泛白",
+        "转场_模糊",
+        "模糊细闪",
+        "亮点模糊"
+      ],
+      "whip_slide": [
+        "上移",
+        "下移",
+        "左移",
+        "右移",
+        "滑动",
+        "向上",
+        "向下",
+        "向左",
+        "向右",
+        "横向拉幕",
+        "竖向拉幕",
+        "横向模糊",
+        "竖向模糊",
+        "斜向分割",
+        "向右擦除"
+      ],
+      "zoom": [
+        "推近",
+        "拉远",
+        "画中画放大",
+        "旋焦",
+        "星星变焦",
+        "无限穿越_I",
+        "无限穿越_II",
+        "放射"
+      ],
+      "flash": [
+        "闪白",
+        "闪黑",
+        "频闪",
+        "闪光灯",
+        "负片爆闪",
+        "彩色负片频闪",
+        "故障爆闪",
+        "黑白闪光"
+      ],
+      "glitch": [
+        "故障",
+        "彩色故障",
+        "色差故障",
+        "扭曲",
+        "马赛克",
+        "百叶窗",
+        "彩色波纹"
+      ],
+      "shake": [
+        "抖动",
+        "抖动_II",
+        "震动",
+        "弹跳"
+      ],
+      "retro_film": [
+        "旧胶片",
+        "回忆",
+        "回忆_II",
+        "复古放映",
+        "燃烧_I",
+        "燃烧_II",
+        "水墨",
+        "翻页",
+        "撕纸",
+        "岁月的痕迹"
+      ],
+      "rotate_light": [
+        "中轴旋转",
+        "顺时针旋转",
+        "逆时针旋转",
+        "光束",
+        "炫光",
+        "泛光",
+        "圆形遮罩",
+        "圆形扫描",
+        "风车"
+      ],
+      "cute_playful": [
+        "云朵",
+        "云朵_II",
+        "星星",
+        "爱心_I",
+        "爱心_II",
+        "泡泡模糊",
+        "眨眼",
+        "飘雪",
+        "粒子"
+      ]
+    },
+    "filters": {
+      "cinematic_cool": [
+        "冷蓝",
+        "青橙",
+        "冷调",
+        "幽蓝",
+        "酚蓝",
+        "冰城",
+        "月夜",
+        "青灰",
+        "蓝魔",
+        "柏林",
+        "旧金山"
+      ],
+      "warm_golden": [
+        "暖黄",
+        "落日",
+        "熔金",
+        "砂金",
+        "秋天",
+        "傍晚",
+        "橙蓝",
+        "焰色",
+        "暗棕"
+      ],
+      "soft_pastel": [
+        "温柔",
+        "蜜桃",
+        "奶绿",
+        "晴空",
+        "好梦",
+        "怦然心动",
+        "白茶",
+        "日常1",
+        "日常2"
+      ],
+      "retro_film": [
+        "复古2",
+        "复古3",
+        "VHS_I",
+        "VHS_II",
+        "VHS_III",
+        "cowboy_retro",
+        "_1980"
+      ],
+      "bw_mono": [
+        "BW_2",
+        "BW_3",
+        "默片",
+        "硬朗"
+      ],
+      "grain_texture": [
+        "Soft_Grain",
+        "磨砂肌",
+        "牛皮纸",
+        "灰调",
+        "净透"
+      ],
+      "vivid_pop": [
+        "高饱和战士",
+        "鲜艳_I",
+        "鲜艳_II",
+        "赛博朋克",
+        "蒸汽波",
+        "夜视仪",
+        "绝对红",
+        "紫红",
+        "拉斯维加斯"
+      ],
+      "food_cafe": [
+        "烘焙",
+        "料理",
+        "美食1",
+        "美食2",
+        "简餐",
+        "西餐",
+        "法餐",
+        "江浙沪",
+        "深沙滩色"
+      ]
+    },
+    "video_effects": {
+      "cinematic_film": [
+        "胶片",
+        "胶片漏光",
+        "胶片漏光_II",
+        "老电影_II",
+        "电影感",
+        "柔光",
+        "天使光",
+        "晴天光线",
+        "丁达尔光线",
+        "暗角",
+        "噪点",
+        "荧幕噪点",
+        "磨砂纹理",
+        "泛光爆闪",
+        "光晕"
+      ],
+      "retro_vhs": [
+        "复古_DV",
+        "复古蓝调",
+        "彩噪画质",
+        "黑白VHS",
+        "电视纹理",
+        "隔行扫描",
+        "荧幕噪点_II",
+        "放映机抖动",
+        "倒带",
+        "老电视卡顿"
+      ],
+      "light_sparkle": [
+        "细闪",
+        "细闪_II",
+        "闪光灯",
+        "星火",
+        "金粉",
+        "金粉闪闪",
+        "花瓣飘落",
+        "落樱",
+        "飘雪",
+        "雪花细闪",
+        "彩色珠滴"
+      ],
+      "glitch_digital": [
+        "色差",
+        "色差放大",
+        "弯曲故障",
+        "横纹故障_II",
+        "马赛克",
+        "雪花故障_I",
+        "噪片映射",
+        "卡机",
+        "闪屏",
+        "随机闪切",
+        "电视开机",
+        "电视关机",
+        "负片闪烁",
+        "像素画"
+      ],
+      "shake_zoom": [
+        "轻微抖动",
+        "抖动",
+        "震动",
+        "镜头变焦",
+        "变焦推镜",
+        "弹跳运镜",
+        "重复变焦",
+        "抖动运镜",
+        "轻微放大",
+        "回弹摇摆",
+        "摇摆_I"
+      ],
+      "clean_beauty": [
+        "柔光",
+        "变清晰",
+        "精细锐化",
+        "发光",
+        "强锐化",
+        "变色锐化",
+        "变彩色",
+        "自然_II"
+      ],
+      "frames_overlay": [
+        "胶片框",
+        "取景框_II",
+        "玻璃边框",
+        "播放界面",
+        "播放器",
+        "录制边框_III",
+        "相册_II",
+        "简约边框",
+        "涂鸦日记_I"
+      ],
+      "weather_season": [
+        "下雨",
+        "大雪",
+        "大雪纷飞",
+        "飘雪",
+        "飘雪_II",
+        "花瓣飘落",
+        "落樱",
+        "烟花_III",
+        "花火",
+        "五彩纸屑",
+        "金粉",
+        "花瓣飞扬"
+      ]
+    },
+    "video_intro": {
+      "gentle": [
+        "渐显",
+        "模糊渐显",
+        "模糊渐显2",
+        "向上滑动",
+        "向下滑动",
+        "向左滑动",
+        "向右滑动",
+        "放大",
+        "缩小",
+        "轻微抖动",
+        "轻微抖动_II"
+      ],
+      "bold": [
+        "动感放大",
+        "动感缩小",
+        "分屏震动",
+        "上下抖动",
+        "旋转",
+        "旋转开幕",
+        "钟摆",
+        "液态玻璃",
+        "电视屏扫光",
+        "百叶窗",
+        "碎块滑动",
+        "漩涡旋转",
+        "镜像翻转",
+        "雨刷"
+      ]
+    },
+    "video_outro": {
+      "gentle": [
+        "渐隐",
+        "模糊渐隐",
+        "模糊渐隐2",
+        "向上滑动",
+        "向下滑动",
+        "向左滑动",
+        "向右滑动",
+        "缩小",
+        "轻微放大"
+      ],
+      "bold": [
+        "分屏震动",
+        "放大",
+        "旋转",
+        "旋转闭幕",
+        "漩涡旋转",
+        "电视屏扫光",
+        "跳动边框",
+        "镜像翻转",
+        "闪电分屏",
+        "光效拉丝"
+      ]
+    },
+    "group_animations": {
+      "smooth": [
+        "小火车",
+        "小火车_II",
+        "放大弹动",
+        "缩小弹动",
+        "回弹伸缩",
+        "旋转上升",
+        "旋转降落",
+        "弹入旋转",
+        "旋入晃动",
+        "缩放",
+        "缩放_II"
+      ],
+      "energetic": [
+        "小陀螺",
+        "抖入放大",
+        "哈哈镜",
+        "哈哈镜_II",
+        "海盗船",
+        "过山车",
+        "滑滑梯",
+        "荡秋千",
+        "绕圈圈",
+        "翻转",
+        "向右缩小",
+        "向左缩小",
+        "旋转伸缩",
+        "四格翻转"
+      ]
+    },
+    "text_intro": {
+      "clean": [
+        "渐显",
+        "向上滑动",
+        "向下溶解",
+        "滑动上升",
+        "放大",
+        "模糊",
+        "溶解_入场",
+        "逐字"
+      ],
+      "kinetic": [
+        "打字机",
+        "打字机_I",
+        "故障打字机",
+        "故障",
+        "弹出",
+        "向上弹入",
+        "交响弹动",
+        "波浪弹入",
+        "翻页入场",
+        "旋入",
+        "甩出",
+        "空翻",
+        "冲屏位移"
+      ],
+      "glow_cute": [
+        "光晕",
+        "辉光入场",
+        "辉光飞入",
+        "微光弹入",
+        "七彩散光",
+        "丁达尔光效",
+        "可爱悦动",
+        "俏皮旋入",
+        "炫彩弹入",
+        "荧光聚合"
+      ]
+    },
+    "text_outro": {
+      "clean": [
+        "渐隐",
+        "向上溶解",
+        "向下滑动",
+        "向右滑动",
+        "向左滑动",
+        "缩小",
+        "模糊",
+        "溶解_出场",
+        "闭幕"
+      ],
+      "kinetic": [
+        "弹簧",
+        "故障",
+        "故障打字机",
+        "信号失真",
+        "扭曲模糊",
+        "拖尾",
+        "旋出",
+        "滚出",
+        "飞出",
+        "电光碎裂",
+        "滑动下落",
+        "螺旋下降"
+      ]
+    },
+    "text_loop": {
+      "subtle": [
+        "漂浮",
+        "漂浮发光",
+        "晃动",
+        "波浪",
+        "波浪_II",
+        "心跳频闪",
+        "投影颤抖",
+        "逐字放大"
+      ],
+      "energetic": [
+        "色差故障",
+        "故障闪动",
+        "像素跳动",
+        "调皮",
+        "随机弹跳",
+        "闪动脉冲",
+        "甜甜圈",
+        "刷屏",
+        "波浪_III",
+        "超强波浪_II"
+      ]
+    },
+    "audio_scene": {
+      "voice_texture": [
+        "回音",
+        "扩音器",
+        "电音",
+        "低保真",
+        "合成器",
+        "黑胶",
+        "颤音",
+        "麦霸"
+      ],
+      "character": [
+        "Squirrel",
+        "Bibble",
+        "Elfy",
+        "Santa",
+        "Witch",
+        "Dramarama",
+        "energetic",
+        "bestie"
+      ]
+    },
+    "tone": [
+      "花栗鼠",
+      "萝莉",
+      "怪物",
+      "机器人",
+      "Squirrel"
+    ],
+    "fonts": {
+      "title_condensed": [
+        "BebasNeue",
+        "Anton"
+      ],
+      "title_elegant": [
+        "PlayfairDisplay_Italic",
+        "Bree_Serif",
+        "Pinyon_Script"
+      ],
+      "script": [
+        "KaushanScript",
+        "Freehand"
+      ],
+      "clean_sans": [
+        "Montserrat",
+        "PublicSans",
+        "Rubik_Bold"
+      ],
+      "bold_deco": [
+        "Poppins_Bold",
+        "Anton",
+        "Rubik_Bold"
+      ],
+      "cjk_bold": [
+        "思源粗宋",
+        "中黑体",
+        "高端黑",
+        "悠然体"
+      ],
+      "handwrite": [
+        "默陌手写",
+        "CC_Cursive_Handwrite",
+        "Handwriting",
+        "Typewriter"
+      ]
+    }
+  },
+  "pattern_style_packs": {
+    "nd_daily_vlog": [
+      {
+        "id": "cinematic-soft",
+        "label": "Cinematic Soft",
+        "desc": "Biru dingin tipis, transisi dissolve/glow halus, teks fade pelan.",
+        "transitions": [
+          "叠化",
+          "眩光叠化",
+          "色彩溶解",
+          "泛白"
+        ],
+        "filters": [
+          {
+            "name": "冷蓝",
+            "intensity": 15
+          },
+          {
+            "name": "青橙",
+            "intensity": 18
+          }
+        ],
+        "text_intro": [
+          "渐显",
+          "模糊"
+        ],
+        "text_outro": [
+          "渐隐",
+          "模糊"
+        ],
+        "text_loop": [
+          "漂浮"
+        ],
+        "video_intro": [
+          "渐显",
+          "模糊渐显"
+        ],
+        "video_outro": [
+          "渐隐",
+          "模糊渐隐"
+        ],
+        "fonts": {
+          "title": [
+            "BebasNeue",
+            "Anton"
+          ],
+          "caption": [
+            "Montserrat",
+            "PublicSans"
+          ]
+        },
+        "effects_ref": [
+          "胶片",
+          "胶片漏光",
+          "柔光",
+          "细闪"
+        ],
+        "notes": "Paket default paling aman untuk Daily Vlog."
+      },
+      {
+        "id": "warm-golden",
+        "label": "Warm Golden Hour",
+        "desc": "Tone hangat keemasan, transisi dissolve/push, judul naik pelan.",
+        "transitions": [
+          "叠化",
+          "推近",
+          "拉远",
+          "泛白"
+        ],
+        "filters": [
+          {
+            "name": "暖黄",
+            "intensity": 18
+          },
+          {
+            "name": "落日",
+            "intensity": 20
+          },
+          {
+            "name": "熔金",
+            "intensity": 15
+          }
+        ],
+        "text_intro": [
+          "渐显",
+          "向上滑动"
+        ],
+        "text_outro": [
+          "渐隐",
+          "向上溶解"
+        ],
+        "text_loop": [
+          "漂浮发光"
+        ],
+        "video_intro": [
+          "渐显",
+          "放大"
+        ],
+        "video_outro": [
+          "渐隐",
+          "模糊渐隐"
+        ],
+        "fonts": {
+          "title": [
+            "BebasNeue",
+            "PlayfairDisplay_Italic"
+          ],
+          "caption": [
+            "Montserrat"
+          ]
+        },
+        "effects_ref": [
+          "胶片漏光",
+          "天使光",
+          "柔光",
+          "光晕"
+        ],
+        "notes": "Cocok untuk klip golden hour / sunset."
+      },
+      {
+        "id": "retro-film",
+        "label": "Retro Film",
+        "desc": "Film grain, VHS/复古, transisi film & dissolve, teks typewriter.",
+        "transitions": [
+          "旧胶片",
+          "回忆",
+          "眩光叠化",
+          "叠化"
+        ],
+        "filters": [
+          {
+            "name": "复古2",
+            "intensity": 30
+          },
+          {
+            "name": "VHS_I",
+            "intensity": 25
+          },
+          {
+            "name": "秋天",
+            "intensity": 25
+          }
+        ],
+        "text_intro": [
+          "打字机",
+          "渐显"
+        ],
+        "text_outro": [
+          "渐隐"
+        ],
+        "text_loop": [
+          "投影颤抖"
+        ],
+        "video_intro": [
+          "渐显",
+          "模糊渐显"
+        ],
+        "video_outro": [
+          "渐隐"
+        ],
+        "fonts": {
+          "title": [
+            "BebasNeue",
+            "Anton"
+          ],
+          "caption": [
+            "Typewriter",
+            "Montserrat"
+          ]
+        },
+        "effects_ref": [
+          "老电影_II",
+          "复古_DV",
+          "胶片框",
+          "荧幕噪点"
+        ],
+        "notes": "Nuansa analog; cek copyright musik tetap di CapCut."
+      }
+    ],
+    "nd_weekend_story": [
+      {
+        "id": "clean-travel",
+        "label": "Clean Travel",
+        "desc": "Biru/cyan bersih, dissolve & push, caption fade.",
+        "transitions": [
+          "叠化",
+          "推近",
+          "拉远",
+          "滑动"
+        ],
+        "filters": [
+          {
+            "name": "冷蓝",
+            "intensity": 15
+          },
+          {
+            "name": "晴空",
+            "intensity": 20
+          },
+          {
+            "name": "青橙",
+            "intensity": 18
+          }
+        ],
+        "text_intro": [
+          "渐显",
+          "向上滑动"
+        ],
+        "text_outro": [
+          "渐隐"
+        ],
+        "text_loop": [
+          "漂浮"
+        ],
+        "video_intro": [
+          "渐显",
+          "放大"
+        ],
+        "video_outro": [
+          "渐隐",
+          "缩小"
+        ],
+        "fonts": {
+          "title": [
+            "PlayfairDisplay_Italic",
+            "BebasNeue"
+          ],
+          "caption": [
+            "Montserrat"
+          ]
+        },
+        "effects_ref": [
+          "胶片",
+          "柔光",
+          "晴天光线"
+        ],
+        "notes": "Default Weekend Story."
+      },
+      {
+        "id": "golden-travel",
+        "label": "Golden Travel",
+        "desc": "Hangat sunset, transisi dissolve/glow, video intro fade.",
+        "transitions": [
+          "叠化",
+          "眩光叠化",
+          "泛白",
+          "推近"
+        ],
+        "filters": [
+          {
+            "name": "暖黄",
+            "intensity": 18
+          },
+          {
+            "name": "落日",
+            "intensity": 20
+          },
+          {
+            "name": "傍晚",
+            "intensity": 18
+          }
+        ],
+        "text_intro": [
+          "渐显"
+        ],
+        "text_outro": [
+          "渐隐"
+        ],
+        "text_loop": [
+          "漂浮发光"
+        ],
+        "video_intro": [
+          "渐显",
+          "模糊渐显"
+        ],
+        "video_outro": [
+          "渐隐"
+        ],
+        "fonts": {
+          "title": [
+            "PlayfairDisplay_Italic",
+            "BebasNeue"
+          ],
+          "caption": [
+            "Montserrat"
+          ]
+        },
+        "effects_ref": [
+          "胶片漏光",
+          "天使光",
+          "丁达尔光线"
+        ],
+        "notes": "Cocok untuk kota dengan tone hangat/senja."
+      }
+    ],
+    "nd_coming_soon": [
+      {
+        "id": "epic-teaser",
+        "label": "Epic Teaser",
+        "desc": "Flash & push, judul pop/zoom, teks keluar mengecil.",
+        "transitions": [
+          "闪白",
+          "推近",
+          "叠化",
+          "闪黑"
+        ],
+        "filters": [],
+        "text_intro": [
+          "放大",
+          "弹出",
+          "闪动"
+        ],
+        "text_outro": [
+          "渐隐",
+          "缩小"
+        ],
+        "text_loop": [
+          "闪动脉冲"
+        ],
+        "video_intro": [
+          "动感放大",
+          "放大"
+        ],
+        "video_outro": [
+          "渐隐",
+          "缩小"
+        ],
+        "fonts": {
+          "title": [
+            "Anton",
+            "BebasNeue"
+          ],
+          "caption": [
+            "Montserrat"
+          ]
+        },
+        "effects_ref": [
+          "闪光灯",
+          "蓝光爆闪",
+          "胶片漏光",
+          "电影感"
+        ],
+        "notes": "Paket default Coming Soon."
+      },
+      {
+        "id": "dark-cinema",
+        "label": "Dark Cinema",
+        "desc": "Hitam/flash, judul blur-to-sharp, lebih kalem & sinematik.",
+        "transitions": [
+          "闪黑",
+          "推近",
+          "叠化",
+          "闪白"
+        ],
+        "filters": [],
+        "text_intro": [
+          "模糊",
+          "放大"
+        ],
+        "text_outro": [
+          "渐隐"
+        ],
+        "text_loop": [
+          "漂浮"
+        ],
+        "video_intro": [
+          "渐显",
+          "模糊渐显"
+        ],
+        "video_outro": [
+          "渐隐"
+        ],
+        "fonts": {
+          "title": [
+            "Anton",
+            "PlayfairDisplay_Italic"
+          ],
+          "caption": [
+            "Montserrat"
+          ]
+        },
+        "effects_ref": [
+          "暗角",
+          "胶片漏光",
+          "老电影_II",
+          "丁达尔光线"
+        ],
+        "notes": "Untuk teaser brand/premium."
+      }
+    ],
+    "nd_birthday": [
+      {
+        "id": "pastel-soft",
+        "label": "Pastel Soft",
+        "desc": "Pastel & lembut, dissolve, teks glow masuk pelan.",
+        "transitions": [
+          "叠化",
+          "色彩溶解",
+          "眩光叠化",
+          "泛白"
+        ],
+        "filters": [
+          {
+            "name": "温柔",
+            "intensity": 30
+          },
+          {
+            "name": "蜜桃",
+            "intensity": 20
+          },
+          {
+            "name": "好梦",
+            "intensity": 25
+          },
+          {
+            "name": "怦然心动",
+            "intensity": 20
+          }
+        ],
+        "text_intro": [
+          "渐显",
+          "微光弹入",
+          "光晕"
+        ],
+        "text_outro": [
+          "渐隐",
+          "辉光渐隐"
+        ],
+        "text_loop": [
+          "漂浮"
+        ],
+        "video_intro": [
+          "渐显"
+        ],
+        "video_outro": [
+          "渐隐"
+        ],
+        "fonts": {
+          "title": [
+            "KaushanScript",
+            "Freehand"
+          ],
+          "caption": [
+            "Montserrat"
+          ]
+        },
+        "effects_ref": [
+          "细闪",
+          "花瓣飘落",
+          "金粉",
+          "柔光"
+        ],
+        "notes": "Default Birthday Aesthetic."
+      },
+      {
+        "id": "warm-scrapbook",
+        "label": "Warm Scrapbook",
+        "desc": "Album kenangan: transisi halaman & glow, warna hangat.",
+        "transitions": [
+          "叠化",
+          "翻页",
+          "回忆",
+          "色彩溶解"
+        ],
+        "filters": [
+          {
+            "name": "温柔",
+            "intensity": 25
+          },
+          {
+            "name": "白茶",
+            "intensity": 20
+          },
+          {
+            "name": "秋天",
+            "intensity": 20
+          }
+        ],
+        "text_intro": [
+          "渐显",
+          "翻页渐显",
+          "漂浮翻页"
+        ],
+        "text_outro": [
+          "渐隐"
+        ],
+        "text_loop": [
+          "漂浮发光"
+        ],
+        "video_intro": [
+          "渐显",
+          "模糊渐显"
+        ],
+        "video_outro": [
+          "渐隐"
+        ],
+        "fonts": {
+          "title": [
+            "KaushanScript",
+            "Pinyon_Script"
+          ],
+          "caption": [
+            "Montserrat"
+          ]
+        },
+        "effects_ref": [
+          "胶片框",
+          "老照片",
+          "光晕",
+          "金粉"
+        ],
+        "notes": "Untuk birthday + throwback foto lama."
+      }
+    ],
+    "nd_recap": [
+      {
+        "id": "nostalgic",
+        "label": "Nostalgic Year",
+        "desc": "Film/retro tipis, transisi dissolve & whip, teks fade/typewriter.",
+        "transitions": [
+          "叠化",
+          "抖动",
+          "旧胶片",
+          "回忆",
+          "色彩溶解"
+        ],
+        "filters": [
+          {
+            "name": "冷蓝",
+            "intensity": 12
+          },
+          {
+            "name": "复古2",
+            "intensity": 25
+          },
+          {
+            "name": "秋天",
+            "intensity": 22
+          }
+        ],
+        "text_intro": [
+          "渐显",
+          "打字机"
+        ],
+        "text_outro": [
+          "渐隐",
+          "向上溶解"
+        ],
+        "text_loop": [
+          "漂浮"
+        ],
+        "video_intro": [
+          "渐显"
+        ],
+        "video_outro": [
+          "渐隐"
+        ],
+        "fonts": {
+          "title": [
+            "BebasNeue",
+            "PlayfairDisplay_Italic"
+          ],
+          "caption": [
+            "Montserrat",
+            "Typewriter"
+          ]
+        },
+        "effects_ref": [
+          "胶片",
+          "胶片漏光",
+          "老电影_II",
+          "暗角"
+        ],
+        "notes": "Default January Recap."
+      },
+      {
+        "id": "bright-year",
+        "label": "Bright Year",
+        "desc": "Cerahkan recap: transisi push/slide, warna cerah.",
+        "transitions": [
+          "叠化",
+          "推近",
+          "拉远",
+          "滑动"
+        ],
+        "filters": [
+          {
+            "name": "晴空",
+            "intensity": 18
+          },
+          {
+            "name": "奶绿",
+            "intensity": 20
+          },
+          {
+            "name": "青橙",
+            "intensity": 16
+          }
+        ],
+        "text_intro": [
+          "渐显",
+          "向上滑动"
+        ],
+        "text_outro": [
+          "渐隐"
+        ],
+        "text_loop": [
+          "漂浮"
+        ],
+        "video_intro": [
+          "渐显",
+          "放大"
+        ],
+        "video_outro": [
+          "渐隐"
+        ],
+        "fonts": {
+          "title": [
+            "BebasNeue",
+            "Anton"
+          ],
+          "caption": [
+            "Montserrat"
+          ]
+        },
+        "effects_ref": [
+          "细闪",
+          "晴天光线",
+          "柔光",
+          "天使光"
+        ],
+        "notes": "Lebih ceria untuk recap liburan/tahun."
+      }
+    ],
+    "d_jj_loop": [
+      {
+        "id": "neon-punch",
+        "label": "Neon Punch",
+        "desc": "Filter gonta-ganti (cool/BW/VHS/vivid), judul pop + loop shake.",
+        "transitions": [],
+        "filters": [
+          {
+            "name": "冷蓝",
+            "intensity": 60
+          },
+          {
+            "name": "BW_2",
+            "intensity": 85
+          },
+          {
+            "name": "VHS_I",
+            "intensity": 55
+          },
+          {
+            "name": "鲜艳_I",
+            "intensity": 60
+          },
+          {
+            "name": "夜视仪",
+            "intensity": 50
+          }
+        ],
+        "text_intro": [
+          "放大",
+          "弹出",
+          "故障"
+        ],
+        "text_outro": [
+          "渐隐",
+          "缩小"
+        ],
+        "text_loop": [
+          "晃动",
+          "心跳频闪",
+          "色差故障",
+          "逐字放大"
+        ],
+        "video_intro": [],
+        "video_outro": [],
+        "fonts": {
+          "title": [
+            "思源粗宋",
+            "悠然体",
+            "Anton"
+          ],
+          "caption": [
+            "Poppins_Bold"
+          ]
+        },
+        "effects_ref": [
+          "闪白",
+          "色差",
+          "轻微抖动",
+          "闪屏"
+        ],
+        "notes": "Default JJ Loop (domestik)."
+      },
+      {
+        "id": "glitch-rave",
+        "label": "Glitch Rave",
+        "desc": "Versi lebih hard: filter saturasi tinggi, teks glitch, loop cepat.",
+        "transitions": [],
+        "filters": [
+          {
+            "name": "复古2",
+            "intensity": 40
+          },
+          {
+            "name": "高饱和战士",
+            "intensity": 60
+          },
+          {
+            "name": "赛博朋克",
+            "intensity": 50
+          },
+          {
+            "name": "BW_3",
+            "intensity": 80
+          }
+        ],
+        "text_intro": [
+          "故障",
+          "故障弹跳",
+          "闪动"
+        ],
+        "text_outro": [
+          "故障",
+          "缩小"
+        ],
+        "text_loop": [
+          "故障闪动",
+          "像素跳动",
+          "颤抖_II"
+        ],
+        "video_intro": [],
+        "video_outro": [],
+        "fonts": {
+          "title": [
+            "思源粗宋",
+            "Poppins_Bold"
+          ],
+          "caption": [
+            "Poppins_Bold"
+          ]
+        },
+        "effects_ref": [
+          "闪白",
+          "色差放大",
+          "马赛克",
+          "随机闪切"
+        ],
+        "notes": "Untuk sound yang lebih kencang."
+      }
+    ],
+    "d_quotes": [
+      {
+        "id": "rainy-mood",
+        "label": "Rainy Mood",
+        "desc": "Biru gelap, dissolve, teks masuk fade/soft blur.",
+        "transitions": [
+          "叠化",
+          "色彩溶解",
+          "泛白",
+          "转场_模糊"
+        ],
+        "filters": [
+          {
+            "name": "冷蓝",
+            "intensity": 35
+          },
+          {
+            "name": "幽蓝",
+            "intensity": 30
+          },
+          {
+            "name": "青灰",
+            "intensity": 30
+          },
+          {
+            "name": "暗棕",
+            "intensity": 25
+          }
+        ],
+        "text_intro": [
+          "渐显",
+          "模糊"
+        ],
+        "text_outro": [
+          "渐隐",
+          "模糊",
+          "向上溶解"
+        ],
+        "text_loop": [
+          "漂浮"
+        ],
+        "video_intro": [],
+        "video_outro": [],
+        "fonts": {
+          "title": [
+            "PlayfairDisplay_Italic",
+            "Bree_Serif"
+          ],
+          "caption": [
+            "Montserrat"
+          ]
+        },
+        "effects_ref": [
+          "下雨",
+          "胶片漏光",
+          "暗角",
+          "荧幕噪点"
+        ],
+        "notes": "Default Quotes Galau."
+      },
+      {
+        "id": "warm-melancholy",
+        "label": "Warm Melancholy",
+        "desc": "Senja hangat redup, dissolve/回忆, teks fade pelan.",
+        "transitions": [
+          "叠化",
+          "色彩溶解",
+          "回忆"
+        ],
+        "filters": [
+          {
+            "name": "暗棕",
+            "intensity": 30
+          },
+          {
+            "name": "月夜",
+            "intensity": 25
+          },
+          {
+            "name": "秋天",
+            "intensity": 25
+          }
+        ],
+        "text_intro": [
+          "渐显",
+          "向上滑动"
+        ],
+        "text_outro": [
+          "渐隐"
+        ],
+        "text_loop": [
+          "漂浮发光"
+        ],
+        "video_intro": [],
+        "video_outro": [],
+        "fonts": {
+          "title": [
+            "PlayfairDisplay_Italic",
+            "Bree_Serif"
+          ],
+          "caption": [
+            "Montserrat"
+          ]
+        },
+        "effects_ref": [
+          "暗角",
+          "胶片漏光",
+          "光晕"
+        ],
+        "notes": "Nuansa senja/kenangan."
+      }
+    ],
+    "d_birthday_cute": [
+      {
+        "id": "cute-pastel",
+        "label": "Cute Pastel",
+        "desc": "Pastel lembut, dissolve, teks pop/可爱悦动.",
+        "transitions": [
+          "叠化",
+          "色彩溶解",
+          "泛白"
+        ],
+        "filters": [
+          {
+            "name": "温柔",
+            "intensity": 30
+          },
+          {
+            "name": "蜜桃",
+            "intensity": 25
+          },
+          {
+            "name": "奶绿",
+            "intensity": 20
+          },
+          {
+            "name": "晴空",
+            "intensity": 18
+          }
+        ],
+        "text_intro": [
+          "渐显",
+          "弹出",
+          "可爱悦动",
+          "俏皮旋入"
+        ],
+        "text_outro": [
+          "渐隐",
+          "缩小"
+        ],
+        "text_loop": [
+          "漂浮"
+        ],
+        "video_intro": [
+          "渐显"
+        ],
+        "video_outro": [
+          "渐隐"
+        ],
+        "fonts": {
+          "title": [
+            "KaushanScript",
+            "Freehand"
+          ],
+          "caption": [
+            "Montserrat"
+          ]
+        },
+        "effects_ref": [
+          "细闪",
+          "花瓣飘落",
+          "金粉",
+          "柔光"
+        ],
+        "notes": "Default Birthday Cute (domestik)."
+      },
+      {
+        "id": "sweet-pop",
+        "label": "Sweet Pop",
+        "desc": "Lebih playful: transisi awan/hati/bintang, filter pink.",
+        "transitions": [
+          "叠化",
+          "爱心_I",
+          "爱心_II",
+          "云朵",
+          "星星"
+        ],
+        "filters": [
+          {
+            "name": "怦然心动",
+            "intensity": 25
+          },
+          {
+            "name": "蜜桃",
+            "intensity": 25
+          },
+          {
+            "name": "紫红",
+            "intensity": 20
+          }
+        ],
+        "text_intro": [
+          "渐显",
+          "可爱悦动",
+          "微光弹入"
+        ],
+        "text_outro": [
+          "渐隐"
+        ],
+        "text_loop": [
+          "甜甜圈",
+          "调皮"
+        ],
+        "video_intro": [
+          "渐显"
+        ],
+        "video_outro": [
+          "渐隐"
+        ],
+        "fonts": {
+          "title": [
+            "KaushanScript",
+            "Freehand"
+          ],
+          "caption": [
+            "Montserrat"
+          ]
+        },
+        "effects_ref": [
+          "细闪",
+          "爱心光斑",
+          "五彩纸屑",
+          "金粉"
+        ],
+        "notes": "Untuk konten ulang tahun anak/cewek yang ceria."
+      }
+    ],
+    "d_jj_motor": [
+      {
+        "id": "teal-orange",
+        "label": "Teal & Orange",
+        "desc": "Look sinematik motor: filter teal/orange, transisi whip & dissolve.",
+        "transitions": [
+          "抖动",
+          "叠化",
+          "推近",
+          "闪白"
+        ],
+        "filters": [
+          {
+            "name": "青橙",
+            "intensity": 30
+          },
+          {
+            "name": "冷蓝",
+            "intensity": 30
+          },
+          {
+            "name": "暗棕",
+            "intensity": 25
+          },
+          {
+            "name": "夜视仪",
+            "intensity": 30
+          }
+        ],
+        "text_intro": [
+          "渐显",
+          "故障",
+          "放大"
+        ],
+        "text_outro": [
+          "渐隐",
+          "缩小"
+        ],
+        "text_loop": [
+          "晃动"
+        ],
+        "video_intro": [
+          "渐显",
+          "动感放大"
+        ],
+        "video_outro": [
+          "渐隐"
+        ],
+        "fonts": {
+          "title": [
+            "Anton",
+            "BebasNeue"
+          ],
+          "caption": [
+            "Montserrat"
+          ]
+        },
+        "effects_ref": [
+          "暗角",
+          "胶片漏光",
+          "镜头变焦",
+          "轻微抖动"
+        ],
+        "notes": "Default JJ Motor Cinematic."
+      },
+      {
+        "id": "night-fast",
+        "label": "Night Fast",
+        "desc": "Versi malam: flash & glitch, filter neon/VHS.",
+        "transitions": [
+          "抖动",
+          "闪白",
+          "彩色故障",
+          "推近"
+        ],
+        "filters": [
+          {
+            "name": "夜视仪",
+            "intensity": 40
+          },
+          {
+            "name": "赛博朋克",
+            "intensity": 35
+          },
+          {
+            "name": "高饱和战士",
+            "intensity": 45
+          },
+          {
+            "name": "VHS_I",
+            "intensity": 40
+          }
+        ],
+        "text_intro": [
+          "故障",
+          "放大",
+          "闪动"
+        ],
+        "text_outro": [
+          "渐隐",
+          "故障"
+        ],
+        "text_loop": [
+          "故障闪动",
+          "心跳频闪"
+        ],
+        "video_intro": [
+          "渐显",
+          "动感放大"
+        ],
+        "video_outro": [
+          "渐隐"
+        ],
+        "fonts": {
+          "title": [
+            "Anton",
+            "Poppins_Bold"
+          ],
+          "caption": [
+            "Montserrat"
+          ]
+        },
+        "effects_ref": [
+          "闪白",
+          "色差放大",
+          "夜视仪",
+          "马赛克"
+        ],
+        "notes": "Untuk drop yang lebih ngebut."
+      }
+    ]
+  }
+}

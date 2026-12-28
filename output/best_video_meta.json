@@ -1,0 +1,40 @@
+{
+  "draft": "ND-A Daily Vlog (BEST)",
+  "duration": 21.0,
+  "footage": "assets_bank/nd_daily_vlog_city (Pexels)",
+  "transitions": [
+    "Woosh",
+    "Dissolve",
+    "Light Beam",
+    "Dissolve"
+  ],
+  "effects": [
+    "Grain (0-21s)",
+    "Leak 1 (17.85-19.4s)"
+  ],
+  "font_closing": "PlayfairDisplay-Bold (VectCut)",
+  "filter": "冷蓝 18%",
+  "music": "Mixkit - The Journey (Ahjay Stelino) - Mixkit Free License",
+  "export": {
+    "file": "output/DAILY_VLOG_BEST.mp4",
+    "source": "C:\\Users\\asus_\\AppData\\Local\\CapCut\\Videos\\ND-A Daily Vlog (BEST).mp4",
+    "resolution": "1080x1920",
+    "fps": 30,
+    "codec": "H.264 + AAC 44.1kHz stereo",
+    "duration_sec": 21.014,
+    "size_bytes": 24798084,
+    "bitrate_bps": 9440599,
+    "mean_volume_db": -18.1,
+    "max_volume_db": -3.2,
+    "exported_via": "CapCut Desktop 10.1.0.4336 (Export, 1080P recommended, 30fps)"
+  },
+  "drive": {
+    "folder": "My Drive/CapCut Creator/20261227-best-video",
+    "url": "https://drive.google.com/drive/folders/1C6ujlkMxYV_o2lm0KCYN-wcBCA32rmqW",
+    "files": [
+      "DAILY_VLOG_BEST.mp4",
+      "DAILY_VLOG_BEST_preview.jpg",
+      "best_video_meta.json"
+    ]
+  }
+}

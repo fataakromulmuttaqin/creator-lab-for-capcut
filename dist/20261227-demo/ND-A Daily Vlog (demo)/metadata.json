@@ -1,0 +1,25 @@
+{
+  "pattern_key": "nd_daily_vlog",
+  "pattern": "Daily Vlog Cinematic",
+  "market": "non_domestic",
+  "draft_name": "ND-A Daily Vlog (demo)",
+  "draft_folder": "C:\\Users\\asus_\\AppData\\Local\\CapCut\\User Data\\Projects\\com.lveditor.draft\\ND-A Daily Vlog (demo)",
+  "template_title": "DAILY VLOG",
+  "caption": "A cinematic daily vlog template with soft film-like transitions.",
+  "hashtags": [
+    "#dailyvlog",
+    "#vlog",
+    "#aesthetic",
+    "#cinematic",
+    "#protemplate"
+  ],
+  "duration_seconds": 21.0,
+  "slots": 8,
+  "files": [
+    "cover.jpg",
+    "draft_content.json",
+    "draft_meta_info.json",
+    "metadata.json",
+    "README.md"
+  ]
+}

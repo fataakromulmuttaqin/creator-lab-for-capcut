@@ -1,0 +1,21 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+
+# Media besar / footage (disimpan di Google Drive, bukan di git)
+tools/rclone/
+assets_bank/*/*.mp4
+assets_bank/*/*.png
+assets_bank/*/*.jpg
+assets_bank/_placeholders/
+assets_bank/_showcase2/
+assets_bank/_local_footage_sheets/
+output/*.mp4
+output/*.png
+output/*.jpg
+
+# Lokal / rahasia
+.env
+*.log
