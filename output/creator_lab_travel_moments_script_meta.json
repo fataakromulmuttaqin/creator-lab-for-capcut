@@ -1,0 +1,92 @@
+{
+  "draft": "CREATOR LAB — Travel Moments Script",
+  "theme": "top10_travel_moments_script",
+  "dibuat": "2026-12-28T21:38:47",
+  "duration": 20.067,
+  "draft_dir": "C:\\Users\\asus_\\AppData\\Local\\CapCut\\User Data\\Projects\\com.lveditor.draft\\CREATOR LAB — Travel Moments Script",
+  "cover": "C:\\Project Fata\\Capcut Creator\\output\\creator_lab_travel_moments_script_cover.jpg",
+  "music": "capcut_travel_folk_7377879412664240140.mp3",
+  "assets_used": {
+    "font_judul": "KaushanScript",
+    "font_line2": "Montserrat",
+    "transisi": [
+      "Cutout Flip",
+      "White Flash",
+      "Fold Over",
+      "Cutout Flip",
+      "White Flash",
+      "Fold Over"
+    ],
+    "filter": "Soft Grain",
+    "filter_intensity": 60.0,
+    "efek_video": null,
+    "sfx": [],
+    "animasi_teks": []
+  },
+  "jadwal": [
+    {
+      "urutan": 1,
+      "role": "fullscreen",
+      "file": "slot-05-pexels-19560866.jpg",
+      "mulai": 0.0,
+      "durasi": 2.87
+    },
+    {
+      "urutan": 2,
+      "role": "fullscreen",
+      "file": "slot-06-pexels-25309925.jpg",
+      "mulai": 2.87,
+      "durasi": 2.87
+    },
+    {
+      "urutan": 3,
+      "role": "fullscreen",
+      "file": "slot-07-pexels-17731869.jpg",
+      "mulai": 5.73,
+      "durasi": 2.87
+    },
+    {
+      "urutan": 4,
+      "role": "fullscreen",
+      "file": "slot-04-pexels-14678695.jpg",
+      "mulai": 8.6,
+      "durasi": 2.87
+    },
+    {
+      "urutan": 5,
+      "role": "fullscreen",
+      "file": "slot-01-pexels-6023585.jpg",
+      "mulai": 11.47,
+      "durasi": 2.87
+    },
+    {
+      "urutan": 6,
+      "role": "fullscreen",
+      "file": "slot-02-pexels-17407240.jpg",
+      "mulai": 14.33,
+      "durasi": 2.87
+    },
+    {
+      "urutan": 7,
+      "role": "fullscreen",
+      "file": "slot-03-pexels-10033259.jpg",
+      "mulai": 17.2,
+      "durasi": 2.87
+    }
+  ],
+  "qa": {
+    "ok": true,
+    "problems": [],
+    "stats": {
+      "duration": 20.07,
+      "tracks": 7,
+      "segments": 18,
+      "transitions": 6,
+      "filters": 1,
+      "video_effects": 0,
+      "texts": 9,
+      "audios": 1,
+      "animations": 0
+    }
+  }
+}

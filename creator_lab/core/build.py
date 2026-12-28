@@ -342,18 +342,19 @@ def build_from_plan(theme_id: str, plan, draft_name: str | None = None, with_mus
                     return v[idx % len(v)]
                 return v
 
+            dk = max(0.01, d - 0.01)   # margin aman: durasi segmen CapCut bisa dibulatkan 1-2 mikrodetik lebih pendek
             sc = _pickg(g.get("scale"))
             if sc:
-                kit._apply_kfs(seg, "uniform_scale", [(0.0, float(sc[0])), (d, float(sc[1]))])
+                kit._apply_kfs(seg, "uniform_scale", [(0.0, float(sc[0])), (dk, float(sc[1]))])
             py = _pickg(g.get("posy"))
             if py:
-                kit._apply_kfs(seg, "position_y", [(0.0, float(py[0])), (d, float(py[1]))])
+                kit._apply_kfs(seg, "position_y", [(0.0, float(py[0])), (dk, float(py[1]))])
             px = _pickg(g.get("posx"))
             if px:
-                kit._apply_kfs(seg, "position_x", [(0.0, float(px[0])), (d, float(px[1]))])
+                kit._apply_kfs(seg, "position_x", [(0.0, float(px[0])), (dk, float(px[1]))])
             rt = _pickg(g.get("rot"))
             if rt:
-                kit._apply_kfs(seg, "rotation", [(0.0, float(rt[0])), (d, float(rt[1]))])
+                kit._apply_kfs(seg, "rotation", [(0.0, float(rt[0])), (dk, float(rt[1]))])
         if i in trans_at:
             seg.add_transition(kit.T("叠化"), duration=trans_dur_us)
         script.add_segment(seg, "main")
@@ -386,7 +387,7 @@ def build_from_plan(theme_id: str, plan, draft_name: str | None = None, with_mus
             base_y = 0.0 if anim == "slide" else y
             seg_t = kit.add_text(script, trk, text, t0, t1, font_name=config.FONT_SANS, size=size,
                                  color=kit.WHITE, y=base_y, shadow=kit.SOFT_SHADOW)
-            d = max(0.2, t1 - t0)
+            d = max(0.2, t1 - t0 - 0.01)
             if anim == "slide":
                 kit._apply_kfs(seg_t, "alpha", [(0.0, 0.0), (min(0.4, d), 1.0)])
                 kit._apply_kfs(seg_t, "position_y", [(0.0, y + 0.08), (min(0.5, d), y)])
