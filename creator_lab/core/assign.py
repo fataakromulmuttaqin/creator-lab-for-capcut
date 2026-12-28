@@ -33,8 +33,12 @@ def _clamp(x, lo=0.0, hi=1.0):
 
 
 def assign(assets: list[dict], spec: dict, seed: int = 42, mode: str = "L1",
-           weights: dict | None = None, rejected: list[dict] | None = None) -> tuple[list[dict], list[str]]:
-    """Greedy assign kandidat ke slot (role ketat dulu). Kembalikan (entries terurut, warnings)."""
+           weights: dict | None = None, rejected: list[dict] | None = None,
+           alt_n: int = 5) -> tuple[list[dict], list[str]]:
+    """Greedy assign kandidat ke slot (role ketat dulu). Kembalikan (entries terurut, warnings).
+
+    Tiap entry menyimpan `alternatif` (top alt_n kandidat lain untuk slot itu, urut skor) untuk override di UI.
+    """
     rng = random.Random(seed)
     jitter = [rng.uniform(0.0, 1.0) for _ in assets]
     slots = expand_slots(spec)
@@ -56,6 +60,7 @@ def assign(assets: list[dict], spec: dict, seed: int = 42, mode: str = "L1",
         pick = None
         for ptype in ("normal", "lowres", "rejected"):
             best = None
+            scored = []
             if ptype == "normal":
                 pool = [(ai, a) for ai, a in enumerate(assets) if ai not in used and not a["flags"]]
             elif ptype == "lowres":
@@ -68,19 +73,29 @@ def assign(assets: list[dict], spec: dict, seed: int = 42, mode: str = "L1",
                     if a["hash"] in used_hash:
                         continue
                 scj, sc, div, rf = evaluate(a, role, ai)
+                scored.append((scj, ai, a, sc, div, rf))
                 if best is None or scj > best[0]:
                     best = (scj, ai, a, sc, div, rf)
             if best is not None:
-                pick = (ptype, best)
+                pick = (ptype, best, scored)
                 break
         if pick is None:
             warnings.append(f"slot {si + 1} ({role}): tidak ada kandidat tersisa — kekurangan bahan")
             continue
-        ptype, (scj, ai, a, sc, div, rf) = pick
+        ptype, (scj, ai, a, sc, div, rf), scored = pick
         if ai is not None:
             used.add(ai)
+        alts = []
+        for scj2, ai2, a2, sc2, div2, rf2 in sorted(scored, key=lambda x: -x[0]):
+            if a2 is a or (ai2 is not None and ai2 == ai):
+                continue
+            alts.append({"asset": a2, "score_final": round(sc2, 2),
+                         "detail": {"tech": a2["tech"], "div": round(div2, 3), "role_fit": round(rf2, 3),
+                                    "jitter": round(scj2 - sc2, 3)}})
+            if len(alts) >= alt_n:
+                break
         chosen[si] = {"asset": a, "score_final": round(sc, 2), "detail": {"tech": a["tech"], "div": round(div, 3),
-                     "role_fit": round(rf, 3), "jitter": round(scj - sc, 3)}, "pool": ptype}
+                     "role_fit": round(rf, 3), "jitter": round(scj - sc, 3)}, "pool": ptype, "alternatif": alts}
         sel_hists.append(a["hist"])
         if ptype == "lowres":
             warnings.append(f"slot {si + 1} ({role}): memakai kandidat resolusi rendah ({a['mf'].name})")

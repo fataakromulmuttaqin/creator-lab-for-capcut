@@ -374,6 +374,22 @@ Durasi sudah tampil di kartu Home karena `tm_duration` diisi; cover CapCut dibua
 | Langkah 2 — Footage | Langkah 3 — Teks & Musik | Langkah 4 — Buat Project |
 |---|---|---|
 | ![](docs/screenshots/ui-2-footage.png) | ![](docs/screenshots/ui-3-teks-musik.png) | ![](docs/screenshots/ui-4-buat-project.png) |
+- **Presets** — galeri 8 resep editing lengkap (font, transisi, filter, efek, animasi teks, SFX, musik, slot) +
+  tombol "Pakai preset ini di Studio" (`GET /api/presets`).
+- **Library** — tab Footage (49 file bank lokal + thumbnail), Musik (5 track + BPM/durasi + pemutar),
+  Aset CapCut (335 item `katalog_live`, filter kategori + cari) (`GET /api/library`, `/api/thumb`, `/api/music`).
+- **Override auto-pick** (langkah 2): tiap slot menampilkan kandidat alternatif top-5 + skor → tombol
+  "Pakai ini"; tombol 🔒 untuk mengunci slot dari "Acak ulang (seed+1)". Plan JSON kini memuat `alternatif[]`
+  per slot (`assign(alt_n=5)`).
+- **Pilih musik** (langkah 3): default tema atau lagu lain dari Library → `music_file` diteruskan ke
+  `/api/build` → `build_from_plan(music_file=…)`.
+- **Preview** (langkah 4): storyboard thumbnail per slot (bisa diputar) + **Render pratinjau MP4** via ffmpeg
+  (1080×1920, judul 2 baris, musik, tanpa transisi/filter/efek CapCut — perkiraan) →
+  `output/previews/preview_<tema>.mp4`, diputar inline (`POST /api/preview`, `GET /api/preview-video/<f>`).
+
+| Presets | Library (Footage) | Override auto-pick | Preview MP4 |
+|---|---|---|---|
+| ![](docs/screenshots/ui-5-presets.png) | ![](docs/screenshots/ui-6-library-footage.png) | ![](docs/screenshots/ui-7-override-auto-pick.png) | ![](docs/screenshots/ui-8-preview.png) |
 
 ## Database aset CapCut (7.059 aset)
 

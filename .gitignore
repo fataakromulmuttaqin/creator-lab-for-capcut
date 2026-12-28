@@ -19,3 +19,4 @@ output/*.jpg
 # Lokal / rahasia
 .env
 *.log
+output/previews/

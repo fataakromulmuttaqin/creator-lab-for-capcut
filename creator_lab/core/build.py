@@ -185,7 +185,8 @@ def gen_cover(theme_id: str, spec: dict, assets: dict, plan: dict, plan_dir: Pat
 
 def build_from_plan(theme_id: str, plan, draft_name: str | None = None, with_music: bool = True,
                     out_dir: str | Path | None = None, fps: int = 30,
-                    title_line1: str | None = None, title_line2: str | None = None) -> dict:
+                    title_line1: str | None = None, title_line2: str | None = None,
+                    music_file: str | None = None) -> dict:
     if capcut_running():
         raise RuntimeError("CapCut sedang berjalan — tutup dulu sebelum build draft (draft ditulis ke folder Projects).")
     if isinstance(plan, (str, Path)):
@@ -311,10 +312,16 @@ def build_from_plan(theme_id: str, plan, draft_name: str | None = None, with_mus
     # ---------- musik ----------
     music_path = None
     if with_music:
-        mid = str(assets.get("musik_saran", {}).get("music_id") or "")
-        fn = MUSIC_FILES.get(mid)
-        if fn and (MUSIC_DIR / fn).exists():
-            music_path = MUSIC_DIR / fn
+        if music_file:
+            cand = MUSIC_DIR / Path(str(music_file)).name
+            if cand.exists():
+                music_path = cand
+        if music_path is None:
+            mid = str(assets.get("musik_saran", {}).get("music_id") or "")
+            fn = MUSIC_FILES.get(mid)
+            if fn and (MUSIC_DIR / fn).exists():
+                music_path = MUSIC_DIR / fn
+        if music_path is not None:
             mus = cc.AudioSegment(str(music_path), trange_seconds(0, duration=END), volume=0.85)
             mus.add_fade("0.2s", "1.2s")
             script.add_segment(mus, "music")

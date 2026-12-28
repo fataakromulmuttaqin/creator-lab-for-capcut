@@ -100,28 +100,36 @@ def build_plan(theme_id: str, directory: str | Path, seed: int = 42, use_cache: 
 
     entries, warnings = assign.assign(assets, spec, seed=seed, mode="L1", weights=L1_WEIGHTS, rejected=rejected)
 
-    slots_out = []
-    for i, e in enumerate(entries):
-        mf = e["asset"]["mf"]
-        m = e["asset"]["m"]
+    def _slot_row(asset, score_final, detail, urutan, slot_no, role, slot_sec):
+        mf = asset["mf"]
+        m = asset["m"]
         row = {
-            "urutan": i + 1,
-            "slot": e["slot"] + 1,
-            "role": e["role"],
+            "urutan": urutan,
+            "slot": slot_no,
+            "role": role,
             "file": mf.name,
             "tipe": mf.kind,
             "hash": mf.hash,
             "resolusi": [mf.width, mf.height],
             "durasi": round(mf.duration, 2) if mf.kind == "video" else None,
             "captured_at": mf.captured_at,
-            "skor": {"final": e["score_final"], **e["detail"]},
+            "skor": {"final": score_final, **detail},
             "metrik": {k: m.get(k) for k in ("sharpness", "exposure", "colorfulness", "warmth", "motion", "faces")},
-            "alasan": _reason(m, e),
+            "alasan": _reason(m, {"detail": detail, "tech": detail.get("tech", 0.0)}),
         }
         if mf.kind == "video":
-            row["best_window"] = assign.best_window(mf, e["slot_seconds"])
+            row["best_window"] = assign.best_window(mf, slot_sec)
+        return row
+
+    slots_out = []
+    for i, e in enumerate(entries):
+        row = _slot_row(e["asset"], e["score_final"], e["detail"], i + 1, e["slot"] + 1, e["role"], e["slot_seconds"])
         if e["pool"] != "normal":
             row["pool"] = e["pool"]
+        row["alternatif"] = [
+            _slot_row(alt["asset"], alt["score_final"], alt["detail"], i + 1, e["slot"] + 1, e["role"], e["slot_seconds"])
+            for alt in (e.get("alternatif") or [])
+        ]
         slots_out.append(row)
 
     needs = len(assign.expand_slots(spec))
