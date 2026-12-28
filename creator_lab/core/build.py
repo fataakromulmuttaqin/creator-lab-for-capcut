@@ -212,7 +212,7 @@ def build_from_plan(theme_id: str, plan, draft_name: str | None = None, with_mus
         dur = want
         if e["tipe"] == "video" and e.get("durasi"):
             start = float((e.get("best_window") or {}).get("start", 0) or 0)
-            avail = max(0.1, float(e["durasi"]) - start)
+            avail = max(0.1, float(e["durasi"]) - start - 0.05)  # margin aman (durasi plan dibulatkan 2 desimal)
             dur = min(want, avail)
         frames = max(2, int(round(dur * fps)))
         dur = frames / fps
@@ -265,8 +265,9 @@ def build_from_plan(theme_id: str, plan, draft_name: str | None = None, with_mus
     kit.add_track(script, cc.TrackType.filter, "grade", 0)
     if with_music:
         kit.add_track(script, cc.TrackType.audio, "music", 0)
-    if sfx_plan:
-        kit.add_track(script, cc.TrackType.audio, "sfx", 1)
+    # satu track per SFX supaya SFX yang panjang/berdekatan tidak saling overlap di track yang sama
+    for k in range(len(sfx_plan)):
+        kit.add_track(script, cc.TrackType.audio, f"sfx{k + 1}", k + 1)
 
     trans_at = {i: a for i, a in trans_plan}
     for i, s in enumerate(sched):
@@ -328,9 +329,9 @@ def build_from_plan(theme_id: str, plan, draft_name: str | None = None, with_mus
         else:
             with_music = False
 
-    for sp in sfx_plan:
+    for k, sp in enumerate(sfx_plan):
         sseg = cc.AudioSegment(sp["path"], trange_seconds(sp["start"], duration=sp["dur"]), volume=0.6)
-        script.add_segment(sseg, "sfx")
+        script.add_segment(sseg, f"sfx{k + 1}")
 
     script.save()
     p = Path(script.save_path)

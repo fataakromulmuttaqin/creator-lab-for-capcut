@@ -35,7 +35,7 @@ def _schedule(plan: dict, spec: dict) -> tuple[list[dict], float]:
         dur = want
         if e.get("tipe") == "video" and e.get("durasi"):
             start = float((e.get("best_window") or {}).get("start", 0) or 0)
-            avail = max(0.1, float(e["durasi"]) - start)
+            avail = max(0.1, float(e["durasi"]) - start - 0.05)
             dur = min(want, avail)
         frames = max(2, int(round(dur * fps)))
         dur = frames / fps
