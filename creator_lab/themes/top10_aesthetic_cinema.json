@@ -1,0 +1,53 @@
+{
+  "id": "top10_aesthetic_cinema",
+  "nama": "Aesthetic Cinema",
+  "mood": "cool",
+  "bpm_default": 110,
+  "duration_beats": 32,
+  "slot_detik_default": 4.0,
+  "slots": [
+    {
+      "role": "fullscreen",
+      "count": 4
+    }
+  ],
+  "media": {
+    "accept": [
+      "photo",
+      "video"
+    ],
+    "prefer": "photo"
+  },
+  "ordering": "given",
+  "cover": {
+    "role": "fullscreen",
+    "title_font": "CINZEL"
+  },
+  "text": {
+    "title": "AESTHETIC CINEMA",
+    "fields": [
+      "judul",
+      "sub",
+      "captions"
+    ]
+  },
+  "l2_prompts": {
+    "positive": [
+      "aesthetic lifestyle photo",
+      "warm mood",
+      "soft light",
+      "candid moment"
+    ],
+    "negative": [
+      "screenshot of text",
+      "meme",
+      "document",
+      "blurry"
+    ]
+  },
+  "musik": {
+    "judul": "Cinematic Piano",
+    "music_id": "7448932770816509962"
+  },
+  "min_total": 4
+}

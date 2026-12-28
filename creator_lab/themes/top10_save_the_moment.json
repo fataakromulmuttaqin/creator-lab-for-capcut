@@ -1,0 +1,53 @@
+{
+  "id": "top10_save_the_moment",
+  "nama": "Save The Moment",
+  "mood": "warm",
+  "bpm_default": 110,
+  "duration_beats": 32,
+  "slot_detik_default": 3.0,
+  "slots": [
+    {
+      "role": "fullscreen",
+      "count": 5
+    }
+  ],
+  "media": {
+    "accept": [
+      "photo",
+      "video"
+    ],
+    "prefer": "photo"
+  },
+  "ordering": "given",
+  "cover": {
+    "role": "fullscreen",
+    "title_font": "KaushanScript"
+  },
+  "text": {
+    "title": "save the moment",
+    "fields": [
+      "judul",
+      "sub",
+      "captions"
+    ]
+  },
+  "l2_prompts": {
+    "positive": [
+      "aesthetic lifestyle photo",
+      "warm mood",
+      "soft light",
+      "candid moment"
+    ],
+    "negative": [
+      "screenshot of text",
+      "meme",
+      "document",
+      "blurry"
+    ]
+  },
+  "musik": {
+    "judul": "Cinematic Piano",
+    "music_id": "7448932770816509962"
+  },
+  "min_total": 5
+}

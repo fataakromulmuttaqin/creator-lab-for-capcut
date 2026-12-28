@@ -33,6 +33,12 @@ def resolve(kat, name):
     if r is not None:
         return {"nama": name, "id": r["resource_id"] or r["effect_id"], "sumber": r["sumber"],
                 "durasi_detik": r["durasi_default_detik"], "params": None, "_nama_file": r["nama_tampil"]}
+    # fallback: aset pycapcut/vectcut yang belum diuji (dipakai preset top10 dari zip)
+    r = con.execute("""SELECT * FROM aset WHERE kategori=? AND sumber<>'capcut_ui_live'
+                       AND (nama_enum=? OR nama_tampil=?) ORDER BY id LIMIT 1""", (kat, name, name)).fetchone()
+    if r is not None:
+        return {"nama": name, "id": r["resource_id"] or r["effect_id"], "sumber": r["sumber"],
+                "durasi_detik": r["durasi_default_detik"], "params": None, "_nama_file": r["nama_tampil"]}
     raise SystemExit(f"TIDAK DITEMUKAN di DB: {kat} :: {name}")
 
 
@@ -42,6 +48,11 @@ def font(name):
     if r is not None:
         return {"nama": name, "id": r["resource_id"], "file": r["nama_file"], "sumber": "katalog_live"}
     r = con.execute("""SELECT * FROM aset WHERE kategori='font' AND status_uji='jalan' AND sumber<>'capcut_ui_live'
+                       AND (nama_enum=? OR nama_tampil=?) ORDER BY id LIMIT 1""", (name, name)).fetchone()
+    if r is not None:
+        return {"nama": name, "id": r["resource_id"], "file": r["nama_tampil"], "sumber": r["sumber"]}
+    # fallback: font pycapcut/vectcut yang belum diuji (dipakai preset top10 dari zip)
+    r = con.execute("""SELECT * FROM aset WHERE kategori='font' AND sumber<>'capcut_ui_live'
                        AND (nama_enum=? OR nama_tampil=?) ORDER BY id LIMIT 1""", (name, name)).fetchone()
     if r is not None:
         return {"nama": name, "id": r["resource_id"], "file": r["nama_tampil"], "sumber": r["sumber"]}
@@ -203,6 +214,15 @@ TEMA = {
     },
 }
 
+# --- 10 style top hasil adopsi zip capcut-drafts-10-style (produk/top10-styles.json) ---
+_TOP10 = ROOT / "produk" / "top10-styles.json"
+if _TOP10.exists():
+    try:
+        for _k, _v in json.loads(_TOP10.read_text(encoding="utf-8")).items():
+            TEMA.setdefault(_k, _v)
+    except Exception as _e:  # noqa: BLE001
+        print("gagal memuat top10-styles.json:", _e)
+
 
 def build():
     out = {"versi": 1, "dibuat": "2026-12-28",
@@ -218,6 +238,9 @@ def build():
              "efek_video": [fx(n) for n in t["efek_video"]],
              "animasi_teks": {k: [anim(k, n) for n in v] for k, v in t["animasi_teks"].items()},
              "sfx": [sfx(n, p) for n, p in t["sfx"]]}
+        if t.get("top10"):
+            d["gaya"] = "top10"
+            d["top10"] = t["top10"]
         out["tema"][key] = d
     OUT.parent.mkdir(exist_ok=True)
     OUT.write_text(json.dumps(out, ensure_ascii=False, indent=2), encoding="utf-8")

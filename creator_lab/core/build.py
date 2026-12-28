@@ -225,6 +225,7 @@ def build_from_plan(theme_id: str, plan, draft_name: str | None = None, with_mus
     spec = load_theme(theme_id)
     assets = load_theme_assets()["tema"][theme_id]
     style = style or {}
+    top = assets.get("top10") or None   # gaya top10 (dari zip capcut-drafts-10-style): judul/sub/caption + kf native
     cat = _catalog_map()
 
     def _res(rid):
@@ -307,6 +308,8 @@ def build_from_plan(theme_id: str, plan, draft_name: str | None = None, with_mus
     kit.add_track(script, cc.TrackType.video, "main", 0)
     kit.add_track(script, cc.TrackType.text, "t1", 1)
     kit.add_track(script, cc.TrackType.text, "t2", 2)
+    if top and top.get("captions"):
+        kit.add_track(script, cc.TrackType.text, "t3", 3)
     kit.add_track(script, cc.TrackType.effect, "fx1", 0)
     kit.add_track(script, cc.TrackType.filter, "grade", 0)
     if with_music:
@@ -328,6 +331,29 @@ def build_from_plan(theme_id: str, plan, draft_name: str | None = None, with_mus
                                   source_timerange=trange_seconds(src, duration=s["dur"]), volume=0.0)
         else:
             seg = cc.VideoSegment(cc.VideoMaterial(str(p)), trange_seconds(st, end=en))
+        if top and top.get("gerak"):
+            g = top["gerak"]
+            d = s["dur"]
+
+            def _pickg(v, idx=i):
+                if v is None:
+                    return None
+                if isinstance(v[0], (list, tuple)):
+                    return v[idx % len(v)]
+                return v
+
+            sc = _pickg(g.get("scale"))
+            if sc:
+                kit._apply_kfs(seg, "uniform_scale", [(0.0, float(sc[0])), (d, float(sc[1]))])
+            py = _pickg(g.get("posy"))
+            if py:
+                kit._apply_kfs(seg, "position_y", [(0.0, float(py[0])), (d, float(py[1]))])
+            px = _pickg(g.get("posx"))
+            if px:
+                kit._apply_kfs(seg, "position_x", [(0.0, float(px[0])), (d, float(px[1]))])
+            rt = _pickg(g.get("rot"))
+            if rt:
+                kit._apply_kfs(seg, "rotation", [(0.0, float(rt[0])), (d, float(rt[1]))])
         if i in trans_at:
             seg.add_transition(kit.T("叠化"), duration=trans_dur_us)
         script.add_segment(seg, "main")
@@ -337,7 +363,7 @@ def build_from_plan(theme_id: str, plan, draft_name: str | None = None, with_mus
     line1 = title_line1 if title_line1 else teks[0]
     line2 = title_line2 if title_line2 is not None else (teks[1] if len(teks) > 1 else "")
     f1a = assets["font"]["judul"]
-    f2 = assets["font"].get("script") or assets["font"].get("subjudul") or assets["font"].get("aksen") or f1a
+    f2 = assets["font"].get("script") or assets["font"].get("subjudul") or assets["font"].get("aksen") or assets["font"].get("body") or f1a
     font1, f1name, f1file = f1a["id"], f1a["nama"], f1a.get("file") or f1a["nama"]
     font2, f2name, f2file = f2["id"], f2["nama"], f2.get("file") or f2["nama"]
     if style.get("font_judul"):
@@ -348,13 +374,59 @@ def build_from_plan(theme_id: str, plan, draft_name: str | None = None, with_mus
         r = _res(style["font_line2"])
         if r:
             font2, f2name, f2file = r["id"], r["nama"], r.get("file") or r["nama"]
-    kit.add_text(script, "t1", line1, 0.30, END - 0.30, font_name=config.FONT_SANS_BOLD, size=14,
-                 color=kit.CREAM, y=0.085, shadow=kit.SOFT_SHADOW_WIDE, intro="渐显", outro="渐隐",
-                 intro_dur=0.45 * SEC, outro_dur=0.3 * SEC)
-    if line2:
-        kit.add_text(script, "t2", line2, 0.55, END - 0.30, font_name=config.FONT_SANS, size=22,
-                     color=kit.WHITE, y=-0.02, shadow=kit.SOFT_SHADOW_WIDE, intro="渐显", outro="渐隐",
+    text_font_map: dict[str, str] = {}
+    if top:
+        # ---------- gaya top10: judul / sub / caption per klip, animasi keyframe native ----------
+        judul = title_line1 if title_line1 else (top.get("judul") or line1)
+        sub = title_line2 if title_line2 is not None else (top.get("sub") or "")
+        anim = top.get("anim") or "fade"
+        line1, line2 = judul, sub
+
+        def _t10_text(trk, text, t0, t1, size, y):
+            base_y = 0.0 if anim == "slide" else y
+            seg_t = kit.add_text(script, trk, text, t0, t1, font_name=config.FONT_SANS, size=size,
+                                 color=kit.WHITE, y=base_y, shadow=kit.SOFT_SHADOW)
+            d = max(0.2, t1 - t0)
+            if anim == "slide":
+                kit._apply_kfs(seg_t, "alpha", [(0.0, 0.0), (min(0.4, d), 1.0)])
+                kit._apply_kfs(seg_t, "position_y", [(0.0, y + 0.08), (min(0.5, d), y)])
+            elif anim == "pop":
+                kit._apply_kfs(seg_t, "scale_x", [(0.0, 0.6), (min(0.3, d), 1.12), (min(0.5, d), 1.0)])
+            elif anim == "tilt":
+                kit._apply_kfs(seg_t, "rotation", [(0.0, -8.0), (min(0.5, d), 0.0)])
+                kit._apply_kfs(seg_t, "scale_x", [(0.0, 0.8), (min(0.5, d), 1.0)])
+            else:
+                kit._apply_kfs(seg_t, "alpha", [(0.0, 0.0), (min(0.45, d), 1.0)])
+            return seg_t
+
+        if judul:
+            _t10_text("t1", judul, 0.25, min(0.25 + 2.6, END), 14, 0.3)
+            text_font_map[judul] = font1
+        if sub:
+            _t10_text("t2", sub, max(0.25, END - 2.4), max(0.6, END - 0.2), 11, 0.0)
+            text_font_map[sub] = font1
+        caps = top.get("captions") or []
+        for i, s in enumerate(sched):
+            txt = caps[i % len(caps)] if caps else ""
+            if not txt:
+                continue
+            c0 = round(s["start"] + 0.25, 3)
+            c1 = min(END, round(s["start"] + s["dur"] - 0.25, 3))
+            if c1 - c0 < 0.4:
+                continue
+            _t10_text("t3", txt, c0, c1, 8, -0.62)
+            text_font_map[txt] = font2
+    else:
+        kit.add_text(script, "t1", line1, 0.30, END - 0.30, font_name=config.FONT_SANS_BOLD, size=14,
+                     color=kit.CREAM, y=0.085, shadow=kit.SOFT_SHADOW_WIDE, intro="渐显", outro="渐隐",
                      intro_dur=0.45 * SEC, outro_dur=0.3 * SEC)
+        if line2:
+            kit.add_text(script, "t2", line2, 0.55, END - 0.30, font_name=config.FONT_SANS, size=22,
+                         color=kit.WHITE, y=-0.02, shadow=kit.SOFT_SHADOW_WIDE, intro="渐显", outro="渐隐",
+                         intro_dur=0.45 * SEC, outro_dur=0.3 * SEC)
+        text_font_map[line1] = font1
+        if line2:
+            text_font_map[line2] = font2
 
     # ---------- efek video + filter (bisa dioverride style) ----------
     fx_asset = (assets.get("efek_video") or [None])[0]
@@ -439,12 +511,9 @@ def build_from_plan(theme_id: str, plan, draft_name: str | None = None, with_mus
     for tmat in content["materials"].get("texts", []):
         c = json.loads(tmat["content"])
         txt = c.get("text", "")
-        if txt == line1:
-            c["styles"][0]["font"] = {"id": font1, "path": "D:"}
-            tmat["content"] = json.dumps(c, ensure_ascii=False)
-            hit += 1
-        elif line2 and txt == line2:
-            c["styles"][0]["font"] = {"id": font2, "path": "D:"}
+        fid = text_font_map.get(txt)
+        if fid:
+            c["styles"][0]["font"] = {"id": fid, "path": "D:"}
             tmat["content"] = json.dumps(c, ensure_ascii=False)
             hit += 1
 
@@ -502,7 +571,7 @@ def build_from_plan(theme_id: str, plan, draft_name: str | None = None, with_mus
     slug = re.sub(r"[^a-z0-9]+", "_", draft_name.lower()).strip("_") or "creator_lab"
     cover_out = out_dir / f"{slug}_cover.jpg"
     gen_cover(theme_id, spec, assets, plan, plan_dir, cover_out, line1=line1, line2=line2,
-              font_judul=f1file, font_line2=f2file)
+              font_judul=f1file, font_line2=(f1file if top else f2file))
     shutil.copy2(cover_out, p.parent / "draft_cover.jpg")
 
     # ---------- QA ----------

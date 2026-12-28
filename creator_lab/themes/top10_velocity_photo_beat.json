@@ -1,0 +1,53 @@
+{
+  "id": "top10_velocity_photo_beat",
+  "nama": "Velocity Photo Beat",
+  "mood": "cool",
+  "bpm_default": 110,
+  "duration_beats": 32,
+  "slot_detik_default": 1.5,
+  "slots": [
+    {
+      "role": "fullscreen",
+      "count": 8
+    }
+  ],
+  "media": {
+    "accept": [
+      "photo",
+      "video"
+    ],
+    "prefer": "photo"
+  },
+  "ordering": "given",
+  "cover": {
+    "role": "fullscreen",
+    "title_font": "Anton"
+  },
+  "text": {
+    "title": "VELOCITY",
+    "fields": [
+      "judul",
+      "sub",
+      "captions"
+    ]
+  },
+  "l2_prompts": {
+    "positive": [
+      "aesthetic lifestyle photo",
+      "warm mood",
+      "soft light",
+      "candid moment"
+    ],
+    "negative": [
+      "screenshot of text",
+      "meme",
+      "document",
+      "blurry"
+    ]
+  },
+  "musik": {
+    "judul": "Happy Daily Vlog Traveling Folk Indie Acoustic Inspiring",
+    "music_id": "7377879412664240140"
+  },
+  "min_total": 8
+}

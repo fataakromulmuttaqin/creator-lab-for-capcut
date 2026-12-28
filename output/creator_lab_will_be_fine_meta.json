@@ -1,0 +1,52 @@
+{
+  "draft": "CREATOR LAB — Will Be Fine",
+  "theme": "top10_will_be_fine",
+  "dibuat": "2026-12-28T18:06:53",
+  "duration": 12.0,
+  "draft_dir": "C:\\Users\\asus_\\AppData\\Local\\CapCut\\User Data\\Projects\\com.lveditor.draft\\CREATOR LAB — Will Be Fine",
+  "cover": "C:\\Project Fata\\Capcut Creator\\output\\creator_lab_will_be_fine_cover.jpg",
+  "music": "capcut_cinematic_piano_7448932770816509962.mp3",
+  "assets_used": {
+    "font_judul": "PlayfairDisplay_Italic",
+    "font_line2": "Montserrat",
+    "transisi": [
+      "Fold Over"
+    ],
+    "filter": "Peach Fuzz",
+    "filter_intensity": 60.0,
+    "efek_video": null,
+    "sfx": [],
+    "animasi_teks": []
+  },
+  "jadwal": [
+    {
+      "urutan": 1,
+      "role": "fullscreen",
+      "file": "slot-01-pexels-15871304.jpg",
+      "mulai": 0.0,
+      "durasi": 6.0
+    },
+    {
+      "urutan": 2,
+      "role": "fullscreen",
+      "file": "slot-02-pexels-37159676.jpg",
+      "mulai": 6.0,
+      "durasi": 6.0
+    }
+  ],
+  "qa": {
+    "ok": true,
+    "problems": [],
+    "stats": {
+      "duration": 12.0,
+      "tracks": 7,
+      "segments": 8,
+      "transitions": 1,
+      "filters": 1,
+      "video_effects": 0,
+      "texts": 4,
+      "audios": 1,
+      "animations": 0
+    }
+  }
+}
