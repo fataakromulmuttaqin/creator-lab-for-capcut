@@ -1,0 +1,80 @@
+{
+  "draft": "1231",
+  "duration": 24.43,
+  "beats": {
+    "D2": 4.78,
+    "D4": 9.15,
+    "D7": 15.69,
+    "END": 24.43
+  },
+  "music": "Happy Daily Vlog Traveling Folk Indie Acoustic Inspiring - ActualVibe (CapCut library, music_id 7377879412664240140), 109.09 BPM",
+  "footage": [
+    "slot_00.mp4 night city 0-4.78",
+    "slot_04.mp4 coffee/book 4.78-9.15",
+    "slot_05.mp4 sunset arch 9.15-15.69",
+    "slot_08.mp4 sunset drive 15.69-24.43"
+  ],
+  "transitions": [
+    {
+      "nama": "Grainy Dissolve",
+      "durasi": 0.45
+    },
+    {
+      "nama": "Textured Light",
+      "durasi": 0.6
+    },
+    {
+      "nama": "Bokeh Burn",
+      "durasi": 0.5
+    }
+  ],
+  "filter": {
+    "nama": "Warm Teal",
+    "intensitas": 22
+  },
+  "effects": [
+    "Grain",
+    "Light_leak",
+    "Film_Frame",
+    "Leak_1"
+  ],
+  "texts": 13,
+  "sfx": [
+    {
+      "nama": "Camera shutter sound (analog)(808890)",
+      "start": 0.41,
+      "dur": 0.85
+    },
+    {
+      "nama": "swish_whoosh (large)(794558)",
+      "start": 4.56,
+      "dur": 0.77
+    },
+    {
+      "nama": "Sparkle Sound Short 2",
+      "start": 9.15,
+      "dur": 0.98
+    },
+    {
+      "nama": "Whoosh movie 6(1503715)",
+      "start": 15.34,
+      "dur": 2.35
+    }
+  ],
+  "cover": "C:\\Project Fata\\Capcut Creator\\output\\mcp_demo_cover.jpg",
+  "qa": {
+    "ok": true,
+    "problems": [],
+    "stats": {
+      "duration": 24.43,
+      "tracks": 21,
+      "segments": 30,
+      "transitions": 3,
+      "filters": 1,
+      "video_effects": 4,
+      "texts": 13,
+      "audios": 5,
+      "animations": 26
+    }
+  }
+}

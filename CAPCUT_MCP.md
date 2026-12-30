@@ -76,7 +76,13 @@ launcher versi 10.1.0.4336; proses yang benar-benar jalan di `Apps\10.1.0.4336\C
 - **Verifikasi end-to-end (MCP stdio client, cwd `%TEMP%`)**: `initialize` → server `capcut-desktop 1.30.0`;
   `list_tools` → 12 tool; `call_tool list_projects` → daftar draft terbaca. Jalur
   `python server.py` dari folder mana pun bekerja (import `drafts`/`ui` dari folder script).
-- Tool UI tetap **belum diuji live** ke jendela CapCut.
+- **Tool UI sudah diuji live (31 Des 2026)**: `open_capcut`, `see_screen`, `click`, `drag`, `scroll`,
+  `type_text`, `hotkey` dipakai membuat project `1231` (Create project → Import From device via dialog →
+  drag 3 klip ke timeline → tambah Default text → edit jadi "CAPCUT MCP DEMO") lalu ekspor MP4 lewat
+  dialog Export dan buka ulang draft hasil rebuild. `click_image`/`save_button` belum dipakai live.
+  Catatan: editor CapCut sempat terbuka di monitor atas (koordinat y negatif) → `see_screen` hitam total;
+  jendela dipindah ke monitor utama via Win32 dulu. Dialog Export 720x663: tombol Export di (588, 634),
+  Close di (669, 604) relatif dialog.
 
 Alur khas: `open_capcut` → `see_screen` → `click`/`hotkey`/`type_text` berdasarkan koordinat di gambar →
 `see_screen` lagi untuk verifikasi. Baca draft: `list_projects` → `read_project`. Ganti teks: **tutup
@@ -164,7 +170,15 @@ kalau pemilik ingin mengendalikan CapCut dari Claude Desktop / klien MCP lain.
 - `drafts.list_projects()` → **21 draft**; `read_project` untuk 21 draft → **21 OK, 0 gagal**.
 - Cek filesystem: 17/21 draft punya `Timelines/`; `%LOCALAPPDATA%\CapCut\Apps\CapCut.exe` ada (launcher
   10.1.0.4336), proses berjalan di `Apps\10.1.0.4336\CapCut.exe`; CapCut sedang aktif saat pengecekan.
-- **Belum diuji live**: tool UI (`open_capcut`, `see_screen`, `click`, `drag`, `scroll`, `type_text`,
-  `hotkey`, `click_image`, `save_button`) — tidak ada aksi UI yang dijalankan ke jendela CapCut milik
-  pemilik. Temuan multi-monitor di atas berasal dari inspeksi kode `pyscreeze` 1.0.1 yang terinstal +
-  pengalaman koordinat repo.
+- **Live test tool UI (31 Des 2026)**: berhasil membuat project `1231` dari nol — Create project (klik
+  tombol di Home), Import → From device (file dialog "Select a media resource" 1200x720, `type_text`
+  multi-path 3 klip + `hotkey enter`), `drag` 3 klip ke timeline, tambah Default text + `type_text`
+  "CAPCUT MCP DEMO", `read_project` → 27,57 dtk / video 3 segmen / text 1 segmen. Lalu `click` Export
+  (tombol teal di (1789,17) jendela editor 1920x1080) → dialog `Export-1231` → `click` (588,634) → MP4
+  `...\CapCut\Videos\1231.mp4` 30,2 MB + Close (669,604). Setelah draft di-rebuild (lihat README "Demo
+  MCP `1231`"), draft dibuka ulang via double-click kartu Home dan diekspor lagi lewat MCP.
+  `click_image`/`save_button` belum dipakai live (template `buttons/` kosong).
+- Temuan multi-monitor di atas terkonfirmasi live: saat editor terbuka di monitor atas (y negatif),
+  `see_screen` hitam total; setelah jendela dipindah ke monitor utama (0,0,1920,1080) semua tool jalan.
+  Catatan: klik teal Export meleset 5 px (1806 vs ujung kanan tombol 1801) → dialog tidak muncul; posisi
+  benar (1789,17) di jendela 1920x1080 (cari ulang dengan scan piksel teal di area (1700..1900, 0..45)).

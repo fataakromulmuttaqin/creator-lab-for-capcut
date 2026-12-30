@@ -31,6 +31,38 @@ Workspace produksi template CapCut (pasar **non-domestik** & **domestik**), diba
 - Pakai: `pip install -r tools\capcut_mcp\requirements.txt` lalu daftarkan `tools\capcut_mcp\server.py`
   di config MCP klien.
 
+### Aturan wajib editing video (instruksi pemilik — 31 Des 2026)
+
+- Setiap editing video harus **lengkap**: footage + musik + transisi + teks bervariasi + aset CapCut
+  (filter/efek/font/animasi teks/SFX) + cover. Teks **opsional** — boleh tanpa teks, tapi kalau pakai
+  jangan monoton 1 kalimat (minimal 2–3 layer/baris dengan font/ukuran/warna/animasi/waktu beda).
+  Detail & checklist: [`AGENTS.md`](AGENTS.md).
+
+### Demo MCP `1231` — edit lengkap (31 Des 2026)
+
+- Draft `1231` (dibuat lewat MCP capcut) di-upgrade jadi edit lengkap oleh `tools/build_mcp_demo.py`
+  (rebuild draft, CapCut ditutup dulu): **24,43 dtk**, 1080x1920@30.
+  - **Footage**: 4 klip `assets_bank/nd_daily_vlog_city` — slot_00 (night city) → slot_04 (coffee/book)
+    → slot_05 (sunset arch) → slot_08 (sunset drive), semua Ken Burns tipis.
+  - **Musik**: library CapCut "Happy Daily Vlog Traveling Folk Indie Acoustic Inspiring" — ActualVibe
+    (music_id 7377879412664240140, 109,09 BPM, beat `.beat`), fade in 0,2 / out 1,5 dtk.
+  - **Transisi live CapCut** di downbeat: Grainy Dissolve (4,78) → Textured Light (9,15) → Bokeh Burn (15,69).
+  - **Filter live CapCut**: Warm Teal 22%. **Efek VectCut**: Grain (full), Light leak (8,65–10,1),
+    Film Frame (15,69–end), Leak 1 (14,9–16,4).
+  - **Teks**: 13 segmen di 8 track — Anton / Montserrat / PlayfairDisplay_Italic + Pacifico
+    ("golden hour"); animasi 渐显 / 向上弹入 / 放大 / 向上滑动 / 渐隐; warna putih/krem/kuning:
+    "a video made with / CAPCUT / MCP DEMO / clips · music · transitions"; "slow mornings, / coffee & a
+    good book. / no rush."; "golden hour / chase the light, / let the city glow. / one more frame.";
+    "that's a wrap. / MADE WITH CAPCUT MCP".
+  - **SFX library CapCut**: camera shutter (0,41), swish whoosh (4,56), sparkle (9,15), whoosh movie (15,34).
+  - **Cover**: `output/mcp_demo_cover.jpg` (+ `draft_cover.jpg` di folder draft); meta `output/mcp_demo_meta.json`.
+  - **QA**: `qa_draft` OK (tracks 21, segmen 30, transisi 3, filter 1, efek 4, teks 13, audio 5, animasi 26).
+  - **Ekspor MP4** (via UI CapCut lewat MCP, 1080P H.264 30fps): `output/MCP_DEMO_1231.mp4` — 24,45 dtk,
+    1080x1920@30, H.264+AAC stereo, 28,81 MB, audio mean −13,0 dB / max −0,1 dB, **tanpa watermark**
+    (sheet QA `evidence/30_mcp_demo_qa.jpg`).
+- Status MCP: tool UI sudah teruji live (create project, import via dialog, drag klip, tambah/edit teks,
+  seek, Export MP4, buka draft ulang) — lihat [`CAPCUT_MCP.md`](CAPCUT_MCP.md).
+
 ## Alur produksi terbaru (28 Des 2026): hasil edit = project CapCut tersinkron → export di HP pemilik
 
 - **THUMBNAIL WAJIB (instruksi pemilik 28 Des 2026)**: setiap video/project wajib punya **thumbnail/cover**.
