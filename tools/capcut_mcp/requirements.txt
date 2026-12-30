@@ -1,0 +1,7 @@
+mcp>=1.2,<2
+pyautogui
+pillow
+opencv-python
+pygetwindow
+pyperclip
+psutil

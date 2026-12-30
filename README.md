@@ -7,6 +7,30 @@ Workspace produksi template CapCut (pasar **non-domestik** & **domestik**), diba
 - Kode generator: [`factory/`](factory)
 - Hasil generate: draft ada di **CapCut Desktop → Projects**; salinan bundle ada di [`dist/`](dist)
 
+### MCP CapCut Desktop (`capcut_mcp.zip`) — 31 Des 2026
+
+- `capcut_mcp.zip` dari pemilik sudah dipelajari; source disalin utuh ke [`tools/capcut_mcp/`](tools/capcut_mcp),
+  catatan lengkap (inventaris tool, cara pakai, temuan, perbandingan) di [`CAPCUT_MCP.md`](CAPCUT_MCP.md).
+- Isinya server MCP `capcut-desktop` (FastMCP) **12 tool**: 9 tool otomasi UI jendela CapCut
+  (`open_capcut`, `see_screen`, `click`, `drag`, `scroll`, `type_text`, `hotkey`, `click_image`,
+  `save_button`) + 3 tool draft (`list_projects`, `read_project`, `replace_text`). Koordinat tool UI relatif
+  terhadap jendela CapCut; gambar `see_screen` = acuan koordinatnya.
+- Terverifikasi: `import server` mendaftarkan 12 tool (mcp 1.30.0), `list_projects` → 21 draft,
+  `read_project` → 21/21 OK, dan uji MCP stdio (`initialize` → 12 tool → `call_tool list_projects` OK).
+  Tool UI belum diuji live (tidak ada aksi UI ke jendela CapCut pemilik).
+- **Sudah dipasang (31 Des 2026)**: `mcp 1.30.0` (+ `opencv-python 5.1.0.95`) di Python utama; server
+  terdaftar sebagai MCP `capcut` di **T3 Code** (environment MCP) dan di **Claude Desktop**
+  (`%APPDATA%\Claude\claude_desktop_config.json`, restart Claude Desktop agar dimuat). Status lengkap di
+  `CAPCUT_MCP.md` §Status instalasi.
+- Catatan penting: `see_screen`/`click_image` memakai screenshot `pyautogui` (monitor utama saja) → pakai
+  CapCut maximized di **monitor utama**; `replace_text` hanya menulis `draft_content.json` root (bukan
+  salinan `Timelines/<uuid>/`, padahal 17/21 draft punya salinan itu) dan hanya mempertahankan `styles[0]`;
+  `open_capcut` default path `%LOCALAPPDATA%\CapCut\Apps\CapCut.exe` ada di mesin ini; `type_text` menimpa
+  clipboard. MCP ini belum menggantikan pipeline repo (factory/pyCapCut/harvest/QA) — lihat perbandingan di
+  `CAPCUT_MCP.md`.
+- Pakai: `pip install -r tools\capcut_mcp\requirements.txt` lalu daftarkan `tools\capcut_mcp\server.py`
+  di config MCP klien.
+
 ## Alur produksi terbaru (28 Des 2026): hasil edit = project CapCut tersinkron → export di HP pemilik
 
 - **THUMBNAIL WAJIB (instruksi pemilik 28 Des 2026)**: setiap video/project wajib punya **thumbnail/cover**.
