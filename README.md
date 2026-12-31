@@ -155,6 +155,44 @@ Workspace produksi template CapCut (pasar **non-domestik** & **domestik**), diba
     (`evidence/33_wild_free_qa.jpg`). Revisi: 1 baris gandum overflow → dijadikan 2 baris,
     ekspor ulang & diverifikasi.
 
+### Project `AFTER HOURS` — neon-noir editorial (31 Des 2026, "paling keren")
+
+- Draft baru tema **neon-noir / fashion editorial malam kota** (beda total dari 4 project
+  sebelumnya): **AFTER HOURS** — dibangun `tools/build_after_hours.py`, **43,20 dtk**,
+  1080x1920@30. Musik library CapCut **"Dark Techno Driving Rhythm" — Delphine Hayes**
+  (music_id 7705321283537340466), 133,3 BPM (beat 0,45 dtk, bar 1,80 dtk); **video dimulai
+  tepat di DROP 18,045 dtk** (grid beat onset-autocorrelation karena CapCut tidak meng-cache
+  `.beat` untuk track ini).
+  - **Footage**: 24 klip `assets_bank/after_hours` (folder Kota/Lifestyle/Mobil/Abstrak dari
+    `footage capcut/`), 1 bar (1,80 dtk) per shot di downbeat: neon red fashion → hujan & jalan
+    malam → foggy crosswalk → neon magenta → driving & bokeh/fluid chrome → portrait editorial.
+    Motion: zoom punch, impact shake 8 frame, whip pan berpasangan, Ken Burns.
+  - **23 transisi live CapCut, SEMUA beda** (1 di tiap junction): Digital Tear → Dual Core
+    Burst → Zoom Strike → Rave Rays → Atomic Charge → Pixel Wipe → Grid Build → Framed Pump →
+    Photo Card Spin → Spinner Transition → Wide Stretch → Retract Piecuts → Smear Sweep →
+    White Line Burst → Dot Blur Wipe → Clockwipe Warp → Ripped Wipe → Photo Frame Fan →
+    Textured Light → Left → Bokeh Burn → Grainy Dissolve → Corner Wipe.
+  - **7 efek video** (Grain full, Analog Fever, Neon Dot Sweep, Prism Flare, Tape Burn Sweep,
+    RGB Aura Pulse, Light_leak) + **4 filter live** (Scarlet Night, Duotone Break, Blue Light
+    Glow, Mono Glitch) + 7 flash overlay warna + vignette + fade.
+  - **Teks anti-alay**: 31 segmen uppercase staccato 1–3 kata + timecode teknis —
+    `N° 01 // 02:14 AM` / **AFTER** / **HOURS** / `NO SIGNAL.` / `ALL LIGHTS ON.` / `MOVE.` /
+    `WET CONCRETE.` / `NO CURFEW.` / `RED LIGHT.` / `KEEP MOVING.` / `NO PLANS.` /
+    `03:09` / `OFF GRID.` / `SIGNAL LOST.` / `NO DESTINATION.` / `NO BRAKES.` / `ALL NIGHT.` /
+    `03:41 // LIVE` / `NO EXIT.` / `END OF LINE.` / `LIGHTS OUT.` / `AFTER HOURS` / `02:14 AM`.
+    3 font editorial **BebasNeue + Inter_Black + XanhMono**, animasi glitch/neon/chromatic
+    (`故障闪动`, `色差拖尾`, `霓虹流动`, `冲屏位移`, `放大震动`, `电光`, `故障打字机`, `字符闪烁`
+    + loop `故障抖动`) — tanpa kalimat manis/diary.
+  - **9 SFX library CapCut**: Bass impact, Camera shutter analog, swish whoosh, Glitch noise,
+    Transition I7, Click finger snapping, Sundon impact, Sparkle beauty, Whoosh movie 6.
+  - **Cover**: `output/after_hours_cover.jpg` (+ `draft_cover.jpg`); meta
+    `output/after_hours_meta.json`; folder project [`project_after_hours/`](project_after_hours)
+    (README, builder, cover, meta, QA).
+  - **QA**: `qa_draft` OK (33 track, 86 segmen, 23 transisi, 4 filter, 7 efek, 31 teks,
+    10 audio, 67 animasi). **Ekspor MP4** via UI CapCut: `output/AFTER_HOURS.mp4` — 43,21 dtk,
+    1080x1920@30, H.264+AAC stereo, 51,30 MB, audio mean −15,7 dB / max −0,5 dB, tanpa
+    watermark (`evidence/34_after_hours_qa.jpg`; seluruh 24 frame kunci & 10 junction dicek).
+
 ## Alur produksi terbaru (28 Des 2026): hasil edit = project CapCut tersinkron → export di HP pemilik
 
 - **THUMBNAIL WAJIB (instruksi pemilik 28 Des 2026)**: setiap video/project wajib punya **thumbnail/cover**.

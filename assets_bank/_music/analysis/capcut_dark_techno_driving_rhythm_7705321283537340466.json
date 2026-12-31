@@ -1,0 +1,35 @@
+{
+  "file": "capcut_dark_techno_driving_rhythm_7705321283537340466.mp3",
+  "title": "Dark Techno Driving Rhythm",
+  "artist": "Delphine Hayes",
+  "music_id": "7705321283537340466",
+  "source": "CapCut library (Audio > search 'dark techno' > row 3, added to TT Night Harvest)",
+  "cache_mp3": "Cache/music/51bab69614e9928f7bb432c779e36ba4.mp3",
+  "duration_s": 169.71,
+  "beat_method": "onset-autocorrelation (numpy 10ms RMS flux); CapCut .beat tidak ter-cache untuk track ini",
+  "bpm": 133.3,
+  "half_time_bpm": 67.4,
+  "beat_s": 0.45,
+  "bar_s": 1.8,
+  "phase_s": 0.045,
+  "drop_s": 18.045,
+  "sections": [
+    "0-3 SEDANG (intro -19.5 dB)",
+    "3-17 SEPI/SEDANG (build; -34.6 dB tepat sebelum drop)",
+    "18-30 PUNCAK (-14.3 dB; DROP)",
+    "30-32 SEDANG",
+    "32-44 PUNCAK (-14.2 dB)",
+    "44-48 SEDANG",
+    "48-60 SEPI (breakdown -25.9 dB)",
+    "60-73 PUNCAK (-13.9 dB)",
+    "74-88 PUNCAK (-14.2 dB)",
+    "90-107 SEPI"
+  ],
+  "used_in": {
+    "draft": "AFTER HOURS",
+    "video_start_music_s": 18.045,
+    "video_duration_s": 43.2,
+    "bars": 24,
+    "note": "Video dimulai tepat di drop; downbeat jatuh tiap 1.80 dtk sepanjang video"
+  }
+}
