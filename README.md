@@ -87,6 +87,37 @@ Workspace produksi template CapCut (pasar **non-domestik** & **domestik**), diba
   - **Ekspor MP4** via MCP: `output/WEEKEND_CITY.mp4` — 23,24 dtk, 1080x1920@30, H.264+AAC stereo,
     27,73 MB, audio mean −19,9 dB / max −1,1 dB, tanpa watermark (`evidence/31_weekend_city_qa.jpg`).
 
+### Project `LITTLE MOMENTS` — year-end diary (31 Des 2026)
+
+- Draft baru: **LITTLE MOMENTS** — dibangun `tools/build_little_moments.py`, **32,74 dtk**, 1080x1920@30.
+  Musik library CapCut **"Cinematic Piano" — Aliaksei Yukhnevich** (music_id 7448932770816509962,
+  109,09 BPM, beat 0,55 dtk, downbeat tiap 4 beat mulai 2,18 dtk) — musik ketiga di repo ini.
+  - **Footage**: 12 klip `assets_bank/nd_recap` dipotong tepat di downbeat — tram/kota (0–4,36) →
+    coffee art (4,36–6,55) → golden trees (6,55–10,91) → dad & kid (10,91–13,10) → turquoise bay
+    (13,10–15,28) → nyc street (15,28–17,46) → boat wake (17,46–19,64) → night street (19,64–21,83) →
+    window sunset (21,83–24,01) → toddler (24,01–26,19) → autumn park (26,19–28,37) → beach sunset
+    (28,37–32,74); semua Ken Burns tipis.
+  - **Transisi live CapCut** (11 junction, semua beda): Ghosting Morph → Frost Merge → Woozy Grain →
+    Water Wobble → Smear Sweep → Aqua Wave Wipe → Vintage Warp → Clockwipe Warp → Particle Fuzz →
+    Corner Wipe → White Line Burst.
+  - **Filter live CapCut**: Autumn Pastel 24%. **Efek VectCut**: Grain (full), Light_leak (6,45–8,20),
+    Film_Frame (28,37–end).
+  - **Teks**: 28 segmen di 8 track — PlayfairDisplay_Bold / Pacifico / PlayfairDisplay_Italic / Montserrat,
+    animasi 渐显 / 向上弹入 / 放大 / 向上滑动 / 渐隐: "a little year-end diary" / LITTLE / moments /
+    "coffee · golden trees · blue water · sunsets"; "01 · slow mornings" + "coffee first."; "02 · golden
+    days" + "the light was golden," + "even on ordinary days."; "little hands," + "big adventures.";
+    "03 · somewhere blue" + "somewhere quiet."; "the city called," + "and we said yes."; "04 · open water"
+    + "time slowed down."; "evening walks," + "and slow talks."; "05 · quiet evenings" + "soft sunsets.";
+    "the smallest things" + "fill the heart most."; "06 · slow afternoons" + "nowhere else to be.";
+    "here's to more" + "LITTLE MOMENTS" + "see you next year." (6 kicker pakai pill gelap).
+  - **SFX library CapCut**: Paper page turn sound 1 scene change swipe (0,05), Scene Transition 2 (4,30),
+    Sparkle wind chime sound(23326) (13,10), Whoosh movie 6(1503715) (17,40), Sparkle Sound Short 2 (28,38).
+  - **Cover**: `output/little_moments_cover.jpg` (+ `draft_cover.jpg`); meta `output/little_moments_meta.json`;
+    folder project [`project_little_moments/`](project_little_moments) (README, builder, cover, meta, QA).
+  - **QA**: `qa_draft` OK (tracks 21, segmen 53, transisi 11, filter 1, efek 3, teks 28, audio 6, animasi 56).
+  - **Ekspor MP4** via UI CapCut: `output/LITTLE_MOMENTS.mp4` — 32,79 dtk, 1080x1920@30, H.264+AAC stereo,
+    39,31 MB, audio mean −14,6 dB / max −0,6 dB, tanpa watermark (`evidence/32_little_moments_qa.jpg`).
+
 ## Alur produksi terbaru (28 Des 2026): hasil edit = project CapCut tersinkron → export di HP pemilik
 
 - **THUMBNAIL WAJIB (instruksi pemilik 28 Des 2026)**: setiap video/project wajib punya **thumbnail/cover**.

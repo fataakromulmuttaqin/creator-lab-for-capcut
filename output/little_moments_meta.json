@@ -1,0 +1,192 @@
+{
+  "draft": "LITTLE MOMENTS",
+  "duration": 32.74,
+  "music": "Cinematic Piano - Aliaksei Yukhnevich, CapCut library (music_id 7448932770816509962), 109.09 BPM, beat 0.55s, downbeat tiap 4 beat mulai 2.18s (BEDA dari 1231 travel folk & WEEKEND IN THE CITY cafe aesthetic)",
+  "timeline": [
+    {
+      "clip": "slot_00.mp4",
+      "start": 0.0,
+      "end": 4.36
+    },
+    {
+      "clip": "slot_01.mp4",
+      "start": 4.36,
+      "end": 6.55
+    },
+    {
+      "clip": "slot_02.mp4",
+      "start": 6.55,
+      "end": 10.91
+    },
+    {
+      "clip": "slot_03.mp4",
+      "start": 10.91,
+      "end": 13.1
+    },
+    {
+      "clip": "slot_04.mp4",
+      "start": 13.1,
+      "end": 15.28
+    },
+    {
+      "clip": "slot_05.mp4",
+      "start": 15.28,
+      "end": 17.46
+    },
+    {
+      "clip": "slot_06.mp4",
+      "start": 17.46,
+      "end": 19.64
+    },
+    {
+      "clip": "slot_07.mp4",
+      "start": 19.64,
+      "end": 21.83
+    },
+    {
+      "clip": "slot_08.mp4",
+      "start": 21.83,
+      "end": 24.01
+    },
+    {
+      "clip": "slot_09.mp4",
+      "start": 24.01,
+      "end": 26.19
+    },
+    {
+      "clip": "slot_10.mp4",
+      "start": 26.19,
+      "end": 28.37
+    },
+    {
+      "clip": "slot_11.mp4",
+      "start": 28.37,
+      "end": 32.74
+    }
+  ],
+  "transitions": [
+    {
+      "nama": "Ghosting Morph",
+      "durasi": 0.45
+    },
+    {
+      "nama": "Frost Merge",
+      "durasi": 0.45
+    },
+    {
+      "nama": "Woozy Grain",
+      "durasi": 0.4
+    },
+    {
+      "nama": "Water Wobble",
+      "durasi": 0.45
+    },
+    {
+      "nama": "Smear Sweep",
+      "durasi": 0.4
+    },
+    {
+      "nama": "Aqua Wave Wipe",
+      "durasi": 0.5
+    },
+    {
+      "nama": "Vintage Warp",
+      "durasi": 0.4
+    },
+    {
+      "nama": "Clockwipe Warp",
+      "durasi": 0.45
+    },
+    {
+      "nama": "Particle Fuzz",
+      "durasi": 0.5
+    },
+    {
+      "nama": "Corner Wipe",
+      "durasi": 0.4
+    },
+    {
+      "nama": "White Line Burst",
+      "durasi": 0.5
+    }
+  ],
+  "filter": {
+    "nama": "Autumn Pastel",
+    "intensitas": 24
+  },
+  "effects": [
+    "Grain",
+    "Light_leak",
+    "Film_Frame"
+  ],
+  "texts": 28,
+  "text_detail": {
+    "patched_vectcut": [
+      "LITTLE",
+      "LITTLE MOMENTS",
+      "big adventures.",
+      "coffee first.",
+      "evening walks,",
+      "fill the heart most.",
+      "here's to more",
+      "little hands,",
+      "moments",
+      "nowhere else to be.",
+      "soft sunsets.",
+      "somewhere quiet.",
+      "the city called,",
+      "the light was golden,",
+      "the smallest things",
+      "time slowed down."
+    ],
+    "fonts": [
+      "PlayfairDisplay_Bold",
+      "Pacifico_Regular",
+      "PlayfairDisplay_Italic",
+      "Montserrat"
+    ]
+  },
+  "sfx": [
+    {
+      "nama": "Paper page turn sound 1 scene change swipe",
+      "start": 0.05,
+      "dur": 1.28
+    },
+    {
+      "nama": "Scene Transition 2",
+      "start": 4.3,
+      "dur": 0.73
+    },
+    {
+      "nama": "Sparkle wind chime sound(23326)",
+      "start": 13.1,
+      "dur": 2.38
+    },
+    {
+      "nama": "Whoosh movie 6(1503715)",
+      "start": 17.4,
+      "dur": 1.18
+    },
+    {
+      "nama": "Sparkle Sound Short 2",
+      "start": 28.38,
+      "dur": 0.98
+    }
+  ],
+  "cover": "C:\\Project Fata\\Capcut Creator\\output\\little_moments_cover.jpg",
+  "qa": {
+    "ok": true,
+    "problems": [],
+    "stats": {
+      "duration": 32.74,
+      "tracks": 21,
+      "segments": 53,
+      "transitions": 11,
+      "filters": 1,
+      "video_effects": 3,
+      "texts": 28,
+      "audios": 6,
+      "animations": 56
+    }
+  }
+}
