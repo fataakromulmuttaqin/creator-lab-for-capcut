@@ -118,6 +118,43 @@ Workspace produksi template CapCut (pasar **non-domestik** & **domestik**), diba
   - **Ekspor MP4** via UI CapCut: `output/LITTLE_MOMENTS.mp4` — 32,79 dtk, 1080x1920@30, H.264+AAC stereo,
     39,31 MB, audio mean −14,6 dB / max −0,6 dB, tanpa watermark (`evidence/32_little_moments_qa.jpg`).
 
+### Project `WILD & FREE` — nature escape (31 Des 2026)
+
+- Draft baru tema alam (**beda total** dari project kota/diary): **WILD & FREE** — dibangun
+  `tools/build_wild_nature.py`, **44,23 dtk**, 1080x1920@30. Musik library CapCut
+  **"Beautiful Wild Nature" — Simon Armitage** (music_id 7376182933185480741, 82,19 BPM,
+  beat 0,73 dtk, downbeat ~2,93 dtk mulai 0,32) — diambil lewat panel Audio search "nature"
+  (draft uji TT Audio Harvest); klimaks video jatuh di awal seksi PUNCAK musik (36 dtk).
+  - **Footage**: 15 klip `assets_bank/wild_nature` (dari `footage capcut/` folder Alam/Hutan/
+    Pantai/Langit), dipotong di downbeat: road sun → autumn forest → tall pines → bamboo →
+    mountain path → empty road → green meadow → red poppies → golden wheat → turquoise waves →
+    woman at sea → feet on sand → arms-open sunset beach → river sunset → sunset timelapse.
+  - **Transisi live CapCut** (14 junction, semua beda): Organic Holes → Vertical Unfold →
+    Dot Blur Wipe → Panel Wipe → Sequence Flip → Fisheye Sweep → Ripped Wipe → Strip Steps →
+    Tile Cover → Water Distort → Strip Click → Horizontal Flip → Photo Stack → Anime Shift.
+  - **Filter live CapCut**: Sunny Breeze 28%. **Efek**: Film_Frame (full), Blossom Glow
+    (17,91–26,67 babak padang), Prism Flare (35,45–44,23 klimaks sunset) — dua efek live UI
+    dengan `adjust_params` dari katalog.
+  - **Teks**: 27 segmen di 8 track — **BlackMango_Black** (display outdoor),
+    **OldStandardTT_Regular** (editorial serif), Montserrat (kicker pill gelap); animasi
+    渐显 / 向上弹入 / 放大 / 向上滑动 / 渐隐: "a nature escape / WILD / & FREE / forests · mountains ·
+    meadows · the sea"; "01 · deep forest / the forest keeps / its own time. / breathe it all
+    in."; "02 · higher ground / up where the air / feels new. / go where the road goes.";
+    "03 · open fields / stay a little / longer in the green. / color everywhere. / golden, even
+    on / ordinary days."; "04 · salt & wind / the sea doesn't / hurry. / neither should we. /
+    bare feet, warm sand. / alive."; "take only memories." / "stay wild. / WILD & FREE / until
+    the next trail."
+  - **SFX library CapCut**: wind noise whoosh (0,10), wind transition (3,20), Short bell (17,95),
+    swish whoosh large (26,62), Sparkle beauty (35,50).
+  - **Cover**: `output/wild_nature_cover.jpg` (+ `draft_cover.jpg`); meta
+    `output/wild_nature_meta.json`; folder project [`project_wild_nature/`](project_wild_nature)
+    (README, builder, cover, meta, QA).
+  - **QA**: `qa_draft` OK (tracks 21, segmen 55, transisi 14, filter 1, efek 3, teks 27, audio 6,
+    animasi 54). **Ekspor MP4** via UI CapCut: `output/WILD_FREE.mp4` — 44,23 dtk, 1080x1920@30,
+    H.264+AAC stereo, 51,77 MB, audio mean −14,0 dB / max −0,4 dB, tanpa watermark
+    (`evidence/33_wild_free_qa.jpg`). Revisi: 1 baris gandum overflow → dijadikan 2 baris,
+    ekspor ulang & diverifikasi.
+
 ## Alur produksi terbaru (28 Des 2026): hasil edit = project CapCut tersinkron → export di HP pemilik
 
 - **THUMBNAIL WAJIB (instruksi pemilik 28 Des 2026)**: setiap video/project wajib punya **thumbnail/cover**.

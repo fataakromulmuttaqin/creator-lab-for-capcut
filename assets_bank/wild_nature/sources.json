@@ -1,0 +1,110 @@
+{
+  "project": "WILD & FREE",
+  "clips": [
+    {
+      "slot": "slot_00",
+      "src_folder": "02 Hutan dan Pegunungan",
+      "src_file": "10_a-person-walking-down-a-road-with-the-sun-shining-25857709.mp4",
+      "src_in": 2.0,
+      "source": "Pexels via footage capcut (100 klip)"
+    },
+    {
+      "slot": "slot_01",
+      "src_folder": "02 Hutan dan Pegunungan",
+      "src_file": "01_autumn-walk-in-forest-with-falling-leaves-35061135.mp4",
+      "src_in": 1.0,
+      "source": "Pexels via footage capcut (100 klip)"
+    },
+    {
+      "slot": "slot_02",
+      "src_folder": "02 Hutan dan Pegunungan",
+      "src_file": "02_woman-walking-in-the-woods-8745450.mp4",
+      "src_in": 4.0,
+      "source": "Pexels via footage capcut (100 klip)"
+    },
+    {
+      "slot": "slot_03",
+      "src_folder": "02 Hutan dan Pegunungan",
+      "src_file": "04_walking-through-serene-bamboo-forest-pathway-36107220.mp4",
+      "src_in": 0.6,
+      "source": "Pexels via footage capcut (100 klip)"
+    },
+    {
+      "slot": "slot_04",
+      "src_folder": "02 Hutan dan Pegunungan",
+      "src_file": "09_solitary-walk-on-scenic-mountain-path-35254071.mp4",
+      "src_in": 0.3,
+      "source": "Pexels via footage capcut (100 klip)"
+    },
+    {
+      "slot": "slot_05",
+      "src_folder": "02 Hutan dan Pegunungan",
+      "src_file": "08_a-woman-walking-on-an-empty-road-8045821.mp4",
+      "src_in": 1.0,
+      "source": "Pexels via footage capcut (100 klip)"
+    },
+    {
+      "slot": "slot_06",
+      "src_folder": "01 Alam dan Ladang",
+      "src_file": "03_flowers-on-meadow-13828790.mp4",
+      "src_in": 2.0,
+      "source": "Pexels via footage capcut (100 klip)"
+    },
+    {
+      "slot": "slot_07",
+      "src_folder": "01 Alam dan Ladang",
+      "src_file": "10_beautiful-red-poppies-in-blooming-spring-field-32332639.mp4",
+      "src_in": 1.0,
+      "source": "Pexels via footage capcut (100 klip)"
+    },
+    {
+      "slot": "slot_08",
+      "src_folder": "01 Alam dan Ladang",
+      "src_file": "08_golden-hour-wheat-field-serenity-35022864.mp4",
+      "src_in": 2.5,
+      "source": "Pexels via footage capcut (100 klip)"
+    },
+    {
+      "slot": "slot_09",
+      "src_folder": "03 Pantai dan Laut",
+      "src_file": "05_a-beach-with-waves-and-a-person-in-the-water-27000820.mp4",
+      "src_in": 0.5,
+      "source": "Pexels via footage capcut (100 klip)"
+    },
+    {
+      "slot": "slot_10",
+      "src_folder": "03 Pantai dan Laut",
+      "src_file": "03_woman-enjoying-the-beach-5201403.mp4",
+      "src_in": 1.0,
+      "source": "Pexels via footage capcut (100 klip)"
+    },
+    {
+      "slot": "slot_11",
+      "src_folder": "03 Pantai dan Laut",
+      "src_file": "09_person-walking-on-beach-sand-4751455.mp4",
+      "src_in": 5.0,
+      "source": "Pexels via footage capcut (100 klip)"
+    },
+    {
+      "slot": "slot_12",
+      "src_folder": "03 Pantai dan Laut",
+      "src_file": "07_a-back-view-of-a-woman-walking-at-the-beach-15251211.mp4",
+      "src_in": 0.3,
+      "source": "Pexels via footage capcut (100 klip)"
+    },
+    {
+      "slot": "slot_13",
+      "src_folder": "08 Langit Senja dan Malam",
+      "src_file": "08_peaceful-river-sunset-with-reflected-clouds-35037253.mp4",
+      "src_in": 1.0,
+      "source": "Pexels via footage capcut (100 klip)"
+    },
+    {
+      "slot": "slot_14",
+      "src_folder": "08 Langit Senja dan Malam",
+      "src_file": "10_stunning-minas-gerais-sunset-timelapse-34177427.mp4",
+      "src_in": 6.0,
+      "source": "Pexels via footage capcut (100 klip)"
+    }
+  ]
+}

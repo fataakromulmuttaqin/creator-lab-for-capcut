@@ -1,0 +1,239 @@
+{
+  "draft": "WILD & FREE",
+  "duration": 44.23,
+  "theme": "nature escape: hutan -> gunung -> padang -> laut -> sunset (BEDA dari city/diary projects)",
+  "music": "Beautiful Wild Nature - Simon Armitage, CapCut library (music_id 7376182933185480741), 82.19 BPM, beat 0.73s, downbeat tiap ~2.93s mulai 0.32s",
+  "timeline": [
+    {
+      "clip": "slot_00.mp4",
+      "start": 0.0,
+      "end": 3.25,
+      "src_in": 2.0
+    },
+    {
+      "clip": "slot_01.mp4",
+      "start": 3.25,
+      "end": 6.17,
+      "src_in": 1.0
+    },
+    {
+      "clip": "slot_02.mp4",
+      "start": 6.17,
+      "end": 9.11,
+      "src_in": 4.0
+    },
+    {
+      "clip": "slot_03.mp4",
+      "start": 9.11,
+      "end": 12.04,
+      "src_in": 0.6
+    },
+    {
+      "clip": "slot_04.mp4",
+      "start": 12.04,
+      "end": 14.97,
+      "src_in": 0.3
+    },
+    {
+      "clip": "slot_05.mp4",
+      "start": 14.97,
+      "end": 17.91,
+      "src_in": 1.0
+    },
+    {
+      "clip": "slot_06.mp4",
+      "start": 17.91,
+      "end": 20.81,
+      "src_in": 2.0
+    },
+    {
+      "clip": "slot_07.mp4",
+      "start": 20.81,
+      "end": 23.75,
+      "src_in": 1.0
+    },
+    {
+      "clip": "slot_08.mp4",
+      "start": 23.75,
+      "end": 26.67,
+      "src_in": 2.5
+    },
+    {
+      "clip": "slot_09.mp4",
+      "start": 26.67,
+      "end": 29.59,
+      "src_in": 0.5
+    },
+    {
+      "clip": "slot_10.mp4",
+      "start": 29.59,
+      "end": 32.54,
+      "src_in": 1.0
+    },
+    {
+      "clip": "slot_11.mp4",
+      "start": 32.54,
+      "end": 35.45,
+      "src_in": 5.0
+    },
+    {
+      "clip": "slot_12.mp4",
+      "start": 35.45,
+      "end": 38.39,
+      "src_in": 0.3
+    },
+    {
+      "clip": "slot_13.mp4",
+      "start": 38.39,
+      "end": 41.3,
+      "src_in": 1.0
+    },
+    {
+      "clip": "slot_14.mp4",
+      "start": 41.3,
+      "end": 44.23,
+      "src_in": 6.0
+    }
+  ],
+  "transitions": [
+    {
+      "nama": "Organic Holes",
+      "durasi": 0.5
+    },
+    {
+      "nama": "Vertical Unfold",
+      "durasi": 0.45
+    },
+    {
+      "nama": "Dot Blur Wipe",
+      "durasi": 0.5
+    },
+    {
+      "nama": "Panel Wipe",
+      "durasi": 0.45
+    },
+    {
+      "nama": "Sequence Flip",
+      "durasi": 0.4
+    },
+    {
+      "nama": "Fisheye Sweep",
+      "durasi": 0.5
+    },
+    {
+      "nama": "Ripped Wipe",
+      "durasi": 0.45
+    },
+    {
+      "nama": "Strip Steps",
+      "durasi": 0.45
+    },
+    {
+      "nama": "Tile Cover",
+      "durasi": 0.5
+    },
+    {
+      "nama": "Water Distort",
+      "durasi": 0.5
+    },
+    {
+      "nama": "Strip Click",
+      "durasi": 0.4
+    },
+    {
+      "nama": "Horizontal Flip",
+      "durasi": 0.45
+    },
+    {
+      "nama": "Photo Stack",
+      "durasi": 0.5
+    },
+    {
+      "nama": "Anime Shift",
+      "durasi": 0.45
+    }
+  ],
+  "filter": {
+    "nama": "Sunny Breeze",
+    "intensitas": 28
+  },
+  "effects": [
+    "Film_Frame",
+    "Blossom Glow",
+    "Prism Flare"
+  ],
+  "texts": 27,
+  "text_detail": {
+    "patched_vectcut": [
+      "& FREE",
+      "WILD",
+      "WILD & FREE",
+      "alive.",
+      "bare feet, warm sand.",
+      "breathe it all in.",
+      "color everywhere.",
+      "feels new.",
+      "go where the road goes.",
+      "golden, even on\nordinary days.",
+      "hurry.",
+      "its own time.",
+      "longer in the green.",
+      "neither should we.",
+      "stay a little",
+      "stay wild.",
+      "take only memories.",
+      "the forest keeps",
+      "the sea doesn't",
+      "until the next trail.",
+      "up where the air"
+    ],
+    "fonts": [
+      "BlackMango_Black",
+      "OldStandardTT_Regular",
+      "Montserrat"
+    ]
+  },
+  "sfx": [
+    {
+      "nama": "wind noise_whoosh(1397209)",
+      "start": 0.1,
+      "dur": 2.58
+    },
+    {
+      "nama": "Scene changes and transition sounds that cut through the wind(1432916)",
+      "start": 3.2,
+      "dur": 1.58
+    },
+    {
+      "nama": "Short bell sound",
+      "start": 17.95,
+      "dur": 1.98
+    },
+    {
+      "nama": "swish_whoosh (large)(794558)",
+      "start": 26.62,
+      "dur": 0.77
+    },
+    {
+      "nama": "Sparkle (for expressing the beauty of sparkling)(104410)",
+      "start": 35.5,
+      "dur": 3.18
+    }
+  ],
+  "cover": "C:\\Project Fata\\Capcut Creator\\output\\wild_nature_cover.jpg",
+  "qa": {
+    "ok": true,
+    "problems": [],
+    "stats": {
+      "duration": 44.23,
+      "tracks": 21,
+      "segments": 55,
+      "transitions": 14,
+      "filters": 1,
+      "video_effects": 3,
+      "texts": 27,
+      "audios": 6,
+      "animations": 54
+    }
+  }
+}
