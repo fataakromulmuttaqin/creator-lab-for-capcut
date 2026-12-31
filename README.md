@@ -63,6 +63,30 @@ Workspace produksi template CapCut (pasar **non-domestik** & **domestik**), diba
 - Status MCP: tool UI sudah teruji live (create project, import via dialog, drag klip, tambah/edit teks,
   seek, Export MP4, buka draft ulang) — lihat [`CAPCUT_MCP.md`](CAPCUT_MCP.md).
 
+### Project `WEEKEND IN THE CITY` — musik beda (31 Des 2026)
+
+- Draft baru (bukan `1231`): **WEEKEND IN THE CITY** — dibangun `tools/build_weekend_city.py`, **23,23 dtk**,
+  1080x1920@30. Musik **BEDA**: library CapCut "cafe aesthetic" (music_id 7369849943040657409, 125 BPM,
+  beat 0,48 dtk, downbeat tiap 4 beat: 0,01/1,95/3,88/5,82/7,74/9,67/11,62/13,56/15,48/17,42/19,37/21,31/23,23).
+  - **Footage**: 6 klip `assets_bank/nd_weekend_newyork` — slot_00 skyline → slot_03 cafe coffee flatlay
+    (1 bar) → slot_04 Brooklyn bridge → slot_06 golden hour skyline → slot_07 city lights → slot_08 going home.
+  - **Transisi live CapCut** di junction: Zoom Strike (3,88) → Wide Stretch (5,82) → Bokeh Burn (9,67) →
+    Textured Light (13,56) → Grainy Dissolve (17,42).
+  - **Filter live CapCut**: Latte Flash 22% (beda dari Warm Teal). **Efek VectCut**: Grain (full),
+    Leak 1 (9,1–10,8), Gold Sparkles (9,67–13,56).
+  - **Teks**: 17 segmen di 8 track — Anton / Montserrat / Poppins_Bold / PlayfairDisplay_Italic + Pacifico
+    ("magic hour", "until next weekend,"); animasi 渐显 / 向上弹入 / 放大 / 向上滑动 / 渐隐:
+    "a little weekend diary / WEEKEND / IN THE CITY / coffee · bridges · golden hour"; "coffee first.";
+    "then a walk / across the bridge. / no map, no rush."; "magic hour / the sky turns gold, /
+    and the city glows. / stay a little longer."; "city lights on, / everyone's going somewhere. /
+    so are we."; "until next weekend, / GOOD NIGHT, CITY".
+  - **SFX library CapCut**: Shutter Sound of the Camera (0,03), Transition I7 (3,55), Sparkle and simple
+    scene change (9,67), Whoosh 转场 (17,0).
+  - **Cover**: `output/weekend_city_cover.jpg` (+ `draft_cover.jpg`); meta `output/weekend_city_meta.json`.
+  - **QA**: `qa_draft` OK (tracks 20, segmen 35, transisi 5, filter 1, efek 3, teks 17, audio 5, animasi 34).
+  - **Ekspor MP4** via MCP: `output/WEEKEND_CITY.mp4` — 23,24 dtk, 1080x1920@30, H.264+AAC stereo,
+    27,73 MB, audio mean −19,9 dB / max −1,1 dB, tanpa watermark (`evidence/31_weekend_city_qa.jpg`).
+
 ## Alur produksi terbaru (28 Des 2026): hasil edit = project CapCut tersinkron → export di HP pemilik
 
 - **THUMBNAIL WAJIB (instruksi pemilik 28 Des 2026)**: setiap video/project wajib punya **thumbnail/cover**.

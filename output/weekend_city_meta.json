@@ -1,0 +1,83 @@
+{
+  "draft": "WEEKEND IN THE CITY",
+  "duration": 23.23,
+  "music": "cafe aesthetic - CapCut library (music_id 7369849943040657409), 125 BPM, beat 0.48s (BEDA dari draft 1231 yang pakai travel folk 7377879412664240140)",
+  "footage": [
+    "slot_00.mp4 skyline 0-3.88",
+    "slot_03.mp4 cafe coffee flatlay 3.88-5.82",
+    "slot_04.mp4 Brooklyn bridge 5.82-9.67",
+    "slot_06.mp4 golden hour skyline 9.67-13.56",
+    "slot_07.mp4 city lights night 13.56-17.42",
+    "slot_08.mp4 going home 17.42-23.23"
+  ],
+  "transitions": [
+    {
+      "nama": "Zoom Strike",
+      "durasi": 0.38
+    },
+    {
+      "nama": "Wide Stretch",
+      "durasi": 0.4
+    },
+    {
+      "nama": "Bokeh Burn",
+      "durasi": 0.45
+    },
+    {
+      "nama": "Textured Light",
+      "durasi": 0.45
+    },
+    {
+      "nama": "Grainy Dissolve",
+      "durasi": 0.45
+    }
+  ],
+  "filter": {
+    "nama": "Latte Flash",
+    "intensitas": 22
+  },
+  "effects": [
+    "Grain",
+    "Leak_1",
+    "Gold_Sparkles"
+  ],
+  "texts": 17,
+  "sfx": [
+    {
+      "nama": "Shutter Sound of the Camera",
+      "start": 0.03,
+      "dur": 0.98
+    },
+    {
+      "nama": "Transition I7",
+      "start": 3.55,
+      "dur": 0.99
+    },
+    {
+      "nama": "Sparkle and simple scene change",
+      "start": 9.67,
+      "dur": 1.28
+    },
+    {
+      "nama": "Whoosh 转场",
+      "start": 17.0,
+      "dur": 2.75
+    }
+  ],
+  "cover": "C:\\Project Fata\\Capcut Creator\\output\\weekend_city_cover.jpg",
+  "qa": {
+    "ok": true,
+    "problems": [],
+    "stats": {
+      "duration": 23.23,
+      "tracks": 20,
+      "segments": 35,
+      "transitions": 5,
+      "filters": 1,
+      "video_effects": 3,
+      "texts": 17,
+      "audios": 5,
+      "animations": 34
+    }
+  }
+}
